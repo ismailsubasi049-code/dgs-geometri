@@ -403,6 +403,17 @@
       "version": 1,
       "mode": "deneme",
       "durationMin": 75
+    },
+    {
+      "id": "deneme-sayisal-09",
+      "topicId": "deneme",
+      "topic": "Denemeler",
+      "title": "DGS Deneme 9 — Sayısal (50 soru)",
+      "file": "packs/deneme-sayisal-09.json",
+      "count": 50,
+      "version": 1,
+      "mode": "deneme",
+      "durationMin": 75
     }
   ]
 }

@@ -50,8 +50,8 @@ tersi:** paketi var, formül kartı yok.
 | Çember ve Daire | `cember-daire` | Çember ve daire | 40 |
 | **Toplam** | | **30 paket** | **743** |
 
-Bu tablo öğrenme havuzudur. Ayrıca **1 deneme paketi** var — `deneme-sayisal-01`
-(50 soru, Denemeler dalı). Deneme paketleri havuzun dışındadır ve 743'e sayılmaz
+Bu tablo öğrenme havuzudur. Ayrıca **2 deneme paketi** var — `deneme-sayisal-01`
+ve `deneme-sayisal-09` (50'şer soru, Denemeler dalı). Deneme paketleri havuzun dışındadır ve 743'e sayılmaz
 (`## Deneme modu`).
 
 ## Kalan işler
@@ -2650,6 +2650,36 @@ henüz sınanmadı.
   adresinde `dgs.progress.v1` silindi, ana ekran açılıp reload edildi; `{}` kaldı,
   "İlerleme verisi bulunamadı" penceresi başlangıçtaki gibi görünüyor.
 - `sw.js` VERSION **v68 → v69**.
+
+### v70: `deneme-sayisal-09` (Deneme 9 — Sayısal, 50 soru, 75 dk)
+
+**2026-11-15.** Deneme 9 sohbette üretildi (PDF soru kitapçığı ile aynı 50 soru) ve
+`_sema.md` §10 biçiminde pakete çevrildi. Kod değişmedi: dosya + index kaydı + VERSION.
+
+- **Yapı:** 1–5 temel işlem, 6–16 sayılar/cebir/tanımlı sayı, 17–21 problemler,
+  22–25 mantık-sayma-olasılık, 26–42 yedi ortak kök (2+2+2+2+3+3+3), 43–50 geometri
+  (katı cisim ve analitik dahil). `sections` bu altı aralık.
+- **Bloklar:** `dns09-b1` kare/üçgen gösterimi, `b2` zeytinyağı tenekeleri, `b3` kafe
+  tablosu, `b4` makine sütun + tüketim daire grafiği, `b5` kademeli elektrik tarifesi,
+  `b6` yıldız tablosu, `b7` iki düğmeli asansör. Kök ilk satırı "**26 – 27.** soruları…",
+  `label` `Soru 26 – 27` (deneme-01 ile aynı biçim).
+- **Id:** `dns09-01` … `dns09-50`, bloklar `dns09-b1` … `dns09-b7`.
+- **Şekil:** 20 soru + 4 blok = 24 SVG; viewBox genişliği 320, yalnız `currentColor` ve
+  `#0284c7`, width/height yok. İşlem soruları (1–5, 7, 11) deneme-01 gibi şekil olarak.
+- **Çözüm:** B biçimi (adımlar → kalın cevap → `Not:` kutusu); Not'lar çeldiricinin
+  hangi hatadan geldiğini söylüyor.
+- **Cevap dengesi:** A–E onar. Zorluk 1/2/3: 9 / 24 / 17.
+
+**Doğrulama:**
+- 50 cevap, anahtara bakmadan sympy ve kaba kuvvetle yeniden çözüldü; paketteki doğru
+  şıkla ve kitapçık anahtarıyla birebir.
+- Şema denetimi (`isValidQuestion` kuralları, `blockId`, `no` sırası, `sections` 1–50'yi
+  örtüyor, `svg.js` beyaz listesi, renk kuralı): hata yok.
+- Başsız Chrome, 390 px, SW kapalı: `listExams` iki deneme döndürüyor; `loadExam` 50 soru,
+  7 blok; 29 şekil çağrısının (blok şekilleri sorularda tekrar) hepsi `parseFigure`'dan
+  düğüm kaybı olmadan geçti; paket `loadAllQuestions` havuzunda yok. 26, 32, 38, 47.
+  sorular soru haritasından açılıp gözle bakıldı. Konsol temiz.
+- `sw.js` VERSION **v69 → v70**.
 
 ## Çalışma kuralları
 
