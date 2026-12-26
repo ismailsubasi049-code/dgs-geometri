@@ -2702,6 +2702,24 @@ henüz sınanmadı.
   telefonda ve S Pen'le sınanmadı.
 - `sw.js` VERSION **v70 → v71**.
 
+### v72: günlük rutin ağırlığı ve tekrar sıklığı
+
+- **Sorun:** eski kural önce bütün vadesi gelenleri alıyordu ve aralıklar çok kısaydı
+  (1/1/3/7/16). Geometrisi çözülmüş bir geçmişle 204 günlük simülasyonda günlük rutin
+  **hiç yeni soru** ve hiç mantık sorusu getirmedi.
+- **Ağırlık:** `settings.dailyMix` (`mat` varsayılan, `geo`, `sinav`), paylar
+  `js/scheduler.js` → `DAILY_MIXES`. Sayısal mantık matematikten ayrı grup sayılır.
+  Seçici ana ekranda. Set başlamadıysa hemen yeniden kurulur, başladıysa yarından geçerli.
+- **Tekrar sınırı:** her grubun payının en çok yarısı tekrar (yeni soru bitince kalan yer
+  tekrara döner). `mat` karışımında geometri yalnız tekrar içindir. Öncelik: son denemesi
+  yanlış olan, pekişmemiş, pekişmiş.
+- **Aralıklar:** `BOX_INTERVALS` 1/3/7/16/35, ilk görüşte doğru → kutu 3. Kayıtlı vadeler
+  değişmez, yeni aralık bir sonraki cevapta uygulanır.
+- **Simülasyon** (aynı geçmiş, %80 doğru, günde 10): `mat` karışımında kalan 71 matematik
+  sorusu ile 68 mantık sorusunun tamamı 90 gün dolmadan görülüyor. Sonrası yeni paket ister.
+- **Doğrulama:** v71'in 30 senaryosu ve 13 yeni senaryo geçti (412 ve 360 px).
+- `sw.js` VERSION **v71 → v72**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

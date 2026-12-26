@@ -3,10 +3,12 @@
 // Ders (Matematik / Geometri) ayrimi veriden gelir: uc ders eklenirse bu dosya degismez.
 
 import { el, fmtNet, dayKey, daysBetween } from '../ui.js';
-import { overview } from '../scheduler.js';
+import { overview, dailyPlan, DAILY_MIXES, GROUP_LABELS } from '../scheduler.js';
 import { listBranches, listExams, loadAllQuestions } from '../packs.js';
 import { listFormulaBranches, listFormulaSets } from '../formulas.js';
-import { isPersistent, listExamResults, getStat, getActiveExam } from '../store.js';
+import {
+  isPersistent, listExamResults, getStat, getActiveExam, setSetting,
+} from '../store.js';
 import { scoreOf } from '../exam.js';
 import { backupReminder } from '../backup.js';
 
@@ -17,6 +19,36 @@ function mergeBranches(fromPacks, fromFormulas) {
     if (!merged.some((entry) => entry.id === branch.id)) merged.push(branch);
   }
   return merged;
+}
+
+/** Gunluk rutinin agirligi. Sete baslandiysa secim yarinki setten itibaren gecerlidir. */
+function mixPicker(data) {
+  let mix = data.dailyMix;
+  const note = el('div', { class: 'small muted' });
+  const buttons = Object.entries(DAILY_MIXES).map(([key, { label }]) => el('button', {
+    class: 'mix-btn',
+    type: 'button',
+    on: {
+      click: () => {
+        mix = key;
+        setSetting('dailyMix', key);
+        sync();
+      },
+    },
+  }, label));
+
+  function sync() {
+    Object.keys(DAILY_MIXES).forEach((key, i) => {
+      buttons[i].setAttribute('aria-pressed', key === mix ? 'true' : 'false');
+    });
+    const plan = dailyPlan(mix, data.settings.dailyCount);
+    const text = ['mat', 'mantik', 'geo'].map((group) => `${plan[group]} ${GROUP_LABELS[group]}`).join(' · ');
+    note.textContent = data.dailyStarted && mix !== data.dailyMixToday ? `Yarından itibaren: ${text}` : text;
+  }
+
+  sync();
+  return el('div', { class: 'mix' },
+    el('div', { class: 'mix-row', role: 'group', 'aria-label': 'Günlük rutinin ağırlığı' }, buttons), note);
 }
 
 export async function render(ctx) {
@@ -68,6 +100,7 @@ export async function render(ctx) {
           : 'bugünkü soru')
       ),
       el('div', { class: 'progressbar' }, el('i', { style: `width:${dailyPercent}%` })),
+      mixPicker(data),
       el('button', {
         class: `btn ${dailyFinished ? '' : 'primary'}`,
         type: 'button',

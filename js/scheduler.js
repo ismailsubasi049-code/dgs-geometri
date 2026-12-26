@@ -35,17 +35,6 @@ function difficultyBuckets(questions) {
 }
 
 /**
- * Kolay -> orta -> zor kovalari. Kovanin *icindeki* sira rastgele kalir;
- * boylece kademe korunur ama soru sirasi ezberlenmez.
- * Burada birim TEK SORU, yani ortak koklu blok kardesleri dagilabilir. Gunluk
- * rutin bunu bilerek kullanir: set zaten hedef soru sayisina gore kesildigi icin
- * blok orada nasilsa bolunurdu. Paketi cozme akisi orderUnitsByDifficulty'ye gider.
- */
-function orderByDifficulty(questions, rand = Math.random) {
-  return difficultyBuckets(questions).flatMap((bucket) => shuffle(bucket, rand));
-}
-
-/**
  * Siralama birimi: bagimsiz soru tek basina bir birim, ayni bloga bagli sorular
  * TEK birim. Blok listede ILK sorusunun yerini tutar ve ic sirasi kaynak dosyadaki
  * sira olarak kalir. Blogun zorlugu icindeki EN YUKSEK zorluktur - kolay bir soruyla
@@ -76,8 +65,8 @@ function orderingUnits(questions) {
 }
 
 /**
- * orderByDifficulty'nin blok birimli hali: yine kolay -> orta -> zor, ama kova
- * icinde karilan sey soru degil BIRIM. Blok kardesleri boylece hep ardisik gelir,
+ * Kolay -> orta -> zor; kova icindeki sira rastgele, ama karilan sey soru degil BIRIM.
+ * Blok kardesleri boylece hep ardisik gelir,
  * kok bir kez okunur - gercek sinavdaki gibi.
  */
 function orderUnitsByDifficulty(questions, rand = Math.random) {
@@ -156,48 +145,179 @@ function orderForLearning(questions, { today = dayKey(), rand = Math.random, inc
   return [...orderDueByDifficulty(due, today), ...orderUnitsByDifficulty(rest, rand)];
 }
 
+// ---------- gunluk rutin ----------
+
+const LOGIC_TOPIC = 'sayisal-mantik';
+
+/**
+ * Gunluk setin agirliklari. weights: 10 soruda pay. repeat: grubun payinda tekrara
+ * ayrilan en buyuk oran; kalan yer once yeni soruya gider (yazilmazsa REPEAT_SHARE).
+ * fill: payini dolduramayan grubun yeri hangi sirayla baska gruplara gecer.
+ * "sinav" paylari data/packs/_format_profili.md'den: mantik ~%36, geometri ~%14.
+ */
+export const DAILY_MIXES = {
+  mat: {
+    label: 'Matematik',
+    weights: { mat: 5, mantik: 3, geo: 2 },
+    repeat: { geo: 1 }, // geometri burada yalnizca unutulmasin diye var
+    fill: ['mat', 'mantik', 'geo'],
+  },
+  geo: {
+    label: 'Geometri',
+    weights: { mat: 2, mantik: 1, geo: 7 },
+    fill: ['geo', 'mat', 'mantik'],
+  },
+  sinav: {
+    label: 'Sınav gibi',
+    weights: { mat: 5, mantik: 3.6, geo: 1.4 },
+    fill: ['mantik', 'mat', 'geo'],
+  },
+};
+export const GROUP_LABELS = { mat: 'matematik', mantik: 'mantık', geo: 'geometri' };
+const REPEAT_SHARE = 0.5;
+
+function mixKey(value) {
+  return Object.hasOwn(DAILY_MIXES, value) ? value : 'mat';
+}
+
+/** Soru -> 'mat' | 'mantik' | 'geo'. Sayisal mantik sinavda ayri agirlikta, ayri sayilir. */
+async function groupResolver() {
+  const branches = new Map((await listTopics()).map((topic) => [topic.topicId, topic.branchId]));
+  return (question) => {
+    if (question.topicId === LOGIC_TOPIC) return 'mantik';
+    return branches.get(question.topicId) === 'geo' ? 'geo' : 'mat';
+  };
+}
+
+/** Hedef sayiyi agirliklara boler; kusurat en buyuk kalana gider, toplam hep tutar. */
+export function dailyPlan(mix, target) {
+  const { weights } = DAILY_MIXES[mixKey(mix)];
+  const sum = Object.values(weights).reduce((total, weight) => total + weight, 0);
+  const rows = Object.entries(weights).map(([group, weight]) => {
+    const exact = (weight / sum) * target;
+    return { group, count: Math.floor(exact), left: exact - Math.floor(exact) };
+  });
+  let missing = target - rows.reduce((total, row) => total + row.count, 0);
+  for (const row of [...rows].sort((a, b) => b.left - a.left)) {
+    if (missing-- <= 0) break;
+    row.count += 1;
+  }
+  return Object.fromEntries(rows.map((row) => [row.group, row.count]));
+}
+
+/**
+ * Gunluk tekrar onceligi: son denemesi yanlis olan, sonra pekismemis olan, en son
+ * pekismis (son kutudaki) soru; esitlikte dueOrder.
+ */
+function dailyDueOrder(a, b, today) {
+  const rank = (question) => {
+    const stat = store.getStat(question.id);
+    if (stat.lastWrong) return 0;
+    return stat.box >= store.MAX_BOX ? 2 : 1;
+  };
+  return rank(a) - rank(b) || dueOrder(a, b, today);
+}
+
+/**
+ * Yeni sorularin sirasi. Blok kardesleri ardisik; dun yarim kalan blok basta, yoksa kok
+ * haftalar sonra yeniden okunurdu. Sinav karisiminda zorluk sirasi yok, digerlerinde
+ * kolaydan zora.
+ */
+function orderNew(unseen, everything, mixed, rand) {
+  const started = new Set(everything
+    .filter((q) => q.block && store.getStat(q.id).seen > 0)
+    .map((q) => q.block.id));
+  const open = unseen.filter((q) => q.block && started.has(q.block.id));
+  const fresh = unseen.filter((q) => !(q.block && started.has(q.block.id)));
+  const order = (list) => (mixed
+    ? shuffle(orderingUnits(list), rand).flatMap((unit) => unit.questions)
+    : orderUnitsByDifficulty(list, rand));
+  return [...order(open), ...order(fresh)];
+}
+
 /**
  * Gunluk rutin. Ayni gun icinde hep ayni soru setini dondurur (tarih tohumlu),
- * boylece uygulamayi kapatip acmak seti degistirmez.
+ * boylece uygulamayi kapatip acmak seti degistirmez. Tek istisna: hic cevap verilmemisken
+ * agirlik ya da soru sayisi degistirilirse set yeniden kurulur.
  */
 export async function buildDaily() {
   const all = await loadAllQuestions();
   const today = dayKey();
-  const target = store.getSettings().dailyCount;
+  const settings = store.getSettings();
+  const target = settings.dailyCount;
+  const mix = mixKey(settings.dailyMix);
   const record = store.getDaily(today);
 
   // Bugunun seti zaten belirlenmisse ona sadik kal.
-  if (record && Array.isArray(record.ids) && record.ids.length > 0) {
+  if (record && Array.isArray(record.ids) && record.ids.length > 0
+    && (record.done > 0 || (record.mix === mix && record.target === target))) {
     const byId = new Map(all.map((q) => [q.id, q]));
     const questions = record.ids.map((id) => byId.get(id)).filter(Boolean);
     if (questions.length > 0) return { questions, day: today, record };
   }
 
-  const rand = seededRandom(hashSeed(today));
+  const rand = seededRandom(hashSeed(`${today}:${mix}`));
+  const groupOf = await groupResolver();
+  const { repeat = {}, fill } = DAILY_MIXES[mix];
+  const plan = dailyPlan(mix, target);
 
-  const due = all.filter((q) => store.isDue(q.id, today)).sort((a, b) => dueOrder(a, b, today));
-  // Yeni sorular kolaydan zora; blok icinde tarih tohumlu rastgelelik.
-  const unseen = orderByDifficulty(all.filter((q) => store.getStat(q.id).seen === 0), rand);
-  // Gorulmus ama vadesi gelmemisler yalnizca hedefi doldurur; burada zayif kutu once gelsin.
-  // Bugun cevaplanmislar disarida kalir - ayni gun icinde ayni soru bir daha gelmemeli.
-  const rest = shuffle(
-    all.filter((q) => {
-      const stat = store.getStat(q.id);
-      return stat.seen > 0 && stat.lastSeen !== today && !store.isDue(q.id, today);
-    }),
-    rand
-  ).sort((a, b) => store.getStat(a.id).box - store.getStat(b.id).box);
-
-  const picked = [];
-  for (const list of [due, unseen, rest]) {
-    for (const question of list) {
-      if (picked.length >= target) break;
-      picked.push(question);
-    }
+  const pools = {};
+  for (const group of fill) {
+    const own = all.filter((q) => groupOf(q) === group);
+    pools[group] = {
+      due: own.filter((q) => store.isDue(q.id, today)).sort((a, b) => dailyDueOrder(a, b, today)),
+      fresh: orderNew(own.filter((q) => store.getStat(q.id).seen === 0), own, mix === 'sinav', rand),
+    };
   }
 
-  const saved = store.setDaily(today, { ids: picked.map((q) => q.id), done: 0, correct: 0 });
+  const repeats = [];
+  const news = [];
+  const take = (list, count, into) => {
+    const part = list.splice(0, Math.max(0, count));
+    into.push(...part);
+    return part.length;
+  };
+
+  // 1. Her grup kendi payi kadar: sinirli tekrar, sonra yeni, yer kalirsa yine tekrar.
+  for (const group of fill) {
+    const { due, fresh } = pools[group];
+    let left = plan[group];
+    // Tek sayili payda yarim soru gunden gune degisen yuvarlamayla dagitilir.
+    const cap = Math.min(left, Math.floor(left * (repeat[group] ?? REPEAT_SHARE) + rand()));
+    left -= take(due, cap, repeats);
+    left -= take(fresh, left, news);
+    take(due, left, repeats);
+  }
+  // 2. Payini dolduramayan grubun yeri digerlerine: once yeni, sonra tekrar.
+  const room = () => target - repeats.length - news.length;
+  for (const group of fill) take(pools[group].fresh, room(), news);
+  for (const group of fill) take(pools[group].due, room(), repeats);
+
+  const picked = [...orderDueForDaily(repeats, today), ...news];
+
+  // 3. Gorulmus ama vadesi gelmemisler yalnizca hedefi doldurur; zayif kutu once gelsin.
+  // Bugun cevaplanmislar disarida kalir - ayni gun icinde ayni soru bir daha gelmemeli.
+  if (picked.length < target) {
+    const rest = shuffle(
+      all.filter((q) => {
+        const stat = store.getStat(q.id);
+        return stat.seen > 0 && stat.lastSeen !== today && !store.isDue(q.id, today);
+      }),
+      rand
+    ).sort((a, b) => store.getStat(a.id).box - store.getStat(b.id).box);
+    picked.push(...rest.slice(0, target - picked.length));
+  }
+
+  const saved = store.setDaily(today, {
+    ids: picked.map((q) => q.id), done: 0, correct: 0, mix, target,
+  });
   return { questions: picked, day: today, record: saved };
+}
+
+/** Gunluk setin tekrar bolumu: secim onceligi ne olursa olsun kolaydan zora cozulur. */
+function orderDueForDaily(questions, today) {
+  return difficultyBuckets(questions)
+    .flatMap((bucket) => bucket.sort((a, b) => dailyDueOrder(a, b, today)));
 }
 
 /**
@@ -306,8 +426,9 @@ export async function overview() {
   const examQuestions = await loadExamQuestions();
   const wrongCount = [...all, ...examQuestions].filter((q) => store.getStat(q.id).lastWrong).length;
   const dueCount = all.filter((q) => store.isDue(q.id, today)).length;
-  // Bugunun seti kurulduysa onun boyu; ayar gun ortasinda degisse de sayac tutar.
-  const dailyTotal = record && record.ids.length > 0
+  // Bugunun setine baslandiysa onun boyu ve karisimi; ayar gun ortasinda degisse de tutar.
+  const dailyStarted = Boolean(record) && record.done > 0 && record.ids.length > 0;
+  const dailyTotal = dailyStarted
     ? record.ids.length
     : Math.min(settings.dailyCount, all.length);
 
@@ -320,6 +441,9 @@ export async function overview() {
     dailyDone: record ? record.done : 0,
     dailyCorrect: record ? record.correct : 0,
     dailyTotal,
+    dailyStarted,
+    dailyMix: mixKey(settings.dailyMix),
+    dailyMixToday: dailyStarted ? record.mix || null : null,
     streak: store.getStreak(),
     settings,
     summary: store.summary(new Set(all.map((q) => q.id))),

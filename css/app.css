@@ -1124,6 +1124,28 @@ details[open] > .review-summary::after { transform: rotate(180deg); }
 .hero-main { display: flex; align-items: baseline; gap: 8px; }
 .hero .big { font-size: 2rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
 
+.mix { display: grid; gap: 6px; }
+.mix-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.45);
+}
+.mix-btn {
+  min-height: 44px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 9px;
+  background: none;
+  color: #b6c6dc;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.mix-btn[aria-pressed="true"] { background: var(--surface-2); color: var(--text); font-weight: 650; }
+
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .tile {
   display: grid;

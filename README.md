@@ -11,7 +11,7 @@ içindeki `branches` dizisinden gelir (bkz. *Dersler*).
 
 | Mod | Ne yapar |
 |---|---|
-| Günlük 10 soru | Tekrar zamanı gelenler önce; aynı gün hep aynı set gelir, yarıda bırakılırsa kaldığı sorudan sürer. Bitirince seri artar. |
+| Günlük 10 soru | Ağırlığı ana ekrandan seçilir (Matematik / Geometri / Sınav gibi); setin yaklaşık yarısı tekrar, kalanı yeni soru. Aynı gün hep aynı set gelir, yarıda bırakılırsa kaldığı sorudan sürer. Bitirince seri artar. |
 | Deneme | 50 soru, 75 dk. Yarıda kalan deneme cevapları ve kalan süresiyle saklanır; uygulama kapalıyken süre durur. |
 | Sadece yanlışlarım | Son denemesi yanlış olan sorular. Üst üste 2 doğru cevaplanınca listeden düşer. |
 | Süreli mini test | 10 soru, geri sayımlı. Çözümler sonuç ekranında topluca. |
@@ -237,7 +237,8 @@ Depoda en fazla `MAX_TIMINGS` (3000, ~60 gün) kayıt tutulur; taşınca en eski
 Sınır yalnız depo içindir — yedek dosyası o andaki verinin tamamını taşır. Kaç kaydın
 düştüğü ve en eski kaydın tarihi İstatistik ekranında, yedekleme bölümünün altında yazar.
 
-Tekrar takvimi hafif bir Leitner sistemidir: kutu 1-5, aralıklar 1 / 1 / 3 / 7 / 16 gün.
+Tekrar takvimi hafif bir Leitner sistemidir: kutu 1-5, aralıklar 1 / 3 / 7 / 16 / 35 gün. İlk
+görüşte doğru çözülen soru doğrudan 3. kutuya girer, yani 7 gün sonra döner.
 Doğru cevap bir üst kutuya çıkarır, yanlış cevap 1. kutuya düşürür. Takvim gün bazlıdır ve
 en küçük aralık 1 gündür (`MIN_INTERVAL_DAYS`): cevaplanan bir soru — doğru da olsa yanlış da
 olsa — aynı gün içinde bir daha havuza düşmez, en erken ertesi gün döner. Yanlışını beklemeden

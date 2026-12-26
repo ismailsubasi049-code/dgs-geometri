@@ -12,8 +12,13 @@ import { dayKey, addDays, daysBetween } from './ui.js';
 
 const KEY = 'dgs.progress.v1';
 
-/** Leitner kutulari 1-5; bir soru dogru bilinince bir ust kutuya cikar. */
-export const BOX_INTERVALS = [1, 1, 3, 7, 16];
+/**
+ * Leitner kutulari 1-5; bir soru dogru bilinince bir ust kutuya cikar. Yanlis (kutu 1)
+ * ertesi gun doner; dogrular hizla seyrelir ki gunluk rutinde yeni soruya yer kalsin.
+ */
+export const BOX_INTERVALS = [1, 3, 7, 16, 35];
+/** Ilk gorusunde dogru cozulen soru dogrudan bu kutuya girer (7 gun sonra doner). */
+const FIRST_TRY_BOX = 3;
 export const MAX_BOX = BOX_INTERVALS.length;
 
 /**
@@ -75,6 +80,8 @@ function defaultState() {
     streak: { current: 0, best: 0, lastDay: null },
     settings: {
       dailyCount: 10,
+      /** Gunluk rutinin agirligi: js/scheduler.js DAILY_MIXES anahtari. */
+      dailyMix: 'mat',
       testMinutes: 12,
       instantChoices: false,
       /** Gorunur soru sayaci: varsayilan KAPALI - olcum yine arka planda surer. */
@@ -418,6 +425,7 @@ export function recordAnswer(id, { correct, hintMs = null } = {}) {
   return mutate((store) => {
     const stat = { ...defaultStat(), ...(store.questions[id] || {}) };
     const today = dayKey();
+    const firstTry = stat.seen === 0;
 
     stat.seen += 1;
     stat.lastSeen = today;
@@ -430,7 +438,7 @@ export function recordAnswer(id, { correct, hintMs = null } = {}) {
     if (correct) {
       stat.correct += 1;
       stat.streakCorrect += 1;
-      stat.box = Math.min(MAX_BOX, stat.box + 1);
+      stat.box = firstTry ? FIRST_TRY_BOX : Math.min(MAX_BOX, stat.box + 1);
       if (stat.lastWrong && stat.streakCorrect >= CLEAR_STREAK) stat.lastWrong = false;
     } else {
       stat.wrong += 1;
