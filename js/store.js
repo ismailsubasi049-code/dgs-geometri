@@ -70,6 +70,8 @@ function defaultState() {
      * ayri: deneme cevaplari questions/timings/daily alanlarina hic yazilmaz.
      */
     exams: [],
+    /** Yarim kalan denemeler: packId -> js/exam.js snapshot(). Deneme bitince silinir. */
+    activeExams: {},
     streak: { current: 0, best: 0, lastDay: null },
     settings: {
       dailyCount: 10,
@@ -146,6 +148,7 @@ function normalize(parsed) {
     timingsSeen: Number(parsed.timingsSeen) || (Array.isArray(parsed.timings) ? parsed.timings.length : 0),
     // Deneme modundan onceki yedekler bu alani tasimaz.
     exams: Array.isArray(parsed.exams) ? parsed.exams : [],
+    activeExams: parsed.activeExams || {},
   };
 }
 
@@ -248,6 +251,20 @@ function mergeExams(mine, disk) {
 }
 
 /**
+ * Yarim denemeler: paket basina en son kaydedilen kazanir. Sonucu yazilmis deneme
+ * dusurulur - eski kalmis bir sekme biten denemeyi "yarim" diye geri getiremez.
+ */
+function mergeActiveExams(mine, disk, exams) {
+  const finished = new Set(exams.map((record) => record.id));
+  const out = {};
+  for (const [packId, record] of [...Object.entries(disk || {}), ...Object.entries(mine || {})]) {
+    if (!record || finished.has(`${packId}:${record.startedAt}`)) continue;
+    if (!out[packId] || (record.savedAt || 0) >= (out[packId].savedAt || 0)) out[packId] = record;
+  }
+  return out;
+}
+
+/**
  * Bellekteki kopya ile diskteki kopyayi birlestirir; catisan her alanda "daha ileri"
  * olan kazanir. Boylece eski kalmis bir sekmenin yazmasi bile ilerlemeyi geri alamaz.
  *
@@ -279,6 +296,7 @@ function mergeStates(mine, disk) {
   const streak = (mine.streak.lastDay || '') >= (disk.streak.lastDay || '') ? mine.streak : disk.streak;
 
   const timings = mergeTimings(mine.timings, disk.timings);
+  const exams = mergeExams(mine.exams, disk.exams);
 
   return {
     ...disk,
@@ -288,7 +306,8 @@ function mergeStates(mine, disk) {
     daily,
     sessions,
     timings,
-    exams: mergeExams(mine.exams, disk.exams),
+    exams,
+    activeExams: mergeActiveExams(mine.activeExams, disk.activeExams, exams),
     // Yalnizca artan bir sayac: iki kopya bagimsiz eklemis olabilir, ama ayni dusme
     // tekrar tekrar sayilmasin diye toplanmaz - en buyugu (ve en az liste kadari) alinir.
     timingsSeen: Math.max(mine.timingsSeen || 0, disk.timingsSeen || 0, timings.length),
@@ -470,20 +489,6 @@ export function setDaily(day, patch) {
 }
 
 /**
- * Gunluk rutinde bir cevap islendi. Sayaclar disaridan okunup geri yazilmaz,
- * mutasyonun icinde artirilir; boylece taze kayit uzerinde calisilir.
- */
-export function bumpDaily(day, correct) {
-  return mutate((store) => {
-    const record = { ids: [], done: 0, correct: 0, ...(store.daily[day] || {}) };
-    record.done += 1;
-    if (correct) record.correct += 1;
-    store.daily[day] = record;
-    return record;
-  });
-}
-
-/**
  * Gunluk rutin tamamlaninca seriyi gunceller.
  * Dun de yapilmissa seri artar, arada bosluk varsa 1'e doner.
  */
@@ -521,6 +526,12 @@ export function getSavedSession(key) {
 export function saveSession(key, { ids, index, answers }) {
   mutate((store) => {
     store.sessions[key] = { ids, index, answers, savedAt: Date.now() };
+    // Gunluk rutinin kaydi gune baglidir; gecmis gunun yarim seti artik acilamaz.
+    if (key.startsWith('gunluk:')) {
+      for (const other of Object.keys(store.sessions)) {
+        if (other.startsWith('gunluk:') && other !== key) delete store.sessions[other];
+      }
+    }
   });
 }
 
@@ -593,6 +604,24 @@ export function addExamResult(record) {
   if (!record || !record.id) return;
   mutate((store) => {
     store.exams = mergeExams([record], store.exams);
+    delete store.activeExams[record.packId];
+  });
+}
+
+/** Yarim kalan denemeyi saklar; kaldigi yerden devam icin (js/screens/exam.js). */
+export function saveActiveExam(record) {
+  mutate((store) => {
+    store.activeExams[record.packId] = { ...record, savedAt: Date.now() };
+  });
+}
+
+export function getActiveExam(packId) {
+  return load().activeExams[packId] || null;
+}
+
+export function clearActiveExam(packId) {
+  mutate((store) => {
+    delete store.activeExams[packId];
   });
 }
 

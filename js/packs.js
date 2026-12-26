@@ -49,7 +49,9 @@ export function loadIndex() {
       // topics dizisi konu sirasini ve kararli konu id'sini verir; yoksa paketlerden turetilir.
       const topics = Array.isArray(data.topics) ? data.topics : [];
       const branches = Array.isArray(data.branches) ? data.branches : [];
-      return { schemaVersion: data.schemaVersion || 1, branches, topics, packs };
+      return {
+        schemaVersion: data.schemaVersion || 1, examDate: data.examDate || null, branches, topics, packs,
+      };
     }).catch((error) => {
       indexPromise = null; // sonraki denemede tekrar sansi olsun
       throw error;
@@ -158,6 +160,11 @@ export async function loadAllQuestions() {
     }
   }
   return questions;
+}
+
+/** Sinav gunu (YYYY-MM-DD) ya da null; ana ekrandaki geri sayim icin. */
+export async function getExamDate() {
+  return (await loadIndex()).examDate;
 }
 
 /** Yalnizca belirli paketlerin sorulari. */

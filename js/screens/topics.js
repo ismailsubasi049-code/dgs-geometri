@@ -24,7 +24,10 @@ function progressOf(questions) {
     if (stat.lastWrong) entry.pending += 1;
     if (isActive(question)) entry.remaining += 1;
   }
-  entry.percent = entry.total > 0 ? Math.round((entry.mastered / entry.total) * 100) : 0;
+  const share = (n) => (entry.total > 0 ? Math.round((n / entry.total) * 100) : 0);
+  // Cubuk iki parcali: pekisen (koyu) + cozulmus ama henuz pekismemis (acik).
+  entry.percent = share(entry.mastered);
+  entry.seenPercent = share(entry.seen) - entry.percent;
   return entry;
 }
 
@@ -39,10 +42,20 @@ function progressRow({ title, sub, progress, disabled, onClick }) {
     el('span', { class: 'grow' },
       el('div', { style: 'font-weight:600' }, title),
       el('div', { class: 'small muted' }, sub),
-      el('div', { class: 'meter' }, el('i', { class: 'ok', style: `width:${progress.percent}%` }))
+      el('div', { class: 'meter' }, 
+        el('i', { class: 'ok', style: `width:${progress.percent}%` }),
+        el('i', { class: 'seen', style: `width:${progress.seenPercent}%` }))
     ),
     el('span', { class: 'muted' }, '›')
   );
+}
+
+/** Cubugun iki rengi ne demek; listenin ustunde tek satir. */
+function legend() {
+  return el('div', { class: 'meter-legend small muted' },
+    el('span', null, el('i', { class: 'ok' }), 'pekişti'),
+    el('span', null, el('i', { class: 'seen' }), 'çözüldü'),
+    el('span', null, el('i', null), 'çözülmedi'));
 }
 
 /** En ust duzey: ders listesi. Yalnizca derin baglantiyla #/konular'a gelinirse gorunur. */
@@ -88,8 +101,8 @@ function renderTopicList(ctx, branchId, topics, byTopicId) {
     const hasSubtopics = topic.subtopics.length > 0;
 
     const parts = [];
-    if (hasSubtopics) parts.push(`${topic.subtopics.length} alt konu`);
-    parts.push(`${progress.total} soru`, `${progress.remaining} çalışılacak`);
+    parts.push(`${progress.seen} / ${progress.total} çözüldü`);
+    if (progress.pending > 0) parts.push(`${progress.pending} yanlış`);
 
     list.append(progressRow({
       title: topic.topic,
@@ -103,7 +116,7 @@ function renderTopicList(ctx, branchId, topics, byTopicId) {
   }
 
   return el('div', { class: 'stack' },
-    el('div', { class: 'small muted' }, 'Seçtiğin konudaki sorular karışık sırayla, süresiz gelir.'),
+    legend(),
     list
   );
 }
@@ -135,9 +148,9 @@ function renderSubtopicList(ctx, topic, questions) {
 
     // Havuz bosken bile yanlisi olan sorular varsa "tamamlandi" demek yaniltici olur;
     // onlar ayni gun geri gelmiyor ama tekrar sirasinda bekliyor.
-    const tail = `${progress.total} soru · ${progress.mastered} pekişti`;
+    const tail = `${progress.seen} / ${progress.total} çözüldü`;
     let sub;
-    if (progress.remaining > 0) sub = `${progress.remaining} çalışılacak · ${tail}`;
+    if (progress.remaining > 0) sub = progress.pending > 0 ? `${tail} · ${progress.pending} yanlış` : tail;
     else if (progress.pending > 0) sub = `${progress.pending} yanlış tekrar bekliyor · ${tail}`;
     else sub = `Tamamlandı · ${tail}`;
 
@@ -151,8 +164,7 @@ function renderSubtopicList(ctx, topic, questions) {
   }
 
   return el('div', { class: 'stack' },
-    el('div', { class: 'small muted' },
-      `${topic.subtopics.length} alt konu. Zayıf olduğun başlığa doğrudan çalışabilirsin.`),
+    legend(),
     list
   );
 }

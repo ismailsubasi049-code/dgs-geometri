@@ -299,6 +299,31 @@ export function fmtNet(value) {
   return Number(value || 0).toLocaleString('tr-TR', { maximumFractionDigits: 2 });
 }
 
+/** Butun siklar cok kisaysa (sayi, "12√3") besi tek satira sigar; kaydirma azalir. */
+export function isCompactChoices(choices) {
+  return choices.length === 5 && choices.every((choice) => String(choice).trim().length <= 5);
+}
+
+/** Buyuk/kucuk harf farkina bakmadan ayni metin mi? (konu adi iki kez yazilmasin) */
+export function sameText(a, b) {
+  return String(a || '').toLocaleLowerCase('tr') === String(b || '').toLocaleLowerCase('tr');
+}
+
+/** "DGS Deneme 9 — Sayısal (50 soru)" -> "Deneme 9 — Sayısal"; dar ust bara sigar. */
+export function shortExamTitle(title) {
+  return String(title || '').replace(/^DGS\s+/, '').replace(/\s*\(\d+ soru\)$/, '');
+}
+
+/** Tam ekran karalamada "Soru" dugmesinin actigi ozet: kok, sekil ve metin. */
+export function questionContext(question) {
+  const figure = parseFigure(question.figure, 'Soru şekli');
+  return [
+    question.block ? sharedStem(question.block, { open: true }) : null,
+    figure ? el('div', { class: 'figure' }, figure) : null,
+    el('div', { class: 'stem', html: richText(question.stem) }),
+  ];
+}
+
 /** Bos durum kutusu. */
 
 export function emptyState(emoji, title, detail) {

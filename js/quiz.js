@@ -51,8 +51,11 @@ export function getLastSession() {
 
 export function createSession({
   mode, questions, title = null, scope = null, totalSeconds = null, triageMs = 120000,
+  countsForDaily = true,
 }) {
   const config = MODES[mode] || MODES.konu;
+  /** Gunluk rutinin gunu oturum basinda sabitlenir; gece yarisini asan set bolunmesin. */
+  const dailyDay = config.countsForDaily && countsForDaily ? dayKey() : null;
 
   return {
     mode: config.key,
@@ -113,7 +116,16 @@ export function createSession({
 
       store.recordAnswer(question.id, { correct, hintMs });
 
-      if (config.countsForDaily) store.bumpDaily(dayKey(), correct);
+      // Sayac artirilmaz, oturumun cevaplarindan yazilir: ayni soru iki kez sayilamaz.
+      // Son cevapla gun tamamlanir - "Sonucu gör"e basmadan cikilsa da seri islesin.
+      if (dailyDay) {
+        const done = this.answers.filter(Boolean);
+        store.setDaily(dailyDay, {
+          done: done.length,
+          correct: done.filter((answer) => answer.correct).length,
+        });
+        if (done.length >= this.questions.length) store.completeDay(dailyDay);
+      }
 
       return record;
     },
@@ -243,14 +255,6 @@ export function createSession({
       this.finished = true;
       this.timedOut = timedOut;
       this.endedAt = Date.now();
-
-      // Gunluk rutin bastan sona tamamlandiysa seri artar.
-      if (config.countsForDaily) {
-        const score = this.score();
-        if (score.correct + score.wrong >= this.questions.length && this.questions.length > 0) {
-          store.completeDay();
-        }
-      }
 
       lastFinished = this;
       return this;

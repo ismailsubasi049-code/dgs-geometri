@@ -4,10 +4,12 @@
 // da ayni sayilarla acilir. Sorular gozden gecirme listesi icin paketten yuklenir;
 // paketten kalkmis bir soru listede atlanir ama sayilar kayittan geldigi icin degismez.
 
-import { el, emptyState, fmtTime, fmtNet } from '../ui.js';
+import { el, emptyState, fmtTime, fmtNet, shortExamTitle } from '../ui.js';
 import { listExams, loadExam } from '../packs.js';
 import { scoreOf } from '../exam.js';
-import { listExamResults, getExamResult, addExamWrongs } from '../store.js';
+import {
+  listExamResults, getExamResult, addExamWrongs, getActiveExam, clearActiveExam,
+} from '../store.js';
 import { reviewItem, openRootIndexes } from './result.js';
 
 const ROW = 'display:flex;justify-content:space-between;gap:10px';
@@ -42,24 +44,43 @@ async function renderList(ctx) {
   for (const exam of exams) {
     const own = results.filter((r) => r.packId === exam.id);
     const last = own[0] ? scoreOf(own[0]) : null;
+    const active = getActiveExam(exam.id);
+    const open = () => ctx.navigate(`#/deneme/${encodeURIComponent(exam.id)}`);
     startList.append(
       el('button', {
         class: 'row-item',
         type: 'button',
-        on: { click: () => ctx.navigate(`#/deneme/${encodeURIComponent(exam.id)}`) },
+        on: { click: open },
       },
-        el('span', null, '📝'),
         el('span', { class: 'grow' },
-          el('div', { style: 'font-weight:600' }, exam.title || exam.id),
+          el('div', { style: 'font-weight:600' }, shortExamTitle(exam.title) || exam.id),
           el('div', { class: 'small muted' },
-            [
+            active
+              ? `Yarım: ${active.answered} / ${active.total} cevaplı · kalan ${fmtTime((active.limitMs - active.spentMs) / 1000)}`
+              : [
               `${exam.count} soru`,
               exam.durationMin ? `${exam.durationMin} dakika` : null,
               own.length > 0 ? `${own.length} kez çözüldü` : 'hiç çözülmedi',
               last ? `son net ${fmtNet(last.net)}` : null,
             ].filter(Boolean).join(' · '))),
-        el('span', { class: 'muted' }, 'Başla ›')
-      )
+        active
+          ? el('span', { class: 'strong', style: 'color:var(--accent)' }, 'Devam et ›')
+          : el('span', { class: 'muted' }, 'Başla ›')
+      ),
+      ...(active
+        ? [el('button', {
+            class: 'linklike',
+            type: 'button',
+            style: 'align-self:flex-end;margin-top:-6px',
+            on: {
+              click: () => {
+                if (!window.confirm('Yarım denemedeki cevapların silinecek ve deneme baştan başlayacak. Emin misin?')) return;
+                clearActiveExam(exam.id);
+                open();
+              },
+            },
+          }, 'baştan başla')]
+        : [])
     );
   }
   if (exams.length > 0) {
@@ -90,7 +111,7 @@ async function renderList(ctx) {
         el('span', { class: 'grow' },
           el('div', { style: 'font-weight:600' }, `Net ${fmtNet(score.net)}`),
           el('div', { class: 'small muted' },
-            `${record.title} · ${fmtDate(record.startedAt)}`),
+            `${shortExamTitle(record.title)} · ${fmtDate(record.startedAt)}`),
           el('div', { class: 'small muted' },
             `${score.correct} D · ${score.wrong} Y · ${score.blank} B · ${fmtTime(score.spentMs / 1000)}`
             + (record.timedOut ? ' · süre doldu' : ''))),

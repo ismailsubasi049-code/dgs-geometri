@@ -3,9 +3,10 @@
 // Ilerleme localStorage'da duruyor; tarayici verisi temizlenirse gider.
 // Bu yuzden disa/ice aktarma burada.
 
-import { el, dayKey } from '../ui.js';
+import { el, dayKey, fmtTime } from '../ui.js';
 import { loadAllQuestions } from '../packs.js';
 import { downloadBackup, pickAndRestore } from '../backup.js';
+import { MAX_QUESTION_MS } from '../timing.js';
 import * as store from '../store.js';
 
 function statBox(label, value, hint = null) {
@@ -239,23 +240,44 @@ export async function render(ctx) {
     entry.attempts += stat.correct + stat.wrong;
   }
 
-  const topicRows = [...byTopic.entries()].filter(([, entry]) => entry.attempts > 0);
+  // Konu basina ortalama sure; 15 dakikayi asan kayit (unutulmus ekran) ortalamaya girmez.
+  const topicOf = new Map(all.map((q) => [q.id, q.topic]));
+  const timeByTopic = new Map();
+  for (const record of store.allTimings()) {
+    const topic = topicOf.get(record.qid);
+    if (!topic || !(record.ms > 0) || record.ms > MAX_QUESTION_MS) continue;
+    const entry = timeByTopic.get(topic) || { ms: 0, n: 0 };
+    entry.ms += record.ms;
+    entry.n += 1;
+    timeByTopic.set(topic, entry);
+  }
+
+  // En zayif konu basta: ekrana bakinca ilk goruleni calismak yeter.
+  const topicRows = [...byTopic.entries()]
+    .filter(([, entry]) => entry.attempts > 0)
+    .sort(([, a], [, b]) => a.correct / a.attempts - b.correct / b.attempts);
 
   if (topicRows.length > 0) {
     const list = el('div', { class: 'list' });
     for (const [topic, entry] of topicRows) {
       const percent = Math.round((entry.correct / entry.attempts) * 100);
+      const time = timeByTopic.get(topic);
       list.append(
         el('div', { class: 'card' },
           el('div', { style: 'display:flex;justify-content:space-between;gap:10px' },
             el('span', null, topic),
-            el('span', { class: 'muted small' }, `%${percent} · ${entry.attempts} deneme`)),
+            el('span', { class: 'strong' }, `%${percent}`)),
           el('div', { class: 'meter' },
-            el('i', { class: percent >= 70 ? 'ok' : 'bad', style: `width:${percent}%` }))
+            el('i', {
+              class: percent >= 80 ? 'ok' : percent >= 65 ? 'warn' : 'bad',
+              style: `width:${percent}%`,
+            })),
+          el('div', { class: 'small muted', style: 'margin-top:6px' },
+            time ? `Soru başına ${fmtTime(time.ms / time.n / 1000)} · ` : '', `${entry.attempts} cevap`)
         )
       );
     }
-    root.append(el('h2', { style: 'font-size:1rem;margin-top:6px' }, 'Konulara göre'), list);
+    root.append(el('h2', { style: 'font-size:1rem;margin-top:6px' }, 'Konular, en zayıftan başlayarak'), list);
   }
 
   root.append(

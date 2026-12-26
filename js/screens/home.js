@@ -2,31 +2,13 @@
 //
 // Ders (Matematik / Geometri) ayrimi veriden gelir: uc ders eklenirse bu dosya degismez.
 
-import { el, fmtNet } from '../ui.js';
+import { el, fmtNet, dayKey, daysBetween } from '../ui.js';
 import { overview } from '../scheduler.js';
-import { listBranches, listExams } from '../packs.js';
+import { listBranches, listExams, loadAllQuestions } from '../packs.js';
 import { listFormulaBranches, listFormulaSets } from '../formulas.js';
-import { isPersistent, listExamResults } from '../store.js';
+import { isPersistent, listExamResults, getStat, getActiveExam } from '../store.js';
 import { scoreOf } from '../exam.js';
 import { backupReminder } from '../backup.js';
-
-function modeCard({ emoji, title, sub, badge, badgeQuiet, disabled, onClick }) {
-  return el('button', {
-    class: 'mode-card',
-    type: 'button',
-    disabled: Boolean(disabled),
-    on: { click: onClick },
-  },
-    el('span', { class: 'emoji' }, emoji),
-    el('span', { class: 'body' },
-      el('span', { class: 'title' }, title),
-      el('span', { class: 'sub' }, sub)
-    ),
-    badge !== null && badge !== undefined
-      ? el('span', { class: `badge${badgeQuiet ? ' quiet' : ''}` }, String(badge))
-      : null
-  );
-}
 
 /** Iki index dosyasindaki ders listelerini sirayi bozmadan birlestirir. */
 function mergeBranches(fromPacks, fromFormulas) {
@@ -48,6 +30,7 @@ export async function render(ctx) {
     listFormulaBranches().catch(() => []),
     listExams().catch(() => []),
   ]);
+  const questions = await loadAllQuestions();
   const examResults = listExamResults();
   const branches = mergeBranches(packBranches, formulaBranches);
 
@@ -63,142 +46,104 @@ export async function render(ctx) {
   const reminder = backupReminder();
   if (reminder) root.append(reminder);
 
-  // ---------- gunun durumu ----------
+  // ---------- gunun durumu: tek ana eylem ----------
 
   const dailyDone = Math.min(data.dailyDone, data.dailyTotal);
   const dailyPercent = data.dailyTotal > 0 ? (dailyDone / data.dailyTotal) * 100 : 0;
   const dailyFinished = data.dailyTotal > 0 && dailyDone >= data.dailyTotal;
+  const daysLeft = data.examDate ? daysBetween(dayKey(), data.examDate) : null;
 
   root.append(
     el('div', { class: 'hero' },
-      el('div', { class: 'row' },
-        el('div', null,
-          el('div', { class: 'small muted' }, 'Bugün'),
-          el('div', { class: 'big' }, `${dailyDone} / ${data.dailyTotal} soru`)
-        ),
-        el('div', { class: 'center' },
-          el('div', { class: 'big' }, `🔥 ${data.streak.current}`),
-          el('div', { class: 'small muted' }, 'günlük seri')
-        )
+      el('div', { class: 'hero-top' },
+        daysLeft !== null && daysLeft >= 0
+          ? el('span', null, daysLeft === 0 ? 'Sınav bugün' : ['Sınava ', el('strong', null, `${daysLeft} gün`)])
+          : el('span', null, 'Bugün'),
+        el('span', null, '🔥 ', el('strong', null, `${data.streak.current} gün`), ' seri')
+      ),
+      el('div', { class: 'hero-main' },
+        el('div', { class: 'big' }, `${dailyDone} / ${data.dailyTotal}`),
+        el('div', { class: 'small muted' }, dailyFinished
+          ? `Bugünkü rutin tamam, ${data.dailyCorrect} doğru`
+          : 'bugünkü soru')
       ),
       el('div', { class: 'progressbar' }, el('i', { style: `width:${dailyPercent}%` })),
-      dailyFinished
-        ? el('div', { class: 'small', style: 'margin-top:8px;color:var(--ok)' },
-            `Günlük rutin tamam — ${data.dailyCorrect} doğru. En iyi serin: ${data.streak.best} gün.`)
-        : null
+      el('button', {
+        class: `btn ${dailyFinished ? '' : 'primary'}`,
+        type: 'button',
+        disabled: data.total === 0,
+        on: { click: () => ctx.navigate('#/oturum/gunluk') },
+      }, dailyFinished ? 'Günlük rutini tekrar aç' : dailyDone > 0 ? 'Devam et' : 'Günlük rutine başla')
     )
   );
 
-  // ---------- modlar ----------
+  // ---------- kisa yollar ----------
+
+  const tile = ({ value, title, disabled, hash }) => el('button', {
+    class: 'tile', type: 'button', disabled: Boolean(disabled), on: { click: () => ctx.navigate(hash) },
+  }, el('span', { class: 'tile-value' }, value), el('span', { class: 'tile-title' }, title));
 
   root.append(
-    modeCard({
-      emoji: '📅',
-      title: dailyFinished ? 'Günlük rutini tekrar aç' : 'Günlük 10 soru',
-      sub: dailyFinished
-        ? 'Bugünün setini yeniden gözden geçir'
-        : `Tekrar zamanı gelen ${data.dueCount} soru öncelikli`,
-      badge: data.dailyTotal - dailyDone > 0 ? data.dailyTotal - dailyDone : '✓',
-      badgeQuiet: dailyFinished,
-      disabled: data.total === 0,
-      onClick: () => ctx.navigate('#/oturum/gunluk'),
-    })
+    el('div', { class: 'tiles' },
+      tile({
+        value: String(data.wrongCount), title: 'Yanlışlarım',
+        disabled: data.wrongCount === 0, hash: '#/oturum/yanlis',
+      }),
+      tile({
+        value: `${data.settings.testMinutes} dk`, title: '10 soruluk mini test',
+        disabled: data.total === 0, hash: '#/oturum/test',
+      }))
   );
 
-  root.append(
-    modeCard({
-      emoji: '🔁',
-      title: 'Sadece yanlışlarım',
-      sub: data.wrongCount > 0
-        ? 'Üst üste 2 doğru cevaplayınca listeden düşer'
-        : 'Şu an tekrar edilecek yanlış yok',
-      badge: data.wrongCount,
-      badgeQuiet: data.wrongCount === 0,
-      disabled: data.wrongCount === 0,
-      onClick: () => ctx.navigate('#/oturum/yanlis'),
-    })
-  );
+  // ---------- denemeler ----------
 
-  root.append(
-    modeCard({
-      emoji: '⏱️',
-      title: 'Süreli mini test',
-      sub: `10 soru · ${data.settings.testMinutes} dakika · çözümler sonda`,
-      badge: null,
-      disabled: data.total === 0,
-      onClick: () => ctx.navigate('#/oturum/test'),
-    })
-  );
+  if (exams.length > 0) {
+    const last = examResults[0] ? scoreOf(examResults[0]) : null;
+    const active = exams.map((exam) => getActiveExam(exam.id)).find(Boolean);
+    const before = examResults[1] ? scoreOf(examResults[1]) : null;
+    root.append(
+      el('button', { class: 'row-item', type: 'button', on: { click: () => ctx.navigate('#/denemeler') } },
+        el('span', { class: 'grow' },
+          el('div', { class: 'strong' }, 'Deneme sınavları'),
+          el('div', { class: 'small muted' }, active
+            ? `Yarım deneme var: ${active.answered} / ${active.total} cevaplı`
+            : last
+            ? (before ? `Son iki net: ${fmtNet(before.net)} → ${fmtNet(last.net)}` : `Son net: ${fmtNet(last.net)}`)
+            : `${exams.length} deneme, henüz çözülmedi`)),
+        el('span', { class: 'muted' }, '›'))
+    );
+  }
 
-  // ---------- ders basina konu ve formul girisleri ----------
+  // ---------- ders basina tek kart: ilerleme + konu ve formul girisi ----------
 
   for (const branch of branches) {
     const topics = data.topics.filter((topic) => topic.branchId === branch.id);
     const sets = formulaSets.filter((set) => set.branchId === branch.id);
-    // Denemeler listTopics'e girmez (ogrenme havuzu disi); dalin altinda kendi karti var.
-    const branchExams = exams.filter((exam) => exam.branchId === branch.id);
+    if (topics.length === 0 && sets.length === 0) continue;
 
-    // Ne sorusu ne formulu ne denemesi olan ders hic gorunmesin.
-    if (topics.length === 0 && sets.length === 0 && branchExams.length === 0) continue;
+    const names = new Set(topics.map((topic) => topic.topicId));
+    const own = questions.filter((q) => names.has(q.topicId));
+    const seen = own.filter((q) => getStat(q.id).seen > 0).length;
 
-    const subtopicCount = topics.reduce((sum, topic) => sum + topic.subtopics.length, 0);
-    const questionCount = topics.reduce((sum, topic) => sum + topic.count, 0);
-    const cardCount = sets.reduce((sum, set) => sum + (set.cardCount || 0), 0);
-
-    root.append(el('div', { class: 'section-title' }, `${branch.emoji || '📘'} ${branch.title}`));
-
-    if (branchExams.length > 0) {
-      const ids = new Set(branchExams.map((exam) => exam.id));
-      const own = examResults.filter((record) => ids.has(record.packId));
-      const last = own[0] ? scoreOf(own[0]) : null;
-      root.append(
-        modeCard({
-          emoji: '📝',
-          title: 'Deneme sınavları',
-          sub: [
-            `${branchExams.length} deneme`,
-            own.length > 0 ? `${own.length} sonuç` : 'henüz çözülmedi',
-            last ? `son net ${fmtNet(last.net)}` : null,
-          ].filter(Boolean).join(' · '),
-          badge: null,
-          onClick: () => ctx.navigate('#/denemeler'),
-        })
-      );
-    }
-
-    // Yalniz formul kartlari olan ders (soru paketi gelmemis) yine konular kartini
-    // pasif gosterir; yalniz denemesi olan ders gostermez.
-    if (topics.length > 0 || sets.length > 0) {
-      root.append(
-        modeCard({
-          emoji: '📚',
-          title: `${branch.title} konuları`,
-          sub: topics.length > 0
-            ? [
-                `${topics.length} konu`,
-                subtopicCount > 0 ? `${subtopicCount} alt konu` : null,
-                `${questionCount} soru`,
-              ].filter(Boolean).join(' · ')
-            : 'Soru paketleri henüz eklenmedi',
-          badge: null,
-          disabled: topics.length === 0,
-          onClick: () => ctx.navigate(`#/konular/${encodeURIComponent(branch.id)}`),
-        })
-      );
-    }
-
-    // Formul seti olmayan dalda kart gizlenir; bos bir sayfaya acilmasin.
-    if (sets.length > 0) {
-      root.append(
-        modeCard({
-          emoji: '📐',
-          title: `${branch.title} formülleri`,
-          sub: `${sets.length} konu · ${cardCount} formül kartı`,
-          badge: null,
-          onClick: () => ctx.navigate(`#/formuller/${encodeURIComponent(branch.id)}`),
-        })
-      );
-    }
+    root.append(
+      el('div', { class: 'card branch-card' },
+        el('div', { class: 'branch-head' },
+          el('span', { class: 'strong' }, branch.title),
+          el('span', { class: 'small muted' }, `${seen} / ${own.length} soru çözüldü`)),
+        el('div', { class: 'meter' },
+          el('i', { style: `width:${own.length > 0 ? (seen / own.length) * 100 : 0}%` })),
+        el('div', { class: 'btn-row' },
+          el('button', {
+            class: 'btn', type: 'button', disabled: topics.length === 0,
+            on: { click: () => ctx.navigate(`#/konular/${encodeURIComponent(branch.id)}`) },
+          }, 'Konular'),
+          sets.length > 0
+            ? el('button', {
+                class: 'btn', type: 'button',
+                on: { click: () => ctx.navigate(`#/formuller/${encodeURIComponent(branch.id)}`) },
+              }, 'Formüller')
+            : null))
+    );
   }
 
   // ---------- alt satir ----------
@@ -210,7 +155,6 @@ export async function render(ctx) {
       style: 'margin-top:6px',
       on: { click: () => ctx.navigate('#/istatistik') },
     },
-      el('span', null, '📊'),
       el('span', { class: 'grow' },
         el('div', null, 'İstatistik ve ayarlar'),
         el('div', { class: 'small muted' },

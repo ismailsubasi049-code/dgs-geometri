@@ -27,6 +27,8 @@ const PEN_COLOR = '#0f172a';
 const ERASER_WIDTH = 18;
 /** Geri al gecmisinin siniri; tasan en eski hareketler baseline tuvaline duzlestirilir. */
 const MAX_STROKES = 30;
+/** Soru basina karalama sayfasi siniri; her dolu sayfa kendi tuval kopyasini tutar. */
+const MAX_PAGES = 5;
 /** Netlik ile bellek arasinda: S26 Ultra ~3.5 bildirir, tam ekranda 3 kat yeterince keskin. */
 const MAX_DPR = 3;
 
@@ -148,12 +150,46 @@ export function createScratchpad({ open = false } = {}) {
   const clearButton = el('button', {
     class: 'scratch-btn',
     type: 'button',
-    on: { click: () => reset() },
+    'aria-label': 'Bu sayfayı temizle',
+    on: { click: () => clearPage() },
   }, 'Temizle');
 
+  // Sayfalar: tek sayfa varken dugme dogrudan yenisini acar, sonrasinda sayfa seciciyi.
+  const pageButton = el('button', {
+    class: 'scratch-btn scratch-btn-full',
+    type: 'button',
+    on: {
+      click: () => {
+        if (pages.length === 1) addPage();
+        else showPicker(pagePicker.hidden);
+      },
+    },
+  }, '+ Sayfa');
+  const pagePicker = el('div', { class: 'scratch-pages', hidden: true });
+
+  // Tam ekranda "Soru" dugmesi soruyu tuvalin USTUNE acar, tekrar basinca kapatir. Tuvalin
+  // boyutu hic degismez: uzun cozumde alan kaybolmaz, cizim altta oldugu gibi durur.
+  const contextBox = el('div', { class: 'scratch-context', hidden: true });
+  let buildContext = null;
+
+  const contextButton = el('button', {
+    class: 'scratch-btn scratch-btn-full',
+    type: 'button',
+    'aria-pressed': 'false',
+    on: { click: () => showContext(contextBox.hidden) },
+  }, 'Soru');
+
+  function showContext(visible) {
+    if (visible) showPicker(false);
+    if (visible) contextBox.replaceChildren(...(buildContext ? buildContext() : []).filter(Boolean));
+    contextBox.hidden = !visible;
+    contextButton.setAttribute('aria-pressed', visible ? 'true' : 'false');
+  }
+
   const panel = el('div', { class: 'scratch-panel', id: panelId },
-    el('div', { class: 'scratch-surface' }, canvas, ink),
-    el('div', { class: 'scratch-tools' }, fullButton, toolButton, undoButton, clearButton)
+    el('div', { class: 'scratch-surface' }, canvas, ink, contextBox, pagePicker),
+    el('div', { class: 'scratch-tools' }, fullButton, contextButton, toolButton, undoButton, clearButton,
+      pageButton)
   );
 
   const caret = el('span', { class: 'scratch-caret', 'aria-hidden': 'true' }, '▾');
@@ -202,6 +238,14 @@ export function createScratchpad({ open = false } = {}) {
   let baseline = null;
   let baselineWidth = 0;
   let baselineHeight = 0;
+
+  /**
+   * Karalama sayfalari. Acik sayfanin cizimi yukaridaki degiskenlerde yasar; sayfa
+   * degisirken buraya konur, digeri geri alinir. Her sayfanin geri al gecmisi ayridir.
+   */
+  const emptyPage = () => ({ strokes: [], baseline: null, baselineWidth: 0, baselineHeight: 0 });
+  let pages = [emptyPage()];
+  let pageIndex = 0;
 
   // ---------- cizim ----------
 
@@ -488,6 +532,7 @@ export function createScratchpad({ open = false } = {}) {
       /* yoksay */
     }
 
+    showPicker(false);
     const mode = modeFor(event);
     beginStroke(mode, makePoint(event, canvas.getBoundingClientRect(), mode));
     syncTools();
@@ -604,6 +649,10 @@ export function createScratchpad({ open = false } = {}) {
     toolButton.setAttribute('aria-pressed', tool === 'erase' ? 'true' : 'false');
     fullButton.textContent = isFullscreen ? 'Küçült' : 'Büyüt';
     fullButton.setAttribute('aria-label', isFullscreen ? 'Karalamayı küçült' : 'Karalamayı büyüt');
+    const many = pages.length > 1;
+    pageButton.textContent = many ? `${pageIndex + 1} / ${pages.length}` : '+ Sayfa';
+    pageButton.setAttribute('aria-label', many
+      ? `Sayfa ${pageIndex + 1} / ${pages.length}, sayfa seç` : 'Yeni karalama sayfası');
   }
 
   function setTool(value) {
@@ -620,6 +669,44 @@ export function createScratchpad({ open = false } = {}) {
     syncTools();
   }
 
+  // ---------- sayfalar ----------
+
+  function openPage(index) {
+    abortStroke();
+    pages[pageIndex] = { strokes, baseline, baselineWidth, baselineHeight };
+    pageIndex = index;
+    ({ strokes, baseline, baselineWidth, baselineHeight } = pages[index]);
+    redraw();
+    showPicker(false);
+    showContext(false);
+    syncTools();
+  }
+
+  function addPage() {
+    if (pages.length >= MAX_PAGES) return;
+    pages.push(emptyPage());
+    openPage(pages.length - 1);
+  }
+
+  function showPicker(visible) {
+    if (visible) {
+      showContext(false);
+      pagePicker.replaceChildren(
+        ...pages.map((_, i) => el('button', {
+          class: 'scratch-btn',
+          type: 'button',
+          'aria-label': `Sayfa ${i + 1}`,
+          'aria-pressed': i === pageIndex ? 'true' : 'false',
+          on: { click: () => openPage(i) },
+        }, String(i + 1))),
+        ...(pages.length < MAX_PAGES
+          ? [el('button', { class: 'scratch-btn wide', type: 'button', on: { click: addPage } }, '+ Yeni sayfa')]
+          : [])
+      );
+    }
+    pagePicker.hidden = !visible;
+  }
+
   // ---------- tam ekran ----------
 
   /** Gecmis kaydina dokunmadan yalnizca gorunumu kapatir. */
@@ -627,6 +714,8 @@ export function createScratchpad({ open = false } = {}) {
     if (!isFullscreen) return;
     isFullscreen = false;
     node.classList.remove('scratch--full');
+    showContext(false);
+    showPicker(false);
     document.body.classList.remove('scratch-fullscreen-open');
     resize();
     syncTools();
@@ -637,6 +726,7 @@ export function createScratchpad({ open = false } = {}) {
       if (isFullscreen) return;
       isFullscreen = true;
       node.classList.add('scratch--full');
+      contextButton.hidden = !buildContext;
       document.body.classList.add('scratch-fullscreen-open');
       // Tam ekran bir katmandir: geri hareketi (donanim tusu dahil) once onu kapatir,
       // ekranin korumasina (deneme cikis onayi) ulasmaz. Bkz. js/backstack.js.
@@ -657,8 +747,20 @@ export function createScratchpad({ open = false } = {}) {
 
   // ---------- dis arayuz ----------
 
-  /** Cizimi ve geri al gecmisini siler. Panelin acik/kapali ve tam ekran durumuna dokunmaz. */
+  /** Yeni soru: butun sayfalar silinir, tek bos sayfayla baslanir. */
   function reset() {
+    pages = [emptyPage()];
+    pageIndex = 0;
+    showPicker(false);
+    showContext(false);
+    clearPage();
+  }
+
+  /**
+   * Yalnizca acik sayfanin cizimini ve geri al gecmisini siler. Panelin acik/kapali ve
+   * tam ekran durumuna dokunmaz.
+   */
+  function clearPage() {
     strokes = [];
     current = null;
     releaseCapture(activePointerId);
@@ -705,6 +807,10 @@ export function createScratchpad({ open = false } = {}) {
   return {
     node,
     reset,
+    /** build: "Soru" dugmesine basilinca cagrilir, dugum dizisi dondurur. */
+    setContext(build) {
+      buildContext = build;
+    },
     setOpen,
     get isOpen() {
       return isOpen;

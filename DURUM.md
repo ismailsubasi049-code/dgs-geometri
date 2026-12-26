@@ -2681,6 +2681,27 @@ henüz sınanmadı.
   sorular soru haritasından açılıp gözle bakıldı. Konsol temiz.
 - `sw.js` VERSION **v69 → v70**.
 
+### v71: görünüm düzeni, günlük rutin ve deneme devamı, karalama sayfaları
+
+- **Görünüm:** ana ekran tek ana düğme (`hero`), iki kısa yol, deneme satırı ve ders başına
+  tek kart. Sınav günü `data/index.json` → `examDate`. Şıkların hepsi en çok 5 karakterse beşi
+  tek satırda (`isCompactChoices`). `.stem` artık `pre-line`: 306 soruda satır araları
+  kayboluyordu. Konu çubuğu iki parçalı (pekişen + çözülen). İstatistikte konular en zayıftan
+  başlar, soru başına ortalama süre yazar. Denemede "Sonraki" birincil düğme.
+- **Günlük rutin (hata):** yarıda çıkılınca 1. sorudan başlıyor, aynı sorular iki kez
+  sayılıyordu. Oturum `sessions["gunluk:<gün>"]` altında saklanır. `done`/`correct` artırılmaz,
+  oturumun cevaplarından yazılır (`bumpDaily` kaldırıldı). Gün son cevapla tamamlanır.
+  Bitmiş setin tekrarı günlük sayacı değiştirmez.
+- **Yarım deneme (hata):** sayfa yenilenince ya da uygulama kapanınca deneme siliniyordu.
+  `store.activeExams[packId]` = `exam.snapshot()`; cevapta, soru değişiminde, 20 sn'de bir,
+  `pagehide` ve gizlenmede yazılır. Süre `spentMs` ile ölçülür, kapalıyken durur.
+  `addExamResult` yarım kaydı aynı yazmada siler. `beforeunload` uyarısı kaldırıldı.
+- **Karalama:** tam ekranda "Soru" düğmesi soruyu tuvalin üstüne açar, tuval küçülmez.
+  Soru başına en çok 5 sayfa (`MAX_PAGES`); geri al ve Temizle sayfa bazında.
+- **Doğrulama:** başsız Chrome, 412 ve 360 px, 30 senaryo geçti; konsol temiz. Gerçek
+  telefonda ve S Pen'le sınanmadı.
+- `sw.js` VERSION **v70 → v71**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

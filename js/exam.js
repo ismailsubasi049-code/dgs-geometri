@@ -16,16 +16,21 @@ import { MAX_QUESTION_MS } from './timing.js';
  * questions: kaynak sirasinda soru dizisi (js/packs.js -> loadExam).
  * sections: [{ from, to, title }] - soru numarasi (no) araliklari.
  */
-export function createExam({ entry, questions, sections = [], durationMin, triageMs = 120000 }) {
+export function createExam({
+  entry, questions, sections = [], durationMin, triageMs = 120000, saved = null,
+}) {
   const n = questions.length;
 
-  return {
+  const exam = {
     entry,
     questions,
     sections,
     limitMs: Math.round(durationMin * 60000),
     triageMs,
     startedAt: Date.now(),
+    /** Onceki acilislarda harcanan sure ve bu acilisin baslangici; kapaliyken sure durur. */
+    spentBefore: 0,
+    openedAt: Date.now(),
     finished: false,
 
     index: 0,
@@ -37,6 +42,46 @@ export function createExam({ entry, questions, sections = [], durationMin, triag
     pausedMs: new Array(n).fill(0),
     /** Triyaj uyarisi cikmis sorular: indeks -> { atMs, thresholdMs } */
     triage: new Map(),
+
+    spentMs() {
+      return Math.min(this.limitMs, this.spentBefore + Math.max(0, Date.now() - this.openedAt));
+    },
+
+    leftMs() {
+      return this.limitMs - this.spentMs();
+    },
+
+    /**
+     * Yarim denemenin diske yazilan hali. Cevaplar sira ile degil soru id'siyle saklanir;
+     * paket sonradan guncellense de cevap yanlis soruya kaymaz.
+     * live: ekrandaki sorunun henuz toplama eklenmemis olcumu ({ ms, pausedMs }).
+     */
+    snapshot(live = { ms: 0, pausedMs: 0 }) {
+      const rows = [];
+      for (let i = 0; i < n; i++) {
+        const here = i === this.index;
+        const ms = this.ms[i] + (here ? Math.round(live.ms) : 0);
+        if (this.picks[i] === null && !this.marked.has(i) && ms === 0) continue;
+        rows.push({
+          id: this.questions[i].id,
+          picked: this.picks[i],
+          ms,
+          pausedMs: this.pausedMs[i] + (here ? Math.round(live.pausedMs) : 0),
+          marked: this.marked.has(i),
+          triage: this.triage.get(i) || null,
+        });
+      }
+      return {
+        packId: this.entry.id,
+        startedAt: this.startedAt,
+        spentMs: this.spentMs(),
+        limitMs: this.limitMs,
+        currentId: this.questions[this.index].id,
+        answered: this.counts().answered,
+        total: n,
+        rows,
+      };
+    },
 
     current() {
       return this.questions[this.index] || null;
@@ -87,6 +132,7 @@ export function createExam({ entry, questions, sections = [], durationMin, triag
       if (this.finished) return this.record;
       this.finished = true;
       const endedAt = Date.now();
+      const spentMs = this.spentMs();
 
       const rows = this.questions.map((question, i) => {
         const picked = this.picks[i];
@@ -110,6 +156,7 @@ export function createExam({ entry, questions, sections = [], durationMin, triag
         startedAt: this.startedAt,
         endedAt,
         limitMs: this.limitMs,
+        spentMs,
         timedOut,
         triageMs: this.triageMs,
         sections: this.sections.map(({ from, to, title }) => ({ from, to, title })),
@@ -120,6 +167,24 @@ export function createExam({ entry, questions, sections = [], durationMin, triag
       return this.record;
     },
   };
+
+  if (saved) {
+    const at = new Map(questions.map((question, i) => [question.id, i]));
+    exam.startedAt = saved.startedAt;
+    exam.spentBefore = saved.spentMs || 0;
+    exam.index = at.get(saved.currentId) ?? 0;
+    for (const row of saved.rows || []) {
+      const i = at.get(row.id);
+      if (i === undefined) continue; // paketten kalkmis soru
+      exam.picks[i] = row.picked;
+      exam.ms[i] = row.ms || 0;
+      exam.pausedMs[i] = row.pausedMs || 0;
+      if (row.marked) exam.marked.add(i);
+      if (row.triage) exam.triage.set(i, row.triage);
+    }
+  }
+
+  return exam;
 }
 
 /** D - Y/4; bos cezasiz. */
@@ -158,7 +223,8 @@ export function scoreOf(record) {
   return {
     ...all,
     sections,
-    spentMs: Math.max(0, (record.endedAt || 0) - (record.startedAt || 0)),
+    // Ara verilen denemede bitis - baslangic yaniltir; eski kayitlarda spentMs yok.
+    spentMs: record.spentMs ?? Math.max(0, (record.endedAt || 0) - (record.startedAt || 0)),
     timing: {
       totalMs,
       triageMs,

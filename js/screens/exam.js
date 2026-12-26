@@ -7,26 +7,29 @@
 // Iki turlu tarama icin: her soruya donulur, cevap degistirilir, soru isaretlenir.
 // Soru haritasi cevapli / bos / isaretli sorulari ayri gosterir.
 //
-// Yarida birakilan deneme kaydedilmez (surdurme kapsam disi). Bu yuzden cikis korunur:
+// Yarida kalan deneme saklanir (store.activeExams): her cevapta, soru degisiminde, 20 saniyede
+// bir ve sayfa arka plana giderken. Yeniden acilinca ayni soru, cevaplar ve kalan sureyle
+// surer; uygulama kapaliyken sure durur. Cikis yine de yanlislikla olmasin diye onay ister:
 //   - Geri (telefonun geri tusu da, ust bardaki geri dugmesi de): deneme basinda gecmise
 //     ayni URL'li bir koruma kaydi eklenir. Geri basilinca once o kayit duser ve onay
 //     sorulur. Iptal: kayit yeniden eklenir, deneme oldugu gibi surer. Onay: bir kez daha
 //     geri gidilir. URL degismedigi icin router (hashchange) hic tetiklenmez, ekran
-//     yeniden cizilmez.
+//     yeniden cizilmez. Hic cevap verilmediyse onay sorulmaz.
 //   - Geri hareketini js/backstack.js yonetir: acik bir katman (karalama tam ekrani) varsa
 //     geri once onu kapatir, bu korumaya hic ulasmaz. Katmanin kendi kapatma dugmesi
 //     (Kucult) de onay sormaz: koruma kaydi hala tepede kalir.
-//   - Sayfa kapatma / yenileme: beforeunload.
 
-import { el, clear, richText, fmtTime, emptyState, sharedStem, createTriageToast, CHOICE_LETTERS }
-  from '../ui.js';
+import {
+  el, clear, richText, fmtTime, emptyState, sharedStem, createTriageToast, CHOICE_LETTERS,
+  isCompactChoices, questionContext, shortExamTitle,
+} from '../ui.js';
 import { parseFigure } from '../svg.js';
 import { loadExam } from '../packs.js';
 import { createExam } from '../exam.js';
 import { createScratchpad } from '../scratchpad.js';
 import { setBackGuard, dropLayers } from '../backstack.js';
 import { createQuestionTimer } from '../timing.js';
-import { getSettings } from '../store.js';
+import { getSettings, getActiveExam, saveActiveExam } from '../store.js';
 
 export async function render(ctx) {
   const packId = ctx.params[0] || '';
@@ -41,7 +44,7 @@ export async function render(ctx) {
     );
   }
 
-  ctx.setTitle(data.entry.title || 'Deneme');
+  ctx.setTitle(shortExamTitle(data.entry.title) || 'Deneme');
 
   const settings = getSettings();
   const wantsTimer = Boolean(settings.showQuestionTimer);
@@ -55,12 +58,35 @@ export async function render(ctx) {
     sections: data.sections,
     durationMin: data.durationMin,
     triageMs,
+    saved: getActiveExam(packId),
   });
   const total = exam.questions.length;
 
   // ---------- olcum ve uyari ----------
 
   const timer = createQuestionTimer();
+
+  /** Hic dokunulmamis deneme saklanmaz; listede bos bir "yarim deneme" gorunmesin. */
+  function save() {
+    if (exam.finished) return;
+    const { answered, marked } = exam.counts();
+    if (answered === 0 && marked === 0) return;
+    saveActiveExam(exam.snapshot(timer.peek()));
+  }
+
+  function onHidden() {
+    if (document.visibilityState === 'hidden') save();
+  }
+  window.addEventListener('pagehide', save);
+  document.addEventListener('visibilitychange', onHidden);
+  const saveId = setInterval(save, 20000);
+  // Sayac yikilmadan once: son sorunun suresi de kayda girsin.
+  ctx.onLeave(() => {
+    clearInterval(saveId);
+    window.removeEventListener('pagehide', save);
+    document.removeEventListener('visibilitychange', onHidden);
+    save();
+  });
   ctx.onLeave(timer.destroy);
 
   const toast = createTriageToast(triageMinutes);
@@ -101,9 +127,8 @@ export async function render(ctx) {
   }
 
   function startCountdown() {
-    const endsAt = exam.startedAt + exam.limitMs;
     const tick = () => {
-      const left = Math.max(0, (endsAt - Date.now()) / 1000);
+      const left = Math.max(0, exam.leftMs() / 1000);
       ctx.setRight(`kalan ${fmtTime(left)}`, left <= 300);
       if (left <= 0) finishExam({ timedOut: true });
     };
@@ -115,15 +140,7 @@ export async function render(ctx) {
 
   // ---------- yarida cikis korumasi ----------
 
-  function onBeforeUnload(event) {
-    if (exam.finished) return;
-    event.preventDefault();
-    event.returnValue = '';
-  }
-  window.addEventListener('beforeunload', onBeforeUnload);
-  ctx.onLeave(() => window.removeEventListener('beforeunload', onBeforeUnload));
-
-  const LEAVE_MESSAGE = 'Deneme bitmedi. Çıkarsan bu deneme kaydedilmez. Yine de çıkılsın mı?';
+  const LEAVE_MESSAGE = 'Deneme bitmedi. Çıkarsan süre durur, sonra kaldığın yerden devam edersin. Çıkılsın mı?';
 
   const examHash = location.hash;
   /** Koruma kaydi su an gecmisin tepesinde mi? */
@@ -172,7 +189,8 @@ export async function render(ctx) {
       return;
     }
 
-    if (window.confirm(LEAVE_MESSAGE)) {
+    const { answered, marked } = exam.counts();
+    if ((answered === 0 && marked === 0) || window.confirm(LEAVE_MESSAGE)) {
       leaving = true;
       if (location.hash === examHash) history.back(); // deneme kaydindan da cik
     } else {
@@ -225,6 +243,7 @@ export async function render(ctx) {
     on: {
       click: () => {
         exam.toggleMark();
+        save();
         paintMark();
         paintMap();
       },
@@ -292,6 +311,7 @@ export async function render(ctx) {
     leaveQuestion();
     exam.goTo(i);
     showQuestion();
+    save();
     window.scrollTo(0, 0);
   }
 
@@ -326,6 +346,7 @@ export async function render(ctx) {
     body.append(el('div', { class: 'stem', html: richText(question.stem) }));
 
     scratch.reset();
+    scratch.setContext(() => questionContext(question));
     body.append(scratch.node);
 
     // Siklar hep acik; secim yalnizca vurgulanir, dogru/yanlis boyasi yok.
@@ -337,6 +358,7 @@ export async function render(ctx) {
         on: {
           click: () => {
             exam.pick(c);
+            save();
             paintChoices();
             paintMap();
           },
@@ -354,7 +376,9 @@ export async function render(ctx) {
     }
     paintChoices();
 
-    body.append(el('div', { class: 'choices' }, choiceButtons));
+    body.append(el('div', {
+      class: `choices${isCompactChoices(question.choices) ? ' compact' : ''}`,
+    }, choiceButtons));
 
     body.append(
       el('div', { class: 'btn-row' },
@@ -365,13 +389,17 @@ export async function render(ctx) {
           on: { click: () => go(i - 1) },
         }, '‹ Önceki'),
         el('button', {
-          class: 'btn',
+          class: i === total - 1 ? 'btn' : 'btn primary',
           type: 'button',
           disabled: i === total - 1,
           on: { click: () => go(i + 1) },
         }, 'Sonraki ›')
       ),
-      el('button', { class: 'btn primary', type: 'button', on: { click: confirmFinish } },
+      el('button', {
+        class: i === total - 1 ? 'btn primary' : 'btn quiet',
+        type: 'button',
+        on: { click: confirmFinish },
+      },
         'Denemeyi bitir')
     );
   }

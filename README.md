@@ -11,7 +11,8 @@ içindeki `branches` dizisinden gelir (bkz. *Dersler*).
 
 | Mod | Ne yapar |
 |---|---|
-| Günlük 10 soru | Tekrar zamanı gelenler önce; aynı gün hep aynı set gelir. Bitirince seri artar. |
+| Günlük 10 soru | Tekrar zamanı gelenler önce; aynı gün hep aynı set gelir, yarıda bırakılırsa kaldığı sorudan sürer. Bitirince seri artar. |
+| Deneme | 50 soru, 75 dk. Yarıda kalan deneme cevapları ve kalan süresiyle saklanır; uygulama kapalıyken süre durur. |
 | Sadece yanlışlarım | Son denemesi yanlış olan sorular. Üst üste 2 doğru cevaplanınca listeden düşer. |
 | Süreli mini test | 10 soru, geri sayımlı. Çözümler sonuç ekranında topluca. |
 | Konu seçip çöz | Ders → konu → alt konu, süresiz, çözüm anında görünür. |

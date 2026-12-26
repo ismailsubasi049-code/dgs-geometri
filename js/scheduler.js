@@ -6,7 +6,7 @@
 // Dogru cozulmus sorular Leitner vadesi gelene kadar havuza girmez.
 // Sureli mini test bunun disindadir, orada sorular karisik gelir.
 
-import { loadAllQuestions, loadExamQuestions, listTopics } from './packs.js';
+import { loadAllQuestions, loadExamQuestions, listTopics, getExamDate } from './packs.js';
 import * as store from './store.js';
 import { dayKey, daysBetween, seededRandom, hashSeed, shuffle } from './ui.js';
 
@@ -306,10 +306,14 @@ export async function overview() {
   const examQuestions = await loadExamQuestions();
   const wrongCount = [...all, ...examQuestions].filter((q) => store.getStat(q.id).lastWrong).length;
   const dueCount = all.filter((q) => store.isDue(q.id, today)).length;
-  const dailyTotal = Math.min(settings.dailyCount, all.length);
+  // Bugunun seti kurulduysa onun boyu; ayar gun ortasinda degisse de sayac tutar.
+  const dailyTotal = record && record.ids.length > 0
+    ? record.ids.length
+    : Math.min(settings.dailyCount, all.length);
 
   return {
     total: all.length,
+    examDate: await getExamDate(),
     topics: await listTopics(),
     wrongCount,
     dueCount,

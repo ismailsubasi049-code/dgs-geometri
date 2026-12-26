@@ -2,7 +2,7 @@
 
 import {
   el, clear, richText, fmtTime, fmtDay, emptyState, formulaCard, sharedStem, createTriageToast,
-  CHOICE_LETTERS,
+  CHOICE_LETTERS, isCompactChoices, questionContext, sameText, dayKey,
 } from '../ui.js';
 import { parseFigure } from '../svg.js';
 import { createSession, MODES } from '../quiz.js';
@@ -19,7 +19,9 @@ import { loadAllQuestions } from '../packs.js';
 import { loadAllCards, getCardFor } from '../formulas.js';
 import { createScratchpad } from '../scratchpad.js';
 import { createQuestionTimer, makeTimingRecord } from '../timing.js';
-import { getSettings, getSavedSession, saveSession, clearSession, addTimings } from '../store.js';
+import {
+  getSettings, getSavedSession, saveSession, clearSession, addTimings, getDaily,
+} from '../store.js';
 
 /**
  * Ogrenme havuzu bos ama konuda soru varsa: hepsi tekrar sirasina girmis demektir.
@@ -190,15 +192,22 @@ async function buildFor(mode, params, includeAll, scope) {
 }
 
 /**
- * Yarim kalan oturumun saklama anahtari. Gunluk rutin (state.daily ile takip edilir),
- * yanlislar (havuzu her seferinde yeniden hesaplanir) ve sureli test kaydedilmez.
+ * Yarim kalan oturumun saklama anahtari. Gunluk rutin gune bagli saklanir; o gun bitirilmis
+ * setin tekrari saklanmaz. Yanlislar (havuzu yeniden hesaplanir) ve sureli test kaydedilmez.
  * "Yine de bastan coz" turu da gecicidir, normal ilerlemeyi golgelemez.
  */
 function resumeKeyFor(mode, params, includeAll) {
   if (includeAll) return null;
+  if (mode === 'gunluk') return dailyFinished() ? null : `gunluk:${dayKey()}`;
   if (mode === 'altkonu') return `altkonu:${params[0] || ''}`;
   if (mode === 'konu') return `konu:${params[0] || ''}`;
   return null;
+}
+
+/** Bugunun seti bastan sona cozuldu mu? Oyleyse yeni tur yalnizca tekrar sayilir. */
+function dailyFinished() {
+  const record = getDaily();
+  return Boolean(record) && record.ids.length > 0 && record.done >= record.ids.length;
 }
 
 /**
@@ -248,7 +257,7 @@ export async function render(ctx) {
   const built = resumed
     ? {
         questions: resumed.questions,
-        title: mode === 'altkonu'
+        title: mode === 'gunluk' ? 'Günlük rutin' : mode === 'altkonu'
           ? (resumed.questions[0].subtopic || 'Alt konu')
           : (rest[0] || 'Serbest çözme'),
         empty: null,
@@ -299,6 +308,7 @@ export async function render(ctx) {
     scope,
     totalSeconds: settings.testMinutes * 60,
     triageMs,
+    countsForDaily: mode !== 'gunluk' || !dailyFinished(),
   });
 
   if (resumed) {
@@ -426,7 +436,8 @@ export async function render(ctx) {
   const body = el('div', { class: 'stack' });
 
   // Devam ettirilen oturumda listeyi bosaltip bastan kurmak icin kucuk bir cikis.
-  const restartLink = resumed
+  // Gunluk rutinde yok: cevaplar gune zaten islendi, bastan cozmek ayni sorulari iki kez sayardi.
+  const restartLink = resumed && mode !== 'gunluk'
     ? el('button', {
         class: 'linklike',
         type: 'button',
@@ -629,7 +640,8 @@ export async function render(ctx) {
     body.append(
       el('div', { class: 'qmeta' },
         el('span', { class: 'chip' }, question.topic || 'Soru'),
-        question.subtopic ? el('span', null, question.subtopic) : null,
+        question.subtopic && !sameText(question.subtopic, question.topic)
+          ? el('span', null, question.subtopic) : null,
         // label, alt konu paketi icindeki sorunun kendi basligi (varsa).
         question.label && question.label !== question.subtopic
           ? el('span', { class: 'muted' }, question.label)
@@ -652,6 +664,7 @@ export async function render(ctx) {
 
     // karalama alani: clear(body) node'u sadece DOM'dan soker, nesne yasar.
     scratch.reset();
+    scratch.setContext(() => questionContext(question));
     body.append(scratch.node);
 
     // ---------- "soru ne istiyor?" kapisi ----------
@@ -659,7 +672,9 @@ export async function render(ctx) {
     const asksSlot = el('div');
     body.append(asksSlot);
 
-    const choicesWrap = el('div', { class: 'choices' });
+    const choicesWrap = el('div', {
+      class: `choices${isCompactChoices(question.choices) ? ' compact' : ''}`,
+    });
     const choiceButtons = [];
 
     function unlockChoices() {

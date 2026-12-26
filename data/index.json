@@ -1,5 +1,6 @@
 {
   "schemaVersion": 3,
+  "examDate": "2027-07-18",
   "branches": [
     { "id": "mat", "title": "Matematik", "emoji": "🔢" },
     { "id": "geo", "title": "Geometri", "emoji": "📐" },
