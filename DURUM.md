@@ -2766,6 +2766,12 @@ henüz sınanmadı.
   tekrarlar; seriyi sürdürür, ertesi gün kalkar. Sete başlandıktan sonra düğme çıkmaz.
 - `sw.js` VERSION **v76 → v77** (`lesson.js` kabuk listesine eklendi).
 
+### v78: "Önce oku" — Sayılar ve Bölünebilme
+
+- `sayilar.json` (5 bölüm) ve `bolunebilme.json` (4 bölüm) dosyalarına `lesson` eklendi; her bölümde
+  şekil ve çözümlü örnek var. Örnekler paket sorularıyla aynı değil, sonuçları hesapla doğrulandı.
+- `sw.js` VERSION **v77 → v78**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

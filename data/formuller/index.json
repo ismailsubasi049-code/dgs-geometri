@@ -5,8 +5,8 @@
     { "id": "geo", "title": "Geometri", "emoji": "📐" }
   ],
   "sets": [
-    { "topicId": "sayilar", "branchId": "mat", "title": "Sayılar", "file": "sayilar.json", "cardCount": 6 },
-    { "topicId": "bolunebilme", "branchId": "mat", "title": "Bölünebilme", "file": "bolunebilme.json", "cardCount": 4 },
+    { "topicId": "sayilar", "branchId": "mat", "title": "Sayılar", "file": "sayilar.json", "cardCount": 6, "lesson": true },
+    { "topicId": "bolunebilme", "branchId": "mat", "title": "Bölünebilme", "file": "bolunebilme.json", "cardCount": 4, "lesson": true },
     { "topicId": "ebob-ekok", "branchId": "mat", "title": "EBOB - EKOK", "file": "ebob-ekok.json", "cardCount": 4 },
     { "topicId": "rasyonel", "branchId": "mat", "title": "Rasyonel Sayılar", "file": "rasyonel.json", "cardCount": 4 },
     { "topicId": "uslu", "branchId": "mat", "title": "Üslü Sayılar", "file": "uslu.json", "cardCount": 4 },
