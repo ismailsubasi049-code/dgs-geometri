@@ -415,6 +415,17 @@
       "version": 1,
       "mode": "deneme",
       "durationMin": 75
+    },
+    {
+      "id": "deneme-sayisal-10",
+      "topicId": "deneme",
+      "topic": "Denemeler",
+      "title": "DGS Deneme 10 — Sayısal (50 soru)",
+      "file": "packs/deneme-sayisal-10.json",
+      "count": 50,
+      "version": 1,
+      "mode": "deneme",
+      "durationMin": 75
     }
   ]
 }

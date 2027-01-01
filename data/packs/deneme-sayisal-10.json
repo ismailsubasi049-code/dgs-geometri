@@ -1,0 +1,921 @@
+{
+  "id": "deneme-sayisal-10",
+  "topicId": "deneme",
+  "topic": "Denemeler",
+  "subtopicId": "",
+  "subtopic": "",
+  "title": "DGS Deneme 10 — Sayısal (50 soru)",
+  "version": 1,
+  "mode": "deneme",
+  "durationMin": 75,
+  "sections": [
+    {
+      "from": 1,
+      "to": 5,
+      "title": "Temel işlem"
+    },
+    {
+      "from": 6,
+      "to": 16,
+      "title": "Sayılar, cebir ve tanımlı sayı"
+    },
+    {
+      "from": 17,
+      "to": 21,
+      "title": "Problemler"
+    },
+    {
+      "from": 22,
+      "to": 25,
+      "title": "Mantık, sayma ve olasılık"
+    },
+    {
+      "from": 26,
+      "to": 42,
+      "title": "Ortak köklü sorular"
+    },
+    {
+      "from": 43,
+      "to": 50,
+      "title": "Geometri"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "dns10-b1",
+      "label": "Soru 26 – 27",
+      "stem": "**26 – 27.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\nn, 1’den büyük bir doğal sayı olmak üzere; daire içine yazılan n gösterimi n sayısının pozitif tam sayı bölenlerinin sayısını, eşkenar dörtgen içine yazılan n gösterimi ise n sayısını bölen en büyük asal sayıyı göstermektedir.",
+      "figure": "<svg viewBox='0 0 320 112' xmlns='http://www.w3.org/2000/svg'><circle cx='34' cy='28' r='17' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='34' y='33' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>n</text><text x='60' y='33' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='start'>: pozitif bölen sayısı</text><polygon points='34,58 58,80 34,102 10,80' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><text x='34' y='85' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>n</text><text x='66' y='85' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='start'>: en büyük asal bölen</text><line x1='206' y1='10' x2='206' y2='104' stroke='currentColor' stroke-width='1' stroke-dasharray='3 3' stroke-linecap='round'/><text x='262' y='16' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>Örnek</text><circle cx='236' cy='40' r='17' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='236' y='45' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>20</text><text x='262' y='45' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='start'>= 6</text><polygon points='236,62 260,84 236,106 212,84' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><text x='236' y='89' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>20</text><text x='266' y='89' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='start'>= 5</text></svg>"
+    },
+    {
+      "id": "dns10-b2",
+      "label": "Soru 28 – 29",
+      "stem": "**28 – 29.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\nBir fotokopi dükkânında bir siyah beyaz sayfa 2 TL’ye, bir renkli sayfa 5 TL’ye basılmaktadır. Toplam sayfa sayısı 100’den fazla olan siparişlerde, siparişin toplam tutarı üzerinden %20 indirim yapılmaktadır."
+    },
+    {
+      "id": "dns10-b3",
+      "label": "Soru 30 – 31",
+      "stem": "**30 – 31.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\nBir atölyedeki A, B ve C makinelerinin bir saatte ürettikleri ürün sayıları ile ürettikleri ürünlerdeki hatalı ürün oranları aşağıdaki tabloda verilmiştir.",
+      "figure": "<svg viewBox='0 0 304 120' xmlns='http://www.w3.org/2000/svg'><rect x='136' y='8' width='162' height='32' fill='#0284c7' fill-opacity='0.18' stroke='currentColor' stroke-width='0'/><rect x='6' y='40' width='130' height='72' fill='#0284c7' fill-opacity='0.18' stroke='currentColor' stroke-width='0'/><line x1='6' y1='40' x2='6' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='136' y1='8' x2='136' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='190' y1='8' x2='190' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='244' y1='8' x2='244' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='298' y1='8' x2='298' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='136' y1='8' x2='298' y2='8' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='6' y1='40' x2='298' y2='40' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='6' y1='76' x2='298' y2='76' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='6' y1='112' x2='298' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><text x='163' y='30' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='bold'>A</text><text x='217' y='30' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='bold'>B</text><text x='271' y='30' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='bold'>C</text><text x='12' y='63' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='start'>Saatlik üretim (adet)</text><text x='12' y='99' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='start'>Hatalı ürün oranı</text><text x='163' y='64' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>40</text><text x='163' y='100' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>%5</text><text x='217' y='64' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>50</text><text x='217' y='100' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>%4</text><text x='271' y='64' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>x</text><text x='271' y='100' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>%10</text></svg>"
+    },
+    {
+      "id": "dns10-b4",
+      "label": "Soru 32 – 33",
+      "stem": "**32 – 33.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\nBir okulda yalnızca 9, 10 ve 11. sınıflar bulunmaktadır. Okuldaki öğrencilerin sınıflara göre sayıca dağılımı Grafik 1’de, okulun spor kulübüne üye olan öğrencilerin sınıflara göre sayıca dağılımı Grafik 2’de verilmiştir.",
+      "figure": "<svg viewBox='0 0 320 172' xmlns='http://www.w3.org/2000/svg'><circle cx='82' cy='78' r='64' fill='none' stroke='currentColor' stroke-width='1.6'/><path d='M82 78L82.0 14.0A64 64 0 0 1 146.0 78.0Z' fill='#0284c7' fill-opacity='0.10' stroke='currentColor' stroke-width='1.6'/><text x='111.868' y='48.1318' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle' font-weight='bold'>11</text><polyline points='82.0,68.0 92.0,68.0 92.0,78.0' fill='none' stroke='#0284c7' stroke-width='1.4'/><path d='M82 78L146.0 78.0A64 64 0 0 1 26.6 110.0Z' fill='#0284c7' fill-opacity='0.34' stroke='currentColor' stroke-width='1.6'/><text x='92.9325' y='118.801' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle' font-weight='bold'>9</text><text x='92.2699' y='131.328' font-family='system-ui, sans-serif' font-size='12.5' fill='currentColor' text-anchor='middle'>150°</text><path d='M82 78L26.6 110.0A64 64 0 0 1 82.0 14.0Z' fill='#0284c7' fill-opacity='0.20' stroke='currentColor' stroke-width='1.6'/><text x='45.4191' y='60.88' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle' font-weight='bold'>10</text><text x='82' y='164' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>Grafik 1: Tüm öğrenciler</text><circle cx='238' cy='78' r='64' fill='none' stroke='currentColor' stroke-width='1.6'/><path d='M238 78L238.0 14.0A64 64 0 0 1 298.9 97.8Z' fill='#0284c7' fill-opacity='0.10' stroke='currentColor' stroke-width='1.6'/><text x='272.173' y='53.172' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle' font-weight='bold'>11</text><text x='270.102' y='69.6767' font-family='system-ui, sans-serif' font-size='12.5' fill='currentColor' text-anchor='middle'>108°</text><path d='M238 78L298.9 97.8A64 64 0 0 1 218.2 138.9Z' fill='#0284c7' fill-opacity='0.34' stroke='currentColor' stroke-width='1.6'/><text x='257.177' y='115.636' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle' font-weight='bold'>9</text><polyline points='247.5,81.1 244.4,90.6 234.9,87.5' fill='none' stroke='#0284c7' stroke-width='1.4'/><path d='M238 78L218.2 138.9A64 64 0 0 1 238.0 14.0Z' fill='#0284c7' fill-opacity='0.20' stroke='currentColor' stroke-width='1.6'/><text x='196.28' y='75.3922' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle' font-weight='bold'>10</text><text x='238' y='164' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>Grafik 2: Kulüp üyeleri</text></svg>"
+    },
+    {
+      "id": "dns10-b5",
+      "label": "Soru 34 – 36",
+      "stem": "**34 – 36.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\n30 sorudan oluşan bir bilgi yarışmasında her doğru cevap için yarışmacının puanına 5 puan eklenmekte, her yanlış cevap için yarışmacının puanından 2 puan silinmektedir. Boş bırakılan sorular puanı değiştirmemektedir. Yarışmacılar yarışmaya 0 puanla başlamaktadır."
+    },
+    {
+      "id": "dns10-b6",
+      "label": "Soru 37 – 39",
+      "stem": "**37 – 39.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\n3 × 3 boyutundaki bir tablonun karelerine 1’den 9’a kadar olan rakamlar, her karede farklı bir rakam olacak şekilde yerleştiriliyor. Daha sonra her satırın sağına o satırdaki **en büyük** rakam, her sütunun altına ise o sütundaki **en küçük** rakam yazılıyor.\nÖrneğin rakamların yerleştirildiği bir tablo şekilde verilmiştir.",
+      "figure": "<svg viewBox='0 0 290 148' xmlns='http://www.w3.org/2000/svg'><rect x='86' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='105' y='33' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>2</text><rect x='124' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='33' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>8</text><rect x='162' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='181' y='33' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>5</text><rect x='86' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='105' y='71' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>9</text><rect x='124' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='71' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>1</text><rect x='162' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='181' y='71' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>6</text><rect x='86' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='105' y='109' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>3</text><rect x='124' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='109' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>7</text><rect x='162' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='181' y='109' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>4</text><text x='218' y='33' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>8</text><text x='218' y='71' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>9</text><text x='218' y='109' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>7</text><text x='105' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>2</text><text x='143' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>1</text><text x='181' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>4</text></svg>"
+    },
+    {
+      "id": "dns10-b7",
+      "label": "Soru 40 – 42",
+      "stem": "**40 – 42.** soruları aşağıdaki bilgilere göre birbirinden bağımsız olarak cevaplayınız.\n\nA ve B kutularındaki toplarla oynanan bir oyunda her hamlede, top sayısı fazla olan kutudan diğerine, diğer kutuda o anda bulunan top sayısı kadar top aktarılıyor. İki kutudaki top sayısı eşit olduğunda oyun bitiyor.\nÖrneğin başlangıçta A kutusunda 6, B kutusunda 10 top varsa birinci hamleden sonra kutularda sırasıyla 12 ve 4, ikinci hamleden sonra 8 ve 8 top olur; oyun 2 hamlede biter."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dns10-01",
+      "no": 1,
+      "difficulty": 1,
+      "stem": "Yukarıdaki işlemin sonucu kaçtır?",
+      "asks": "İşlemin sonucu isteniyor.",
+      "figure": "<svg viewBox='0 0 320 122' xmlns='http://www.w3.org/2000/svg'><line x1='92' y1='70' x2='228' y2='70' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='118' y='40' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>4</text><text x='140' y='40' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>+</text><text x='168' y='29' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>2</text><line x1='159' y1='35' x2='177' y2='35' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='168' y='52' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>3</text><text x='126' y='88' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>3</text><line x1='117' y1='94' x2='135' y2='94' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='126' y='111' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>4</text><text x='160' y='99' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>−</text><text x='194' y='88' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>1</text><line x1='185' y1='94' x2='203' y2='94' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='194' y='111' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>6</text></svg>",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 3,
+      "solution": "1. Pay: 4 + 2/3 = 14/3\n\n2. Payda: 3/4 − 1/6 = 9/12 − 2/12 = 7/12\n\n3. (14/3) : (7/12) = (14/3) · (12/7) = **8**\n\nNot: Büyük kesir çizgisi bölme demektir: payda ters çevrilip çarpılır. Çevrilmeden çarpılırsa şıklarda olmayan 49/18 bulunur."
+    },
+    {
+      "id": "dns10-02",
+      "no": 2,
+      "difficulty": 1,
+      "stem": "Yukarıdaki işlemin sonucu kaçtır?",
+      "asks": "İşlemin sonucu isteniyor; işarete dikkat.",
+      "figure": "<svg viewBox='0 0 320 92' xmlns='http://www.w3.org/2000/svg'><text x='118' y='44' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>9³ + 3⁵</text><line x1='76' y1='50' x2='160' y2='50' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='118' y='69' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>3⁴ + 3³</text><text x='172' y='56' font-family='system-ui, sans-serif' font-size='20' fill='currentColor' text-anchor='middle'>·</text><text x='214' y='57' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>(−3)⁻¹</text></svg>",
+      "choices": [
+        "−9",
+        "−3",
+        "−1/3",
+        "3",
+        "9"
+      ],
+      "answer": 1,
+      "solution": "1. 9³ = 3⁶ → pay: 3⁶ + 3⁵ = 3⁵ · (3 + 1) = 4 · 3⁵\n\n2. Payda: 3⁴ + 3³ = 3³ · (3 + 1) = 4 · 3³\n\n3. Kesir: 3⁵ / 3³ = 9\n\n4. 9 · (−3)⁻¹ = 9 · (−1/3) = **−3**\n\nNot: Negatif üs sayıyı negatif yapmaz, ters çevirir. Buradaki eksi, tabandaki eksiden gelir. İşareti kaçıran D şıkkını bulur."
+    },
+    {
+      "id": "dns10-03",
+      "no": 3,
+      "difficulty": 2,
+      "stem": "Yukarıdaki işlemin sonucu kaçtır?",
+      "asks": "İşlemin sonucu isteniyor.",
+      "figure": "<svg viewBox='0 0 320 116' xmlns='http://www.w3.org/2000/svg'><line x1='84' y1='62' x2='236' y2='62' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='122' y='26' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>6</text><line x1='108' y1='32' x2='136' y2='32' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='122' y='49' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>√3</text><text x='156' y='37' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>+</text><text x='190' y='38' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>√27</text><text x='116' y='95' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>√12</text><text x='150' y='95' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>−</text><text x='186' y='84' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>3</text><line x1='172' y1='90' x2='200' y2='90' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='186' y='107' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>√3</text></svg>",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "9",
+        "15"
+      ],
+      "answer": 0,
+      "solution": "1. 6/√3 = 6√3/3 = 2√3 ve √27 = 3√3 → pay: 5√3\n\n2. √12 = 2√3 ve 3/√3 = √3 → payda: √3\n\n3. 5√3 / √3 = **5**\n\nNot: Paydasında kök olan terim önce √3 ile genişletilir: 6/√3 = 2√3. Her terim √3 cinsinden yazılınca kökler sadeleşir."
+    },
+    {
+      "id": "dns10-04",
+      "no": 4,
+      "difficulty": 1,
+      "stem": "Yukarıdaki işlemin sonucu kaçtır?",
+      "asks": "İşlemin sonucu isteniyor; virgül kaydırmaya dikkat.",
+      "figure": "<svg viewBox='0 0 320 100' xmlns='http://www.w3.org/2000/svg'><line x1='96' y1='62' x2='224' y2='62' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='132' y='26' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>0,36</text><line x1='111' y1='32' x2='153' y2='32' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='132' y='49' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>0,9</text><text x='166' y='37' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>+</text><text x='198' y='38' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>0,2</text><text x='160' y='88' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>1,5 · 0,04</text></svg>",
+      "choices": [
+        "0,01",
+        "0,1",
+        "1",
+        "6",
+        "10"
+      ],
+      "answer": 4,
+      "solution": "1. 0,36 / 0,9 = 3,6 / 9 = 0,4\n\n2. Pay: 0,4 + 0,2 = 0,6\n\n3. Payda: 1,5 · 0,04 = 0,06\n\n4. 0,6 / 0,06 = **10**\n\nNot: 1,5 · 0,04 çarpımında toplam üç ondalık basamak vardır: 15 · 4 = 60 → 0,060. Payda 0,6 alınırsa sonuç 1 çıkar (C şıkkı)."
+    },
+    {
+      "id": "dns10-05",
+      "no": 5,
+      "difficulty": 2,
+      "stem": "A ve B sıfırdan farklı birer rakam olmak üzere yukarıdaki çarpma işlemi veriliyor.\nBuna göre A + B toplamı kaçtır?",
+      "asks": "A ile B rakamlarının toplamı isteniyor.",
+      "figure": "<svg viewBox='0 0 320 106' xmlns='http://www.w3.org/2000/svg'><text x='196' y='34' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>A</text><text x='216' y='34' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>B</text><text x='216' y='60' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>6</text><text x='176' y='92' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>B</text><text x='196' y='92' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>B</text><text x='216' y='92' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>B</text><text x='150' y='60' font-family='system-ui, sans-serif' font-size='18' fill='currentColor' text-anchor='middle'>×</text><line x1='140' y1='70' x2='230' y2='70' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/></svg>",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "solution": "1. (10A + B) · 6 = 111B\n\n2. 60A + 6B = 111B → 60A = 105B → 4A = 7B\n\n3. A ve B rakam olduğundan A = 7, B = 4\n\n4. Sağlama: 74 · 6 = 444 ✓\n\n5. A + B = **11**\n\nNot: BBB sayısı 100B + 10B + B = 111B olarak yazılır. 4A = 7B eşitliğinde A, 7’nin katı; B, 4’ün katı olmak zorundadır."
+    },
+    {
+      "id": "dns10-06",
+      "no": 6,
+      "difficulty": 2,
+      "stem": "x, y ve z gerçel sayıları için\n   x · y < y < 0\n   y/z > 1\nolduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+      "asks": "x, y ve z’nin sıralaması isteniyor.",
+      "choices": [
+        "x < y < z",
+        "x < z < y",
+        "y < x < z",
+        "y < z < x",
+        "z < y < x"
+      ],
+      "answer": 3,
+      "solution": "1. x · y < y eşitsizliğinde her iki taraf y’ye bölünür; y negatif olduğu için yön değişir: x > 1\n\n2. y/z > 1 → y ile z aynı işaretli, yani z de negatif.\n\n3. Her iki taraf z ile çarpılır; z negatif olduğu için yön değişir: y < z\n\n4. y < z < 0 ve x > 1 → **y < z < x**\n\nNot: Negatif sayıyla çarparken ya da bölerken eşitsizlik yön değiştirir. İkinci adımda yön değiştirilmezse z < y < x bulunur (E şıkkı)."
+    },
+    {
+      "id": "dns10-07",
+      "no": 7,
+      "difficulty": 1,
+      "stem": "x ve y gerçel sayıları için yukarıdaki eşitlikler veriliyor.\nBuna göre x · y çarpımı kaçtır?",
+      "asks": "x ile y’nin çarpımı isteniyor.",
+      "figure": "<svg viewBox='0 0 320 78' xmlns='http://www.w3.org/2000/svg'><text x='74' y='36' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle'>x + 2y</text><line x1='43' y1='42' x2='105' y2='42' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='74' y='60' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle'>3</text><text x='124' y='48' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>=</text><text x='176' y='36' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle'>2x − y</text><line x1='145' y1='42' x2='207' y2='42' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><text x='176' y='60' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle'>2</text><text x='226' y='48' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>=</text><text x='248' y='48' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>5</text></svg>",
+      "choices": [
+        "28",
+        "30",
+        "35",
+        "42",
+        "45"
+      ],
+      "answer": 0,
+      "solution": "1. x + 2y = 15 ve 2x − y = 10\n\n2. İkinci eşitlik 2 ile çarpılır: 4x − 2y = 20\n\n3. Taraf tarafa toplanır: 5x = 35 → x = 7\n\n4. y = 2 · 7 − 10 = 4\n\n5. x · y = **28**\n\nNot: Üçlü eşitlikte her kesir ayrı ayrı 5’e eşitlenir; iki bilinmeyenli iki denklem oluşur."
+    },
+    {
+      "id": "dns10-08",
+      "no": 8,
+      "difficulty": 3,
+      "stem": "a, b ve c birer tam sayı olmak üzere\n   b + c\nifadesi tek sayıya,\n   a · b + c\nifadesi çift sayıya eşittir.\nBuna göre\n   I. a + b · c\n   II. a · c + b\n   III. (a + b)² + c\nifadelerinden hangileri tek sayıdır?",
+      "asks": "Tek olan ifadeler isteniyor.",
+      "choices": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "solution": "1. b + c tek → biri tek, diğeri çift. İki durum denenir.\n\n2. c tek, b çift olsaydı a · b + c = çift + tek = tek olurdu. ✗\n\n3. O hâlde c çift, b tek. a · b + c çift olduğundan a · b çift → a çift.\n\n4. I. a + b · c = çift + çift = çift ✗\n\n5. II. a · c + b = çift + tek = tek ✓\n\n6. III. (a + b)² + c = tek + çift = tek ✓\n\n7. Cevap: **II ve III**\n\nNot: Önce harflerin tek mi çift mi olduğu kesinleştirilir, sonra öncüllere bakılır. İkinci bilgi olmadan b ile c’den hangisinin tek olduğu bilinemez."
+    },
+    {
+      "id": "dns10-09",
+      "no": 9,
+      "difficulty": 2,
+      "stem": "|x − 3| ≤ 4\n|x + 1| > 3\neşitsizliklerinin ikisini de sağlayan x tam sayılarının toplamı kaçtır?",
+      "asks": "İki eşitsizliği birlikte sağlayan tam sayıların toplamı isteniyor.",
+      "choices": [
+        "18",
+        "25",
+        "27",
+        "28",
+        "30"
+      ],
+      "answer": 1,
+      "solution": "1. |x − 3| ≤ 4 → −4 ≤ x − 3 ≤ 4 → −1 ≤ x ≤ 7\n\n2. |x + 1| > 3 → x + 1 > 3 ya da x + 1 < −3 → x > 2 ya da x < −4\n\n3. Ortak tam sayılar: 3, 4, 5, 6, 7\n\n4. Toplam: 3 + 4 + 5 + 6 + 7 = **25**\n\nNot: Yalnız ilk eşitsizlik kullanılırsa −1’den 7’ye kadar toplanır ve 27 bulunur (C şıkkı). x > 2 kesin eşitsizlik olduğundan 2 alınmaz."
+    },
+    {
+      "id": "dns10-10",
+      "no": 10,
+      "difficulty": 3,
+      "stem": "a, b ve c gerçel sayıları için\n   a < 0 < b < c\n   a + b > 0\nolduğu biliniyor.\nBuna göre\n   I. a · b > a · c\n   II. a + c > b\n   III. a² < b · c\nifadelerinden hangileri her zaman doğrudur?",
+      "asks": "“Her zaman doğru” olanlar isteniyor; bir karşı örnek yeter.",
+      "choices": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "solution": "1. I. b < c eşitsizliği negatif a ile çarpılır, yön değişir: a · b > a · c ✓\n\n2. II. a = −2, b = 3, c = 4 için a + c = 2 < 3. Her zaman doğru değil ✗\n\n3. III. a + b > 0 → |a| < b. Öyleyse a² < b² ve b < c olduğundan b² < b · c → a² < b · c ✓\n\n4. Cevap: **I ve III**\n\nNot: II’yi çürütmek için c ile b’yi birbirine yakın seçmek yeter. Yalnız c’nin çok büyük olduğu örnek denenirse II yanlışlıkla doğru sanılır."
+    },
+    {
+      "id": "dns10-11",
+      "no": 11,
+      "difficulty": 2,
+      "stem": "4ˣ⁺¹ + 2²ˣ⁺³ = 3 · 8ˣ⁻¹\neşitliğini sağlayan x gerçel sayısı kaçtır?",
+      "asks": "x’in değeri isteniyor.",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 4,
+      "solution": "1. 4ˣ⁺¹ = 4 · 4ˣ ve 2²ˣ⁺³ = 8 · 4ˣ\n\n2. Sol taraf: 12 · 4ˣ = 3 · 4ˣ⁺¹\n\n3. 3 · 4ˣ⁺¹ = 3 · 8ˣ⁻¹ → 2²ˣ⁺² = 2³ˣ⁻³\n\n4. 2x + 2 = 3x − 3 → x = **5**\n\nNot: 8ˣ⁻¹ = 2³⁽ˣ⁻¹⁾ = 2³ˣ⁻³ olur; 3 çarpanı −1’e de dağıtılır. 2³ˣ⁻¹ yazılırsa x = 3 çıkar (C şıkkı)."
+    },
+    {
+      "id": "dns10-12",
+      "no": 12,
+      "difficulty": 2,
+      "stem": "A ve B kümeleri için\n   s(A ∪ B) = 14\n   s(A ∩ B) = 3\nolduğu biliniyor. A kümesinin alt küme sayısı, B kümesinin alt küme sayısının 8 katıdır.\nBuna göre A \\ B kümesinin eleman sayısı kaçtır?",
+      "asks": "Yalnız A’da bulunan eleman sayısı isteniyor.",
+      "choices": [
+        "4",
+        "7",
+        "10",
+        "13",
+        "14"
+      ],
+      "answer": 1,
+      "solution": "1. Alt küme sayıları 2ˢ⁽ᴬ⁾ ve 2ˢ⁽ᴮ⁾ → 2ˢ⁽ᴬ⁾ = 8 · 2ˢ⁽ᴮ⁾ → s(A) = s(B) + 3\n\n2. s(A) + s(B) = s(A ∪ B) + s(A ∩ B) = 14 + 3 = 17\n\n3. s(B) + 3 + s(B) = 17 → s(B) = 7, s(A) = 10\n\n4. s(A \\ B) = 10 − 3 = **7**\n\nNot: C şıkkındaki 10, A kümesinin tüm elemanlarıdır; soru kesişim dışında kalanları istiyor. A şıkkındaki 4 ise s(B \\ A) değeridir."
+    },
+    {
+      "id": "dns10-13",
+      "no": 13,
+      "difficulty": 2,
+      "stem": "Gerçel sayılar kümesi üzerinde tanımlı f fonksiyonu, k bir gerçel sayı olmak üzere\n   f(x) = x² − k · x + 3\nbiçiminde veriliyor.\nf(2) = f(6) olduğuna göre f(1) kaçtır?",
+      "asks": "f(1) değeri isteniyor, k değil.",
+      "choices": [
+        "−4",
+        "−2",
+        "1",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "solution": "1. f(2) = 4 − 2k + 3 = 7 − 2k\n\n2. f(6) = 36 − 6k + 3 = 39 − 6k\n\n3. 7 − 2k = 39 − 6k → 4k = 32 → k = 8\n\n4. f(1) = 1 − 8 + 3 = **−4**\n\nNot: E şıkkındaki 8, k’nin değeridir; burada durma. Bulunan k yerine yazılıp f(1) hesaplanmalıdır."
+    },
+    {
+      "id": "dns10-14",
+      "no": 14,
+      "difficulty": 2,
+      "stem": "Dört basamaklı A35B doğal sayısı 36 ile tam bölünmektedir.\nBuna göre A · B çarpımının alabileceği değerlerin toplamı kaçtır?",
+      "asks": "A · B’nin alabileceği bütün değerlerin toplamı isteniyor.",
+      "choices": [
+        "16",
+        "24",
+        "32",
+        "36",
+        "40"
+      ],
+      "answer": 4,
+      "solution": "1. 36 = 4 · 9 → sayı hem 4’e hem 9’a bölünmeli.\n\n2. 4 ile bölünme: 5B → 52 ya da 56 → B = 2 ya da B = 6\n\n3. 9 ile bölünme: A + 3 + 5 + B = 9’un katı\n\n4. B = 2 → A + 10 → A = 8 → A · B = 16\n\n5. B = 6 → A + 14 → A = 4 → A · B = 24\n\n6. Toplam: 16 + 24 = **40**\n\nNot: A ve B şıkları tek tek durumların çarpımıdır. “Alabileceği değerlerin toplamı” dendiğinde bütün durumlar bulunup toplanır."
+    },
+    {
+      "id": "dns10-15",
+      "no": 15,
+      "difficulty": 2,
+      "stem": "Üç basamaklı ABA ve BAB doğal sayıları için\n   ABA + BAB = 999\n   ABA − BAB = 455\neşitlikleri veriliyor.\nBuna göre A · B çarpımı kaçtır?",
+      "asks": "A ile B’nin çarpımı isteniyor.",
+      "choices": [
+        "8",
+        "14",
+        "18",
+        "20",
+        "24"
+      ],
+      "answer": 1,
+      "solution": "1. ABA = 101A + 10B ve BAB = 101B + 10A\n\n2. Toplam: 111A + 111B = 999 → A + B = 9\n\n3. Fark: 91A − 91B = 455 → A − B = 5\n\n4. A = 7, B = 2 → sağlama: 727 + 272 = 999 ✓\n\n5. A · B = **14**\n\nNot: Basamak çözümlemesinde toplam 111’in, fark 91’in katı çıkar. Bu iki sonucu bilmek soruyu iki satıra indirir."
+    },
+    {
+      "id": "dns10-16",
+      "no": 16,
+      "difficulty": 2,
+      "stem": "Üç basamaklı bir doğal sayının yüzler ve birler basamağındaki rakamların toplamı, onlar basamağındaki rakamın 2 katına eşitse bu sayıya **terazi sayı** denir.\nÖrneğin 246 ve 963 birer terazi sayıdır.\nBuna göre rakamları birbirinden farklı ve 5 ile tam bölünebilen kaç terazi sayı vardır?",
+      "asks": "Koşulu sağlayan sayıların adedi isteniyor; rakamlar farklı olmalı.",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "solution": "1. 5 ile bölünme: birler basamağı 0 ya da 5.\n\n2. Birler 0: yüzler çift olmalı → 210, 420, 630, 840 → 4 sayı\n\n3. Birler 5: yüzler tek olmalı → 135, 345, 555, 765, 975\n\n4. 555’in rakamları farklı değil, çıkarılır → 4 sayı\n\n5. Toplam: 4 + 4 = **8**\n\nNot: 555 de bir terazi sayıdır ama rakamları aynıdır. Bu koşulu atlayan 9 bulur (D şıkkı)."
+    },
+    {
+      "id": "dns10-17",
+      "no": 17,
+      "difficulty": 1,
+      "stem": "Bir otobüsteki yolcuların 1/4’ü ilk durakta inmiş, aynı durakta otobüse 6 yolcu binmiştir. İkinci durakta otobüsteki yolcuların yarısı inmiş ve 3 yolcu binmiştir.\nSon durumda otobüste 24 yolcu olduğuna göre başlangıçta otobüste kaç yolcu vardı?",
+      "asks": "Başlangıçtaki yolcu sayısı isteniyor.",
+      "choices": [
+        "48",
+        "52",
+        "56",
+        "60",
+        "64"
+      ],
+      "answer": 0,
+      "solution": "1. Sondan başa gidilir: 3 yolcu binmeden önce 24 − 3 = 21 yolcu\n\n2. Bu, yarısı indikten sonra kalan sayıdır: öncesi 42 yolcu\n\n3. 6 yolcu binmeden önce 42 − 6 = 36 yolcu\n\n4. 36, başlangıcın 3/4’ü: 36 · 4/3 = **48**\n\nNot: Son durum verilip başlangıç sorulduğunda işlemleri tersten yapmak denklem kurmaktan hızlıdır."
+    },
+    {
+      "id": "dns10-18",
+      "no": 18,
+      "difficulty": 2,
+      "stem": "Bir duvarı Kemal tek başına 12 saatte, Levent ise tek başına 18 saatte örmektedir. İkisi birlikte çalışmaya başladıktan bir süre sonra Kemal işi bırakmış, kalan kısmı Levent tek başına 3 saatte tamamlamıştır.\nBuna göre duvarın örülmesi toplam kaç saat sürmüştür?",
+      "asks": "Toplam süre isteniyor; birlikte çalıştıkları süre değil.",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "solution": "1. İş 36 birim alınır: Kemal saatte 3, Levent saatte 2 birim.\n\n2. Levent’in son 3 saatte yaptığı iş: 3 · 2 = 6 birim\n\n3. Birlikte yapılan iş: 36 − 6 = 30 birim → 30 / 5 = 6 saat\n\n4. Toplam süre: 6 + 3 = **9** saat\n\nNot: A şıkkındaki 6 yalnızca birlikte çalışılan süredir. Son 3 saati eklemeyi unutma."
+    },
+    {
+      "id": "dns10-19",
+      "no": 19,
+      "difficulty": 3,
+      "stem": "Bir manavın, kilogramını aynı fiyattan aldığı domateslerin %10’u çürümüştür. Manav, kalan domateslerin tamamını kilogramını aynı fiyattan satarak bu alışverişten %35 kâr elde etmiştir.\nBuna göre domatesin kilogram satış fiyatı, kilogram alış fiyatından yüzde kaç fazladır?",
+      "asks": "Bir kilogramın satış ve alış fiyatı karşılaştırılıyor.",
+      "choices": [
+        "25",
+        "35",
+        "40",
+        "45",
+        "50"
+      ],
+      "answer": 4,
+      "solution": "1. 100 kg domates, kilogramı 1 TL’den alınmış olsun → maliyet 100 TL\n\n2. Satılan miktar: 90 kg\n\n3. %35 kâr → elde edilen gelir 135 TL\n\n4. Kilogram satış fiyatı: 135 / 90 = 1,5 TL\n\n5. 1 TL’den 1,5 TL’ye: **%50** fazla\n\nNot: %10 ile %35’i toplayıp 45 demek yaygın hatadır (D şıkkı). Çürüyen kısmın maliyeti de kalan domateslere biner."
+    },
+    {
+      "id": "dns10-20",
+      "no": 20,
+      "difficulty": 2,
+      "stem": "Zeynep doğduğunda annesi 28, babası 32 yaşındaydı. Bugün üçünün yaşları toplamı 105’tir.\nBuna göre kaç yıl sonra anne ve babasının yaşları toplamı, Zeynep’in yaşının 5 katı olur?",
+      "asks": "Bugünden kaç yıl sonra olduğu isteniyor.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "solution": "1. Zeynep’in bugünkü yaşı x: x + (28 + x) + (32 + x) = 105 → 3x = 45 → x = 15\n\n2. Anne 43, baba 47; toplamları 90\n\n3. t yıl sonra: 90 + 2t = 5 · (15 + t) = 75 + 5t\n\n4. 3t = 15 → t = **5**\n\nNot: Anne ve babanın yaşları toplamı t yılda t değil 2t artar."
+    },
+    {
+      "id": "dns10-21",
+      "no": 21,
+      "difficulty": 3,
+      "stem": "A ve B kentlerinden aynı anda birbirlerine doğru sabit hızlarla hareket eden iki araç 3 saat sonra karşılaşmıştır. A kentinden hareket eden araç, karşılaşmadan 2 saat sonra B kentine ulaşmıştır.\nBuna göre B kentinden hareket eden araç, A ile B kentleri arasındaki yolun tamamını kaç saatte alır?",
+      "asks": "İkinci aracın yolun tamamını alma süresi isteniyor.",
+      "choices": [
+        "5",
+        "7,5",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 1,
+      "solution": "1. Birinci araç yolun tamamını 3 + 2 = 5 saatte alır.\n\n2. Birinci aracın karşılaşmadan sonra 2 saatte gittiği yolu ikinci araç 3 saatte gelmiştir → hızları oranı 3 / 2\n\n3. Aynı yolda süreler hızlarla ters orantılıdır: 5 · 3/2 = **7,5** saat\n\nNot: A şıkkındaki 5 birinci aracın süresidir. Karşılaşma noktasının iki yanındaki yolları karşılaştırmak, uzaklığa harf vermeden çözüm sağlar."
+    },
+    {
+      "id": "dns10-22",
+      "no": 22,
+      "difficulty": 2,
+      "stem": "Aylin, Burak, Cem, Derya ve Emre, pazartesiden cumaya kadar her gün bir kişi olacak şekilde birer gün nöbet tutmuştur. Nöbetlerle ilgili aşağıdakiler bilinmektedir:\n- Cem, Aylin’den iki gün sonra nöbet tutmuştur.\n- Derya, Burak’tan sonra ve Emre’den önce nöbet tutmuştur.\n- Emre cuma günü nöbet tutmamıştır.\nBuna göre salı günü nöbet tutan kişi kimdir?",
+      "asks": "Salı günü nöbet tutan kişi isteniyor.",
+      "choices": [
+        "Aylin",
+        "Burak",
+        "Cem",
+        "Derya",
+        "Emre"
+      ],
+      "answer": 3,
+      "solution": "1. Sıra Burak – Derya – Emre biçimindedir; cuma günü Burak ya da Derya olamaz (arkalarında biri var), Emre de olamaz. Cumayı Aylin de tutamaz (Cem ondan sonra). → Cuma: Cem\n\n2. Cem cuma ise Aylin iki gün önce: Çarşamba\n\n3. Kalan günler pazartesi, salı, perşembe → sırayla Burak, Derya, Emre\n\n4. Salı: **Derya**\n\nNot: En kısıtlı gün olan cumadan başlamak, beş kişiyi tek tek denemekten hızlıdır."
+    },
+    {
+      "id": "dns10-23",
+      "no": 23,
+      "difficulty": 2,
+      "stem": "Yukarıdaki iki terazi de dengededir. Aynı şekle sahip cisimlerin kütleleri eşittir.\nBir üçgenin kütlesi 12 gram olduğuna göre bir dairenin kütlesi kaç gramdır?",
+      "asks": "Bir dairenin kütlesi isteniyor, karenin değil.",
+      "figure": "<svg viewBox='0 0 320 122' xmlns='http://www.w3.org/2000/svg'><polygon points='78,92 66,112 90,112' fill='#0284c7' fill-opacity='0.18' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='14' y1='84' x2='142' y2='84' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><line x1='78' y1='84' x2='78' y2='92' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='13' y1='78' x2='71' y2='78' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'/><line x1='42' y1='78' x2='42' y2='84' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><polygon points='23,60 15,76 31,76' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><polygon points='42,60 34,76 50,76' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><circle cx='61' cy='68' r='8' fill='none' stroke='currentColor' stroke-width='1.6'/><line x1='85' y1='78' x2='143' y2='78' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'/><line x1='114' y1='78' x2='114' y2='84' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><rect x='87' y='60' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='106' y='60' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='125' y='60' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.6'/><polygon points='242,92 230,112 254,112' fill='#0284c7' fill-opacity='0.18' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='178' y1='84' x2='306' y2='84' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><line x1='242' y1='84' x2='242' y2='92' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='177' y1='78' x2='235' y2='78' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'/><line x1='206' y1='78' x2='206' y2='84' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><polygon points='187,60 179,76 195,76' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><rect x='198' y='60' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='217' y='60' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.6'/><line x1='249' y1='78' x2='307' y2='78' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'/><line x1='278' y1='78' x2='278' y2='84' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><circle cx='268.5' cy='68' r='8' fill='none' stroke='currentColor' stroke-width='1.6'/><circle cx='287.5' cy='68' r='8' fill='none' stroke='currentColor' stroke-width='1.6'/></svg>",
+      "choices": [
+        "21",
+        "22",
+        "24",
+        "27",
+        "30"
+      ],
+      "answer": 0,
+      "solution": "1. Üçgen u, daire d, kare k olsun.\n\n2. 1. terazi: 2u + d = 3k → d = 3k − 24\n\n3. 2. terazi: u + 2k = 2d → 12 + 2k = 2 · (3k − 24)\n\n4. 12 + 2k = 6k − 48 → k = 15\n\n5. d = 3 · 15 − 24 = **21**\n\nNot: Karenin kütlesi (15) ara değerdir; şıklarda görmesen de orada durma, soru daireyi istiyor."
+    },
+    {
+      "id": "dns10-24",
+      "no": 24,
+      "difficulty": 2,
+      "stem": "Aralarında Ali’nin de bulunduğu 5 kişilik bir gruptan bir başkan, bir yazman ve iki kişilik bir denetleme kurulu seçilecektir. Bir kişi birden fazla göreve seçilemeyecektir ve Ali başkan olmak istememektedir.\nBuna göre bu seçim kaç farklı şekilde yapılabilir?",
+      "asks": "Seçimin kaç farklı şekilde yapılabileceği isteniyor.",
+      "choices": [
+        "36",
+        "40",
+        "48",
+        "60",
+        "96"
+      ],
+      "answer": 2,
+      "solution": "1. Başkan: Ali dışında 4 kişi\n\n2. Yazman: kalan 4 kişiden biri (Ali olabilir)\n\n3. Denetleme kurulu: kalan 3 kişiden 2’si, sıra önemsiz: C(3, 2) = 3\n\n4. 4 · 4 · 3 = **48**\n\nNot: Kurulda görev ayrımı yoktur, bu yüzden 3 · 2 değil C(3, 2) alınır; yoksa 96 çıkar (E şıkkı). Ali koşulu unutulursa 60 bulunur (D şıkkı)."
+    },
+    {
+      "id": "dns10-25",
+      "no": 25,
+      "difficulty": 3,
+      "stem": "Üzerlerinde 1, 2, 3, 4 ve 5 sayıları yazılı olan 5 karttan, çekilen kart geri konulmadan art arda iki kart çekiliyor.\nBuna göre çekilen ikinci kartta yazan sayının birinciden büyük ve bu iki sayının toplamının tek sayı olma olasılığı kaçtır?",
+      "asks": "İki koşulun birlikte sağlanma olasılığı isteniyor.",
+      "choices": [
+        "3/20",
+        "1/5",
+        "1/4",
+        "3/10",
+        "3/5"
+      ],
+      "answer": 3,
+      "solution": "1. Tüm durumlar (sıralı): 5 · 4 = 20\n\n2. Toplam tek → biri tek, biri çift: 3 · 2 = 6 farklı ikili\n\n3. Her ikili yalnızca küçükten büyüğe çekilirse uygundur → 6 uygun durum\n\n4. Olasılık: 6/20 = **3/10**\n\nNot: Sıra koşulu unutulursa 12/20 = 3/5 bulunur (E şıkkı)."
+    },
+    {
+      "id": "dns10-26",
+      "no": 26,
+      "difficulty": 1,
+      "stem": "Yukarıdaki işlemin sonucu kaçtır?",
+      "asks": "İki gösterimin toplamı isteniyor.",
+      "blockId": "dns10-b1",
+      "figure": "<svg viewBox='0 0 320 62' xmlns='http://www.w3.org/2000/svg'><circle cx='112' cy='31' r='17' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='112' y='36' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>36</text><text x='144' y='37' font-family='system-ui, sans-serif' font-size='18' fill='currentColor' text-anchor='middle'>+</text><polygon points='182,9 206,31 182,53 158,31' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><text x='182' y='36' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>42</text></svg>",
+      "choices": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": 4,
+      "solution": "1. 36 = 2² · 3² → bölen sayısı: 3 · 3 = 9\n\n2. 42 = 2 · 3 · 7 → en büyük asal bölen: 7\n\n3. 9 + 7 = **16**\n\nNot: Pozitif bölen sayısında üsler 1 artırılıp çarpılır. 36’nın bölenlerini sayarken 6 · 6 çifti tek bölen verir."
+    },
+    {
+      "id": "dns10-27",
+      "no": 27,
+      "difficulty": 3,
+      "stem": "Yukarıdaki eşitlikleri sağlayan iki basamaklı n doğal sayılarının toplamı kaçtır?",
+      "asks": "Koşulu sağlayan bütün iki basamaklı sayıların toplamı isteniyor.",
+      "blockId": "dns10-b1",
+      "figure": "<svg viewBox='0 0 320 62' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='31' r='17' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='70' y='36' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>n</text><text x='96' y='37' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='start'>= 6</text><text x='160' y='37' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>ve</text><polygon points='208,9 232,31 208,53 184,31' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><text x='208' y='36' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>n</text><text x='240' y='37' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='start'>= 7</text></svg>",
+      "choices": [
+        "91",
+        "126",
+        "189",
+        "217",
+        "252"
+      ],
+      "answer": 2,
+      "solution": "1. En büyük asal bölen 7 → n = 7 · m ve m’nin asal bölenleri 7’yi aşmaz.\n\n2. 6 = 3 · 2 → n = p² · q biçiminde (ya da p⁵; iki basamaklı uygun p⁵ yok: 2⁵ = 32’nin en büyük asalı 7 değil).\n\n3. 7 tek çarpan: 2² · 7 = 28, 3² · 7 = 63, 5² · 7 = 175 (üç basamaklı)\n\n4. 7² çarpan: 7² · 2 = 98\n\n5. Toplam: 28 + 63 + 98 = **189**\n\nNot: 98 = 2 · 7² kolayca gözden kaçar; yalnız 28 ile 63 toplanırsa 91 bulunur (A şıkkı)."
+    },
+    {
+      "id": "dns10-28",
+      "no": 28,
+      "difficulty": 1,
+      "stem": "Bu dükkânda 60 siyah beyaz ve 50 renkli sayfa bastıran bir müşteri kaç TL öder?",
+      "asks": "Müşterinin ödediği tutar isteniyor.",
+      "blockId": "dns10-b2",
+      "choices": [
+        "296",
+        "310",
+        "326",
+        "350",
+        "370"
+      ],
+      "answer": 0,
+      "solution": "1. Toplam sayfa: 60 + 50 = 110 > 100 → indirim var\n\n2. Tutar: 60 · 2 + 50 · 5 = 120 + 250 = 370 TL\n\n3. %20 indirim: 370 · 0,80 = **296** TL\n\nNot: E şıkkındaki 370 indirimsiz tutardır. Önce indirim koşulunun sağlanıp sağlanmadığına bakılır."
+    },
+    {
+      "id": "dns10-29",
+      "no": 29,
+      "difficulty": 3,
+      "stem": "Ece, toplam 95 sayfalık bir sipariş vermiştir. Ece bu siparişe 10 siyah beyaz sayfa daha ekletseydi 28 TL daha az ödeyecekti.\nBuna göre Ece’nin siparişindeki renkli sayfa sayısı kaçtır?",
+      "asks": "İlk siparişteki renkli sayfa sayısı isteniyor.",
+      "blockId": "dns10-b2",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "answer": 1,
+      "solution": "1. Ece’nin ödediği tutar T olsun (95 sayfa, indirim yok).\n\n2. 10 siyah beyaz sayfa eklenince 105 sayfa → indirimli: 0,8 · (T + 20)\n\n3. 0,8T + 16 = T − 28 → 0,2T = 44 → T = 220 TL\n\n4. r renkli sayfa: 2 · (95 − r) + 5r = 220 → 190 + 3r = 220 → r = **10**\n\nNot: İndirim yalnız eklenen sayfalara değil, siparişin tamamına uygulanır. Bu yüzden daha çok sayfa daha ucuza gelebilir."
+    },
+    {
+      "id": "dns10-30",
+      "no": 30,
+      "difficulty": 2,
+      "stem": "Atölyede bir gün A makinesi 6 saat, B makinesi 4 saat çalışmış; C makinesi çalışmamıştır.\nBuna göre o gün üretilen hatasız ürün sayısı kaçtır?",
+      "asks": "Hatasız ürün sayısı isteniyor.",
+      "blockId": "dns10-b3",
+      "choices": [
+        "380",
+        "400",
+        "410",
+        "420",
+        "440"
+      ],
+      "answer": 3,
+      "solution": "1. A: 6 · 40 = 240 ürün → hatalı 240 · 0,05 = 12\n\n2. B: 4 · 50 = 200 ürün → hatalı 200 · 0,04 = 8\n\n3. Toplam 440 ürün, 20 hatalı\n\n4. Hatasız: 440 − 20 = **420**\n\nNot: E şıkkındaki 440 üretilen tüm ürünlerdir. İki makinenin hata oranı farklı olduğundan oranlar toplanıp tek seferde uygulanmaz."
+    },
+    {
+      "id": "dns10-31",
+      "no": 31,
+      "difficulty": 3,
+      "stem": "Üç makine aynı anda çalıştırılıp 10 saat sonra durdurulmuş ve bu sürede üretilen tüm ürünlerin %6’sının hatalı olduğu görülmüştür.\nBuna göre x kaçtır?",
+      "asks": "C makinesinin bir saatlik üretimi isteniyor.",
+      "blockId": "dns10-b3",
+      "choices": [
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "answer": 4,
+      "solution": "1. Süre üç makine için aynı; 1 saate bakmak yeter.\n\n2. Hatalı: 40 · 0,05 + 50 · 0,04 + 0,10 · x = 4 + 0,1x\n\n3. Toplam: 90 + x → 4 + 0,1x = 0,06 · (90 + x)\n\n4. 4 + 0,1x = 5,4 + 0,06x → 0,04x = 1,4 → x = **35**\n\nNot: 10 saat bilgisi her iki tarafta da çarpan olduğundan sadeleşir. Bunu fark etmek işlemi küçültür."
+    },
+    {
+      "id": "dns10-32",
+      "no": 32,
+      "difficulty": 2,
+      "stem": "Okulda toplam 720 öğrenci vardır ve 10. sınıf öğrencilerinden 90’ı spor kulübüne üyedir.\nBuna göre 9. sınıf öğrencilerinden kaçı spor kulübüne üye değildir?",
+      "asks": "Kulübe üye olmayan 9. sınıf öğrencilerinin sayısı isteniyor.",
+      "blockId": "dns10-b4",
+      "choices": [
+        "210",
+        "230",
+        "250",
+        "260",
+        "270"
+      ],
+      "answer": 2,
+      "solution": "1. Grafik 1: 9. sınıf 150° → 720 · 150/360 = 300 öğrenci\n\n2. Grafik 2: 10. sınıf 360 − 90 − 108 = 162° → 90 üye\n\n3. 1° başına 90/162 = 5/9 üye → 9. sınıf 90° → 50 üye\n\n4. Üye olmayan 9. sınıf: 300 − 50 = **250**\n\nNot: İki grafiğin bütünü farklıdır: birincisi 720 öğrenci, ikincisi yalnızca 200 kulüp üyesidir. Dereceler ancak aynı grafik içinde karşılaştırılır."
+    },
+    {
+      "id": "dns10-33",
+      "no": 33,
+      "difficulty": 3,
+      "stem": "11. sınıf öğrencilerinin %30’u spor kulübüne üyedir.\nBuna göre okuldaki tüm öğrencilerin yüzde kaçı spor kulübüne üyedir?",
+      "asks": "Üyelerin bütün okula oranı yüzde olarak isteniyor.",
+      "blockId": "dns10-b4",
+      "choices": [
+        "25",
+        "27",
+        "30",
+        "32",
+        "36"
+      ],
+      "answer": 0,
+      "solution": "1. Okulda 400 öğrenci olsun → 11. sınıf 90°, yani 1/4’ü: 100 öğrenci\n\n2. 11. sınıftan üye olan: 100 · 0,30 = 30\n\n3. Grafik 2’de bu 30 kişi 108°, yani 108/360 = 3/10 → toplam üye 100\n\n4. 100 / 400 = **%25**\n\nNot: Toplam verilmeyen yüzde sorularında bütüne işlem kolaylığı sağlayan bir sayı verilir. C şıkkındaki 30, yalnızca 11. sınıfın oranıdır."
+    },
+    {
+      "id": "dns10-34",
+      "no": 34,
+      "difficulty": 1,
+      "stem": "Bu yarışmada 4 soruyu boş bırakan ve 20 soruyu doğru cevaplayan bir yarışmacının puanı kaçtır?",
+      "asks": "Yarışmacının puanı isteniyor.",
+      "blockId": "dns10-b5",
+      "choices": [
+        "80",
+        "88",
+        "92",
+        "96",
+        "100"
+      ],
+      "answer": 1,
+      "solution": "1. Yanlış sayısı: 30 − 4 − 20 = 6\n\n2. Puan: 20 · 5 − 6 · 2 = 100 − 12 = **88**\n\nNot: C şıkkındaki 92, boş sayısı olan 4 yanlış sayısı sanıldığında; A şıkkındaki 80 ise boş sorular da puan siliyor sayıldığında çıkar."
+    },
+    {
+      "id": "dns10-35",
+      "no": 35,
+      "difficulty": 2,
+      "stem": "Bütün soruları cevaplayan bir yarışmacının puanı 94’tür.\nBuna göre bu yarışmacının doğru cevap sayısı kaçtır?",
+      "asks": "Doğru cevap sayısı isteniyor.",
+      "blockId": "dns10-b5",
+      "choices": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "answer": 4,
+      "solution": "1. d doğru, 30 − d yanlış: 5d − 2 · (30 − d) = 94\n\n2. 7d − 60 = 94 → 7d = 154\n\n3. d = **22**\n\nNot: Hızlı yol: hepsi doğru olsa 150 puan olurdu. Her yanlış 7 puan kaybettirir (gelmeyen 5, silinen 2): (150 − 94) / 7 = 8 yanlış → 22 doğru."
+    },
+    {
+      "id": "dns10-36",
+      "no": 36,
+      "difficulty": 3,
+      "stem": "Yarışmayı 61 puanla tamamlayan bir yarışmacının doğru cevap sayısı kaç farklı değer alabilir?",
+      "asks": "Doğru sayısının alabileceği farklı değerlerin adedi isteniyor.",
+      "blockId": "dns10-b5",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "solution": "1. 5d − 2y = 61 ve d + y ≤ 30\n\n2. 2y çift, 61 tek → 5d tek → d tek; ayrıca 5d ≥ 61 → d ≥ 13\n\n3. d = 13 → y = 2 (toplam 15) ✓\n\n4. d = 15 → y = 7 (toplam 22) ✓\n\n5. d = 17 → y = 12 (toplam 29) ✓\n\n6. d = 19 → y = 17 (toplam 36) ✗\n\n7. **3** farklı değer\n\nNot: d her 2 arttığında y 5 artar; toplam 7 büyür. 30 soru sınırı aşıldığı anda durulur. Bu sınırı unutmak fazla değer saydırır."
+    },
+    {
+      "id": "dns10-37",
+      "no": 37,
+      "difficulty": 2,
+      "stem": "Yukarıdaki tabloya göre x + y toplamı kaçtır?",
+      "asks": "x ile y’nin toplamı isteniyor.",
+      "blockId": "dns10-b6",
+      "figure": "<svg viewBox='0 0 290 148' xmlns='http://www.w3.org/2000/svg'><rect x='86' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='124' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='33' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>3</text><rect x='162' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='86' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='105' y='71' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>x</text><rect x='124' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='162' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='181' y='71' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>8</text><rect x='86' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='105' y='109' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>y</text><rect x='124' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='162' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='218' y='33' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>9</text><text x='218' y='71' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>8</text><text x='218' y='109' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>7</text><text x='105' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>6</text><text x='143' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>2</text><text x='181' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>1</text></svg>",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": 0,
+      "solution": "1. Birinci sütunun en küçüğü 6 → bu sütundaki üç rakam 6, 7, 8, 9’dan seçilir.\n\n2. 8 başka karede kullanılmış → birinci sütunda 6, 7 ve 9 var.\n\n3. İkinci satırın en büyüğü 8, üçüncü satırınki 7 → 9 bu satırlarda olamaz, birinci satırdadır.\n\n4. x ile y, 6 ve 7’dir → x + y = **13**\n\nNot: x ile y’yi tek tek bulmak gerekmez; toplamları ikisinin 6 ve 7 olmasıyla belirlenir."
+    },
+    {
+      "id": "dns10-38",
+      "no": 38,
+      "difficulty": 3,
+      "stem": "Yukarıdaki tabloya göre x + y toplamı kaçtır?",
+      "asks": "x ile y’nin toplamı isteniyor.",
+      "blockId": "dns10-b6",
+      "figure": "<svg viewBox='0 0 290 148' xmlns='http://www.w3.org/2000/svg'><rect x='86' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='105' y='33' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>x</text><rect x='124' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='33' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>7</text><rect x='162' y='8' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='86' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='124' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='71' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>y</text><rect x='162' y='46' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='86' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><rect x='124' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='143' y='109' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle'>1</text><rect x='162' y='84' width='38' height='38' fill='none' stroke='currentColor' stroke-width='1.6'/><text x='218' y='33' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>7</text><text x='218' y='71' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>5</text><text x='218' y='109' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>9</text><text x='105' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>5</text><text x='143' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>1</text><text x='181' y='142' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle'>3</text></svg>",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 3,
+      "solution": "1. İkinci satırın en büyüğü 5, birinci sütunun en küçüğü 5 → ikinci satırın ilk karesi 5.\n\n2. Birinci satırın en büyüğü 7 → x < 7; birinci sütunda x > 5 → x = 6\n\n3. 2 rakamı nerede? Birinci sütundakiler en az 5, üçüncü sütundakiler en az 3 → 2 ikinci sütundadır.\n\n4. İkinci sütunda 7 ve 1 yazılı → y = 2\n\n5. x + y = 6 + 2 = **8**\n\nNot: Kareleri değil rakamı takip etmek işe yarar: “2 nereye gidebilir?” sorusu y’yi doğrudan verir."
+    },
+    {
+      "id": "dns10-39",
+      "no": 39,
+      "difficulty": 2,
+      "stem": "Buna göre satırların sağına yazılan üç rakamın toplamı en az kaçtır?",
+      "asks": "Üç satırın en büyüklerinin toplamının en küçük değeri isteniyor.",
+      "blockId": "dns10-b6",
+      "choices": [
+        "15",
+        "16",
+        "17",
+        "18",
+        "21"
+      ],
+      "answer": 3,
+      "solution": "1. 9 hangi satırda olursa olsun o satırın en büyüğüdür.\n\n2. Toplam küçülsün diye 9’un yanına diğer büyük rakamlar konur: {7, 8, 9}\n\n3. Kalanların en büyüğü 6; yanına 4 ve 5 konur: {4, 5, 6}\n\n4. Son satır {1, 2, 3} → en büyüğü 3\n\n5. 9 + 6 + 3 = **18**\n\nNot: Büyük rakamları aynı satırda toplamak onları “gizler”; satır başına yalnız biri yazılır."
+    },
+    {
+      "id": "dns10-40",
+      "no": 40,
+      "difficulty": 1,
+      "stem": "Başlangıçta A kutusunda 5, B kutusunda 27 top olduğuna göre oyun kaç hamlede biter?",
+      "asks": "Oyun bitene kadar yapılan hamle sayısı isteniyor.",
+      "blockId": "dns10-b7",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "solution": "1. Başlangıç: (5, 27)\n\n2. 1. hamle: (10, 22)\n\n3. 2. hamle: (20, 12)\n\n4. 3. hamle: (8, 24)\n\n5. 4. hamle: (16, 16) → oyun **4** hamlede biter\n\nNot: Her hamlede az olan kutu iki katına çıkar. Başlangıç durumu hamle sayılmaz; onu da sayan 5 bulur (C şıkkı)."
+    },
+    {
+      "id": "dns10-41",
+      "no": 41,
+      "difficulty": 3,
+      "stem": "Başlangıçta kutularda toplam 24 top vardır ve A kutusundaki top sayısı B kutusundakinden azdır. Oyun 2 hamlede bitmiştir.\nBuna göre başlangıçta A kutusunda bulunan top sayısının alabileceği değerlerin toplamı kaçtır?",
+      "asks": "A kutusundaki başlangıç sayısının bütün değerlerinin toplamı isteniyor.",
+      "blockId": "dns10-b7",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 4,
+      "solution": "1. Geriye doğru gidilir. Son durum (12, 12).\n\n2. Bir hamle önce: kutulardan biri iki katına çıkıp 12 olmuş → 6 ve 18\n\n3. İki hamle önce iki olasılık var: 6, iki katına çıkarak oluştu → 3 ve 21\n\n4. ya da 18, iki katına çıkarak oluştu → 9 ve 15\n\n5. A daha az: A = 3 ya da A = 9 → 3 + 9 = **12**\n\nNot: Geriye giderken iki kutudan hangisinin iki katına çıktığı bilinmez; iki dal da incelenmelidir. Tek dal A ya da C şıkkını verir."
+    },
+    {
+      "id": "dns10-42",
+      "no": 42,
+      "difficulty": 3,
+      "stem": "Başlangıçta kutularda toplam 40 top vardır.\nA kutusunda başlangıçta bulunan top sayısı aşağıdakilerden hangisi olursa oyun biter?",
+      "asks": "Oyunun bitmesini sağlayan başlangıç sayısı isteniyor.",
+      "blockId": "dns10-b7",
+      "choices": [
+        "12",
+        "14",
+        "15",
+        "16",
+        "18"
+      ],
+      "answer": 2,
+      "solution": "1. Oyun (20, 20) ile biter; geriye gidilir.\n\n2. (20, 20) ← (10, 30)\n\n3. (10, 30) ← 10 iki katına çıktıysa (5, 35), 30 iki katına çıktıysa (15, 25)\n\n4. 5, 35, 15 ve 25 tek sayı; iki katına çıkarak oluşamaz → daha geriye gidilmez\n\n5. Oyunu bitiren sayılar: 5, 10, 15, 20, 25, 30, 35 → şıklarda **15**\n\nNot: Şıkları tek tek oynamak da mümkündür ama uzun sürer: 12 → 24 → 8 → 16 → 32 → 24 … diye döngüye girer, oyun hiç bitmez."
+    },
+    {
+      "id": "dns10-43",
+      "no": 43,
+      "difficulty": 2,
+      "stem": "Şekilde ABC bir üçgen, D ∈ [AC], |AB| = |AC|, |BD| = |BC|, m(ABD) = 21° ve m(BAC) = x’tir.\nBuna göre x kaç derecedir?",
+      "asks": "x açısının ölçüsü isteniyor.",
+      "figure": "<svg viewBox='0 0 300 182' xmlns='http://www.w3.org/2000/svg'><polygon points='150,16 86.3288,166 213.671,166' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='86.3288' y1='166' x2='174.788' y2='74.3975' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><path d='M107.2 144.4A30 30 0 0 0 98.1 138.4' fill='none' stroke='#0284c7' stroke-width='1.5'/><text x='125.329' y='115' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>21°</text><path d='M140.6 38.1A24 24 0 0 0 159.4 38.1' fill='none' stroke='#0284c7' stroke-width='1.5'/><text x='150' y='57' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>x</text><line x1='158.924' y1='98.0234' x2='151.73' y2='91.0768' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><line x1='150' y1='171' x2='150' y2='161' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><text x='150' y='12' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>A</text><text x='77.3288' y='174' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>B</text><text x='223.671' y='174' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>C</text><text x='185.788' y='74.3975' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>D</text><circle cx='174.788' cy='74.3975' r='2.6' fill='currentColor' stroke='none'/></svg>",
+      "choices": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "answer": 0,
+      "solution": "1. |AB| = |AC| → m(ABC) = m(ACB) = α ve x = 180 − 2α\n\n2. |BD| = |BC| → m(BDC) = m(BCD) = α → m(DBC) = 180 − 2α = x\n\n3. m(ABC) = 21 + x = α\n\n4. x = 180 − 2 · (21 + x) = 138 − 2x → 3x = 138 → x = **46**°\n\nNot: İki ikizkenar üçgenin taban açısı ortak (α) olduğundan tepe açıları da eşittir: m(DBC) = m(BAC)."
+    },
+    {
+      "id": "dns10-44",
+      "no": 44,
+      "difficulty": 2,
+      "stem": "Şekilde ABC dik üçgen, [AB] ⊥ [BC], D ∈ [BC], [AD] açıortay, |BD| = 3 birim, |DC| = 5 birim ve |AC| = x’tir.\nBuna göre x kaç birimdir?",
+      "asks": "Hipotenüsün uzunluğu isteniyor.",
+      "figure": "<svg viewBox='0 0 300 176' xmlns='http://www.w3.org/2000/svg'><polygon points='70,36 70,150 222,150' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='70' y1='36' x2='127' y2='150' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><polyline points='79.0,150.0 79.0,141.0 70.0,141.0' fill='none' stroke='#0284c7' stroke-width='1.4'/><path d='M70.0 62.0A26 26 0 0 0 81.6 59.3' fill='none' stroke='#0284c7' stroke-width='1.5'/><path d='M84.3 64.6A32 32 0 0 0 95.6 55.2' fill='none' stroke='#0284c7' stroke-width='1.5'/><circle cx='75.5' cy='54' r='2' fill='currentColor' stroke='none'/><circle cx='91' cy='55.5' r='2' fill='currentColor' stroke='none'/><text x='66' y='30' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>A</text><text x='60' y='162' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>B</text><text x='232' y='162' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>C</text><text x='127' y='167' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>D</text><text x='94.7' y='146' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>3</text><text x='176.4' y='146' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>5</text><text x='158' y='89' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>x</text></svg>",
+      "choices": [
+        "6",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "solution": "1. Açıortay teoremi: |AB| / |AC| = |BD| / |DC| = 3/5\n\n2. |AB| = 3k, |AC| = 5k; dik üçgende |BC| = 4k\n\n3. |BC| = 3 + 5 = 8 → k = 2\n\n4. x = 5k = **10**\n\nNot: A şıkkındaki 6, |AB| uzunluğudur. Kenarlar 3k ve 5k olunca 3-4-5 üçgeni kendiliğinden ortaya çıkar; Pisagor yazmaya gerek kalmaz."
+    },
+    {
+      "id": "dns10-45",
+      "no": 45,
+      "difficulty": 3,
+      "stem": "Şekilde ABCD dikdörtgen, E ∈ [BC], F ∈ [DC], |BE| = |EC| ve |DF| = 3|FC|’dir. Boyalı AEF üçgeninin alanı 20 birimkaredir.\nBuna göre ABCD dikdörtgeninin alanı kaç birimkaredir?",
+      "asks": "Dikdörtgenin tamamının alanı isteniyor.",
+      "figure": "<svg viewBox='0 0 300 166' xmlns='http://www.w3.org/2000/svg'><polygon points='62,144 238,85 194,26' fill='#0284c7' fill-opacity='0.28' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><polygon points='62,144 238,144 238,26 62,26' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='243' y1='114.5' x2='233' y2='114.5' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><line x1='243' y1='55.5' x2='233' y2='55.5' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><text x='53' y='156' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>A</text><text x='247' y='156' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>B</text><text x='247' y='22' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>C</text><text x='53' y='22' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>D</text><text x='251' y='90' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>E</text><text x='194' y='18' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>F</text></svg>",
+      "choices": [
+        "60",
+        "64",
+        "72",
+        "80",
+        "96"
+      ],
+      "answer": 1,
+      "solution": "1. |FC| = a, |DF| = 3a; |BE| = |EC| = b alınır → kenarlar 4a ve 2b, alan 8ab\n\n2. ABE: 4a · b / 2 = 2ab\n\n3. ECF: a · b / 2 = ab/2\n\n4. ADF: 3a · 2b / 2 = 3ab\n\n5. Boyalı: 8ab − 2ab − ab/2 − 3ab = 5ab/2 = 20 → ab = 8\n\n6. Dikdörtgen: 8ab = **64**\n\nNot: Ortadaki üçgenin alanı doğrudan bulunmaz; köşelerdeki üç dik üçgen bütünden çıkarılır."
+    },
+    {
+      "id": "dns10-46",
+      "no": 46,
+      "difficulty": 3,
+      "stem": "Şekilde ABCDEF düzgün altıgen, K ∈ [CD], |CK| = |KD|, |AB| = 4 birim ve |AK| = x’tir.\nBuna göre x kaç birimdir?",
+      "asks": "|AK| uzunluğu isteniyor.",
+      "figure": "<svg viewBox='0 0 290 186' xmlns='http://www.w3.org/2000/svg'><polygon points='104,154.354 176,154.354 212,92 176,29.6462 104,29.6462 68,92' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='104' y1='154.354' x2='194' y2='60.8231' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='207.33' y1='73.9115' x2='198.67' y2='78.9115' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><line x1='189.33' y1='42.7346' x2='180.67' y2='47.7346' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><circle cx='194' cy='60.8231' r='2.6' fill='currentColor' stroke='none'/><text x='96' y='168.354' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>A</text><text x='184' y='168.354' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>B</text><text x='224' y='97' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>C</text><text x='184' y='23.6462' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>D</text><text x='96' y='23.6462' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>E</text><text x='56' y='97' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>F</text><text x='206' y='61.8231' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>K</text><text x='140' y='171.354' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>4</text><text x='141' y='103.588' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>x</text></svg>",
+      "choices": [
+        "6",
+        "3√5",
+        "4√3",
+        "7",
+        "2√13"
+      ],
+      "answer": 4,
+      "solution": "1. [AC] çizilir. ABC üçgeninde |AB| = |BC| = 4, m(ABC) = 120° → |AC| = 4√3\n\n2. m(BCA) = 30° ve m(BCD) = 120° → m(ACD) = 90°\n\n3. ACK dik üçgen: |CK| = 2\n\n4. x² = (4√3)² + 2² = 48 + 4 = 52 → x = **2√13**\n\nNot: Düzgün altıgende kısa köşegen, komşu kenara diktir ([AC] ⊥ [CD]). C şıkkındaki 4√3, |AC| uzunluğudur; orada durma."
+    },
+    {
+      "id": "dns10-47",
+      "no": 47,
+      "difficulty": 3,
+      "stem": "Şekilde O merkezli çember; [PA çembere A noktasında, [PB çembere B noktasında teğettir. C noktası çember üzerinde, |AC| = |BC|, m(APB) = 48° ve m(OAC) = x’tir.\nBuna göre x kaç derecedir?",
+      "asks": "OAC açısının ölçüsü isteniyor.",
+      "figure": "<svg viewBox='0 0 300 176' xmlns='http://www.w3.org/2000/svg'><circle cx='182' cy='88' r='46' fill='none' stroke='currentColor' stroke-width='1.6'/><line x1='68.9047' y1='88' x2='163.29' y2='45.9769' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='68.9047' y1='88' x2='163.29' y2='130.023' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='163.29' y1='45.9769' x2='228' y2='88' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='163.29' y1='130.023' x2='228' y2='88' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><line x1='163.29' y1='45.9769' x2='182' y2='88' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/><circle cx='182' cy='88' r='2.6' fill='currentColor' stroke='none'/><path d='M92.7 98.6A26 26 0 0 0 92.7 77.4' fill='none' stroke='#0284c7' stroke-width='1.5'/><text x='110.905' y='93' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>48°</text><path d='M171.4 64.2A20 20 0 0 0 180.1 56.9' fill='none' stroke='#0284c7' stroke-width='1.5'/><text x='184.29' y='70.9769' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>x</text><line x1='200.687' y1='76.2246' x2='206.133' y2='67.8379' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><line x1='206.133' y1='108.162' x2='200.687' y2='99.7754' stroke='currentColor' stroke-width='1.4' stroke-linecap='round'/><text x='59.9047' y='93' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>P</text><text x='159.29' y='38.9769' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>A</text><text x='159.29' y='147.023' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>B</text><text x='239' y='93' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>C</text><text x='179' y='106' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>O</text></svg>",
+      "choices": [
+        "24",
+        "27",
+        "30",
+        "33",
+        "36"
+      ],
+      "answer": 3,
+      "solution": "1. Teğet, değme noktasında yarıçapa diktir: m(PAO) = m(PBO) = 90°\n\n2. PAOB dörtgeninde m(AOB) = 360 − 90 − 90 − 48 = 132°\n\n3. Çevre açı: m(ACB) = 132 / 2 = 66°\n\n4. |AC| = |BC| ve simetriden [CO], ACB açısını ikiye böler: m(ACO) = 33°\n\n5. |OA| = |OC| → x = m(OAC) = m(ACO) = **33**°\n\nNot: Merkezden çembere giden yarıçaplar ikizkenar üçgen oluşturur. Çember sorularında ilk iş yarıçapları çizmektir."
+    },
+    {
+      "id": "dns10-48",
+      "no": 48,
+      "difficulty": 2,
+      "stem": "Kare biçimindeki bir kâğıt, 1. adımda sağ yarısı sol yarısının, 2. adımda üst yarısı alt yarısının üzerine gelecek şekilde kesikli çizgiler boyunca katlanıyor. 3. adımda katlanmış kâğıt üç yerden daire biçimindeki bir delgeçle deliniyor. 3. adımın şekli büyütülerek çizilmiştir; kenardaki ve köşedeki deliklerin merkezleri tam kat yerlerinin üzerindedir.\nBuna göre kâğıt tamamen açıldığında üzerinde kaç delik bulunur?",
+      "asks": "Kâğıt açılınca görülen delik sayısı isteniyor.",
+      "figure": "<svg viewBox='0 0 322 130' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='26' width='76' height='76' fill='#0284c7' fill-opacity='0.10' stroke='currentColor' stroke-width='1.6'/><line x1='46' y1='26' x2='46' y2='102' stroke='#0284c7' stroke-width='1.3' stroke-dasharray='4 3' stroke-linecap='round'/><path d='M72 20 Q46 2 24 18' fill='none' stroke='currentColor' stroke-width='1.5'/><polygon points='20,21 24,13 29,19' fill='currentColor' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><text x='46' y='122' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>1. adım</text><line x1='94' y1='64' x2='114' y2='64' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/><polygon points='114,60 121,64 114,68' fill='currentColor' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><rect x='132' y='26' width='38' height='76' fill='#0284c7' fill-opacity='0.22' stroke='currentColor' stroke-width='1.6'/><line x1='132' y1='64' x2='170' y2='64' stroke='#0284c7' stroke-width='1.3' stroke-dasharray='4 3' stroke-linecap='round'/><path d='M176 36 Q192 62 178 88' fill='none' stroke='currentColor' stroke-width='1.5'/><polygon points='175,92 174,84 182,87' fill='currentColor' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><text x='151' y='122' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>2. adım</text><line x1='196' y1='64' x2='216' y2='64' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/><polygon points='216,60 223,64 216,68' fill='currentColor' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><rect x='236' y='26' width='76' height='76' fill='#0284c7' fill-opacity='0.34' stroke='currentColor' stroke-width='1.6'/><circle cx='260' cy='76' r='7' fill='#fff' stroke='currentColor' stroke-width='1.6'/><path d='M312 67A7 7 0 0 0 312 81Z' fill='#fff' stroke='currentColor' stroke-width='1.6'/><path d='M304 26A8 8 0 0 0 312 34L312 26Z' fill='#fff' stroke='currentColor' stroke-width='1.6'/><text x='274' y='122' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>3. adım</text></svg>",
+      "choices": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "solution": "1. Kâğıt dört kat olmuştur. Sağ kenar 1. adımın, üst kenar 2. adımın kat yeridir; sağ üst köşe kâğıdın merkezidir.\n\n2. İçteki delik dört katın her birinde ayrı delik açar: 4\n\n3. Sağ kenardaki yarım daire, 1. adımın kat çizgisi üzerindedir; açılınca tam daire olur. Üst ve alt yarıda birer tane: 2\n\n4. Köşedeki çeyrek daire kâğıdın merkezindedir; açılınca tek bir tam daire olur: 1\n\n5. Toplam: 4 + 2 + 1 = **7**\n\nNot: Her delik dört katla çarpılmaz; 3 · 4 = 12 (E şıkkı) kat yerindeki deliklerin birleştiğini gözden kaçırır."
+    },
+    {
+      "id": "dns10-49",
+      "no": 49,
+      "difficulty": 2,
+      "stem": "Ayrıtları 5 cm, 6 cm ve 8 cm olan tahtadan yapılmış bir dikdörtgenler prizmasının üst yüzünün iç kısmından, bir yüzü bu yüzün üzerinde olacak şekilde ayrıtı 2 cm olan bir küp kesilip çıkarılıyor.\nBuna göre kalan cismin yüzey alanı kaç santimetrekaredir?",
+      "asks": "Oyuk açıldıktan sonraki toplam yüzey alanı isteniyor.",
+      "figure": "<svg viewBox='0 0 300 178' xmlns='http://www.w3.org/2000/svg'><polygon points='70,150 190,150 190,72 70,72' fill='#0284c7' fill-opacity='0.10' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><polygon points='190,150 232.5,122 232.5,44 190,72' fill='#0284c7' fill-opacity='0.26' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><polygon points='70,72 190,72 232.5,44 112.5,44' fill='#0284c7' fill-opacity='0.16' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><polygon points='127.75,63.6 157.75,63.6 174.75,52.4 144.75,52.4' fill='#0284c7' fill-opacity='0.42' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><line x1='127.75' y1='63.6' x2='127.75' y2='89.6' stroke='currentColor' stroke-width='1.1' stroke-dasharray='3 3' stroke-linecap='round'/><line x1='157.75' y1='63.6' x2='157.75' y2='89.6' stroke='currentColor' stroke-width='1.1' stroke-dasharray='3 3' stroke-linecap='round'/><line x1='174.75' y1='52.4' x2='174.75' y2='78.4' stroke='currentColor' stroke-width='1.1' stroke-dasharray='3 3' stroke-linecap='round'/><line x1='144.75' y1='52.4' x2='144.75' y2='78.4' stroke='currentColor' stroke-width='1.1' stroke-dasharray='3 3' stroke-linecap='round'/><polygon points='127.75,89.6 157.75,89.6 174.75,78.4 144.75,78.4' fill='none' stroke='currentColor' stroke-width='1.1' stroke-dasharray='3 3' stroke-linejoin='round'/><text x='130' y='167' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>8</text><text x='221.25' y='147' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>5</text><text x='59' y='116' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>6</text></svg>",
+      "choices": [
+        "236",
+        "252",
+        "256",
+        "260",
+        "268"
+      ],
+      "answer": 1,
+      "solution": "1. Prizmanın yüzey alanı: 2 · (5 · 6 + 5 · 8 + 6 · 8) = 2 · 118 = 236\n\n2. Küp çıkarılınca üst yüzden 2 · 2 = 4 eksilir.\n\n3. Oyuğun tabanı 4, dört yan yüzü 4 · 4 = 16 eklenir.\n\n4. 236 − 4 + 4 + 16 = **252**\n\nNot: Oyuğun tabanı, üst yüzde eksilen alanı tam karşılar; net artış yalnızca dört yan yüzdür. 236 + 6 · 4 = 260 (D şıkkı) açık olan yüzü de sayar."
+    },
+    {
+      "id": "dns10-50",
+      "no": 50,
+      "difficulty": 2,
+      "stem": "Dik koordinat düzleminde k pozitif bir gerçel sayı olmak üzere, A(k, 3) noktasının y eksenine göre simetriği B noktası, orijine göre simetriği C noktasıdır.\nABC üçgeninin alanı 48 birimkare olduğuna göre k kaçtır?",
+      "asks": "k’nin değeri isteniyor.",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 2,
+      "solution": "1. B(−k, 3) ve C(−k, −3)\n\n2. [AB] yatay: |AB| = 2k; [BC] dikey: |BC| = 6 → B köşesinde dik üçgen\n\n3. Alan: 2k · 6 / 2 = 6k = 48\n\n4. k = **8**\n\nNot: y eksenine göre simetride yalnız x’in, orijine göre simetride iki koordinatın da işareti değişir. E şıkkındaki 16, |AB| uzunluğudur."
+    }
+  ]
+}

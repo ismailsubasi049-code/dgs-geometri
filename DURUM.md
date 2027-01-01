@@ -2720,6 +2720,14 @@ henüz sınanmadı.
 - **Doğrulama:** v71'in 30 senaryosu ve 13 yeni senaryo geçti (412 ve 360 px).
 - `sw.js` VERSION **v71 → v72**.
 
+### v73: Deneme 10
+
+- `deneme-sayisal-10`: 50 özgün soru, 75 dk, 2022–2026 iskeleti (26–42 yedi ortak köklü blok:
+  2+2+2+2+3+3+3; 43–50 geometri). Soru kitapçığı ve çözüm kitapçığı PDF olarak ayrıca verildi.
+- Cevaplar çözümlerden bağımsız kaba kuvvet / koordinat hesabıyla doğrulandı (50/50).
+  Şık dağılımı A–E 10'ar. Zorluk: 9 kolay, 25 orta, 16 zor.
+- `sw.js` VERSION **v72 → v73**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.
