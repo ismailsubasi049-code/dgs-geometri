@@ -2739,6 +2739,11 @@ henüz sınanmadı.
 - 8 şekilde çizgiye binen ya da yanlış yerde duran yazılar taşındı.
 - `sw.js` VERSION **v73 → v74**.
 
+### v75: Teğet-kesen kuralı
+
+- `cember-teget` kartına |PT|² = |PA| · |PB| (şekilli), iki kesen notu, bir ipucu ve bir örnek eklendi.
+- `sw.js` VERSION **v74 → v75**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.
