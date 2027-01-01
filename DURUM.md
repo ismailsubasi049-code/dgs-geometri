@@ -2772,6 +2772,13 @@ henüz sınanmadı.
   şekil ve çözümlü örnek var. Örnekler paket sorularıyla aynı değil, sonuçları hesapla doğrulandı.
 - `sw.js` VERSION **v77 → v78**.
 
+### v79: Problemler — türlere ayrılmış 60 soru + "Önce oku"
+
+- `problem-turleri` (60 soru, 7 alt konu): sayı ve kesir 12, yaş 8, yüzde 8, kâr-zarar 8, hareket 9,
+  işçi-havuz 8, karışım 7. 60/60 cevap bağımsız hesapla doğrulandı. Eski `problem-genel` (20) duruyor.
+- Yeni kart `problem-kurma`; eksik olan ipuçları altı eski karta da eklendi. 7 bölümlük `lesson`.
+- `sw.js` VERSION **v78 → v79**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

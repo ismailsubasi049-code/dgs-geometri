@@ -80,6 +80,47 @@
       "version": 1
     },
     {
+      "id": "problem-turleri",
+      "topicId": "problemler",
+      "topic": "Problemler",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {
+          "subtopicId": "problem-kurma",
+          "subtopic": "Sayı ve kesir problemleri"
+        },
+        {
+          "subtopicId": "problem-yas-sayi",
+          "subtopic": "Yaş ve sayı problemleri"
+        },
+        {
+          "subtopicId": "problem-yuzde",
+          "subtopic": "Yüzde ve bileşik değişim"
+        },
+        {
+          "subtopicId": "problem-kar-zarar",
+          "subtopic": "Kâr, zarar ve indirim"
+        },
+        {
+          "subtopicId": "problem-hareket",
+          "subtopic": "Hareket"
+        },
+        {
+          "subtopicId": "problem-isci-havuz",
+          "subtopic": "İşçi ve havuz"
+        },
+        {
+          "subtopicId": "problem-karisim",
+          "subtopic": "Karışım"
+        }
+      ],
+      "title": "Problemler",
+      "file": "packs/problem-turleri.json",
+      "count": 60,
+      "version": 1
+    },
+    {
       "id": "problem-genel",
       "topicId": "problemler",
       "topic": "Problemler",

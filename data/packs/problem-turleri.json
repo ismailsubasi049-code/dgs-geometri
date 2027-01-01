@@ -1,0 +1,1091 @@
+{
+  "id": "problem-turleri",
+  "topicId": "problemler",
+  "topic": "Problemler",
+  "subtopicId": "",
+  "subtopic": "",
+  "version": 1,
+  "blocks": [],
+  "questions": [
+    {
+      "id": "prob-01",
+      "label": "Cümleyi denkleme çevirme",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 1,
+      "stem": "Bir sayının 3 katının 7 fazlası, aynı sayının 5 katının 9 eksiğine eşittir.\nBuna göre bu sayı kaçtır?",
+      "asks": "Sayının kendisi isteniyor.",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "31"
+      ],
+      "answer": 2,
+      "solution": "Sayı x olsun. Cümle soldan sağa yazılır:\n3x + 7 = 5x − 9\n16 = 2x\nx = **8**\n\nKontrol: 24 + 7 = 31 ve 40 − 9 = 31\n\nNot: D şıkkındaki 16 satırında durma, o 2x'tir. E şıkkındaki 31 ise iki tarafın ortak değeridir."
+    },
+    {
+      "id": "prob-02",
+      "label": "Kalandan bütünü bulma",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 1,
+      "stem": "Dolu bir su deposundaki suyun 2/5'i kullanıldığında depoda 90 litre su kalmaktadır.\nBuna göre dolu depoda kaç litre su vardır?",
+      "asks": "Deponun tamamı isteniyor.",
+      "choices": [
+        "54",
+        "60",
+        "90",
+        "135",
+        "150"
+      ],
+      "answer": 4,
+      "solution": "2/5'i kullanılınca geriye 3/5'i kalır:\n3 parça = 90 litre\n1 parça = 30 litre\n5 parça = **150** litre\n\nNot: B şıkkındaki 60 kullanılan sudur (2 parça). A şıkkındaki 54, 90'ın 3/5'ini almaktır; oysa 90 bütün değil, **kalandır**."
+    },
+    {
+      "id": "prob-03",
+      "label": "Kalanın kesri",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 2,
+      "stem": "Bir sürücü gideceği yolun önce 1/4'ünü, sonra **kalan** yolun 2/3'ünü gitmiştir. Geriye 60 kilometre yolu kaldığına göre yolun tamamı kaç kilometredir?",
+      "asks": "Yolun tamamı isteniyor.",
+      "choices": [
+        "80",
+        "120",
+        "180",
+        "240",
+        "720"
+      ],
+      "answer": 3,
+      "solution": "Yol 4 parça olsun.\n1. bölüm: 1 parça gidildi, 3 parça kaldı.\n2. bölüm: kalan 3 parçanın 2/3'ü, yani 2 parça gidildi.\nGeriye 1 parça kaldı.\n\n1 parça = 60 km\nYolun tamamı: 4 · 60 = **240** km\n\nNot: E şıkkındaki 720, ikinci kesri de bütünden almaktır (1 − 1/4 − 2/3 = 1/12). \"Kalanın\" kelimesinin altını çiz. C şıkkındaki 180 ise birinci bölümden sonra kalan yoldur."
+    },
+    {
+      "id": "prob-04",
+      "label": "Artan ve eksik kalan",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 2,
+      "stem": "Bir öğretmen elindeki kalemleri öğrencilerine 3'er 3'er dağıtırsa 14 kalem artıyor, 4'er 4'er dağıtmak isterse 6 kalem eksik kalıyor.\nBuna göre öğretmenin kaç kalemi vardır?",
+      "asks": "Kalem sayısı isteniyor, öğrenci sayısı değil.",
+      "choices": [
+        "20",
+        "60",
+        "74",
+        "80",
+        "86"
+      ],
+      "answer": 2,
+      "solution": "Öğrenci sayısı x olsun. Kalem sayısı iki biçimde yazılır:\n3x + 14 = 4x − 6\nx = 20 öğrenci\n\nKalem: 3 · 20 + 14 = **74**\n\nNot: A şıkkındaki 20 öğrenci sayısıdır. E şıkkındaki 86, \"eksik kalıyor\" ifadesini çıkarmak yerine eklemekten gelir (80 + 6)."
+    },
+    {
+      "id": "prob-05",
+      "label": "İki tür, iki toplam",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 2,
+      "stem": "Bir otoparkta sadece otomobil ve iki tekerlekli motosiklet vardır. Toplam 30 aracın tekerlek sayısı 96'dır.\nBuna göre otoparkta kaç motosiklet vardır?",
+      "asks": "Motosiklet sayısı isteniyor.",
+      "choices": [
+        "12",
+        "15",
+        "18",
+        "24",
+        "36"
+      ],
+      "answer": 0,
+      "solution": "Hepsi motosiklet olsaydı 30 · 2 = 60 tekerlek olurdu.\nFazla tekerlek: 96 − 60 = 36\n\nHer otomobil 2 fazla tekerlek getirir:\nOtomobil: 36 / 2 = 18\nMotosiklet: 30 − 18 = **12**\n\nNot: C şıkkındaki 18 otomobil sayısıdır. E şıkkındaki 36 ise fazla tekerlek sayısıdır. \"Hepsi aynı olsaydı\" yöntemi denklem kurmadan sonuç verir."
+    },
+    {
+      "id": "prob-06",
+      "label": "Puanlı sınav",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 2,
+      "stem": "40 soruluk bir sınavda her doğru cevap için 5 puan veriliyor, her yanlış cevap için 2 puan siliniyor. Bütün soruları cevaplayan Selin bu sınavdan 144 puan almıştır.\nBuna göre Selin kaç soruyu doğru cevaplamıştır?",
+      "asks": "Doğru cevap sayısı isteniyor.",
+      "choices": [
+        "8",
+        "16",
+        "24",
+        "30",
+        "32"
+      ],
+      "answer": 4,
+      "solution": "Hepsi doğru olsaydı 40 · 5 = 200 puan alırdı.\nKaybı: 200 − 144 = 56\n\nBir doğru yanlışa dönünce 5 puan gelmez, 2 puan da silinir: **7 puan** fark eder.\nYanlış: 56 / 7 = 8\nDoğru: 40 − 8 = **32**\n\nNot: A şıkkındaki 8 yanlış sayısıdır. Farkı 7 yerine 5 ya da 2 almak en sık yapılan hatadır."
+    },
+    {
+      "id": "prob-07",
+      "label": "Sıralara oturma",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 3,
+      "stem": "Bir salondaki sıralara 4'er kişi oturduğunda 10 kişi ayakta kalıyor. 6'şar kişi oturduğunda ise 5 sıra boş kalıyor, diğer sıralar tam doluyor.\nBuna göre salonda kaç kişi vardır?",
+      "asks": "Kişi sayısı isteniyor.",
+      "choices": [
+        "20",
+        "60",
+        "80",
+        "90",
+        "120"
+      ],
+      "answer": 3,
+      "solution": "Sıra sayısı s olsun. Kişi sayısı iki biçimde yazılır:\n4s + 10 = 6 · (s − 5)\n4s + 10 = 6s − 30\n2s = 40\ns = 20 sıra\n\nKişi: 4 · 20 + 10 = **90**\n\nNot: A şıkkındaki 20 sıra sayısıdır. C şıkkındaki 80, ayakta kalan 10 kişiyi unutmaktır. \"5 sıra boş\" ifadesi 5 kişi değil, 5 · 6 = 30 kişilik yer demektir."
+    },
+    {
+      "id": "prob-08",
+      "label": "Para verme ve eşitlenme",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 3,
+      "stem": "Ali parasının 1/3'ünü Burak'a verdiğinde ikisinin paraları eşit olmaktadır. İkisinin toplam 240 TL'si olduğuna göre Ali'nin başlangıçta kaç TL'si vardır?",
+      "asks": "Ali'nin **ilk** parası isteniyor.",
+      "choices": [
+        "60",
+        "80",
+        "120",
+        "160",
+        "180"
+      ],
+      "answer": 4,
+      "solution": "Verme işlemi toplamı değiştirmez. Son durumda ikisi de 240 / 2 = 120 TL olur.\n\nAli'de parasının 2/3'ü kalmıştır:\n2 parça = 120\n1 parça = 60\n3 parça = **180** TL\n\nNot: C şıkkındaki 120 son durumdaki paradır. A şıkkındaki 60 ise Burak'ın ilk parası ve aynı zamanda verilen miktardır. Böyle sorularda sondan başa gitmek daha kısadır."
+    },
+    {
+      "id": "prob-09",
+      "label": "İki ürün, iki fiyat",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 2,
+      "stem": "3 defter ve 2 kalem 95 TL, 1 defter ve 4 kalem 65 TL tutmaktadır.\nBuna göre bir defter kaç TL'dir?",
+      "asks": "Bir defterin fiyatı isteniyor.",
+      "choices": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "35"
+      ],
+      "answer": 3,
+      "solution": "3d + 2k = 95\nd + 4k = 65\n\nBirinci eşitlik 2 ile çarpılır, kalemler eşitlenir:\n6d + 4k = 190\n d + 4k = 65\n\nÇıkarılır: 5d = 125 → d = **25** TL\n\nNot: A şıkkındaki 10 kalemin fiyatıdır. E şıkkındaki 35 ise bir defter ile bir kalemin toplamıdır."
+    },
+    {
+      "id": "prob-10",
+      "label": "Plan değişikliği",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 3,
+      "stem": "Bir firma elindeki kolileri kamyonlara 40'ar koli yükleyerek taşımayı planlamıştır. Kamyonlardan 3'ü gelmeyince diğer kamyonların her birine 50 koli yüklenmiş ve bütün koliler taşınmıştır.\nBuna göre firmanın kaç kolisi vardır?",
+      "asks": "Koli sayısı isteniyor.",
+      "choices": [
+        "12",
+        "15",
+        "480",
+        "600",
+        "750"
+      ],
+      "answer": 3,
+      "solution": "Planlanan kamyon sayısı x olsun. Koli sayısı değişmez:\n40 · x = 50 · (x − 3)\n40x = 50x − 150\n10x = 150\nx = 15\n\nKoli: 40 · 15 = **600**\n\nNot: B şıkkındaki 15 planlanan, A şıkkındaki 12 gelen kamyon sayısıdır. E şıkkındaki 750, 50 koliyi gelmeyenler dahil 15 kamyonla çarpmaktır. Böyle sorularda **değişmeyen** büyüklüğü (koli) bul, onu iki kez yaz."
+    },
+    {
+      "id": "prob-11",
+      "label": "Orta noktanın kayması",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 3,
+      "stem": "Bir telin bir ucundan 1/5'i kesildiğinde telin orta noktası 6 cm kaymaktadır.\nBuna göre telin kesilmeden önceki uzunluğu kaç cm'dir?",
+      "asks": "Telin ilk uzunluğu isteniyor.",
+      "choices": [
+        "12",
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "answer": 2,
+      "solution": "Telin uzunluğu L olsun.\nİlk orta nokta: sağlam uçtan L/2\nKesilen: L/5, kalan: 4L/5\nYeni orta nokta: sağlam uçtan 2L/5\n\nKayma: L/2 − 2L/5 = L/10\nL/10 = 6 → L = **60** cm\n\nNot: B şıkkındaki 30, kaymayı kesilen parçanın kendisi (L/5) sanmaktır. Orta nokta her zaman kesilen parçanın **yarısı** kadar kayar."
+    },
+    {
+      "id": "prob-12",
+      "label": "Ödemeyi paylaşma",
+      "subtopicId": "problem-kurma",
+      "subtopic": "Sayı ve kesir problemleri",
+      "difficulty": 3,
+      "stem": "12 kişilik bir arkadaş grubu hesabı eşit paylaşacaktır. 3 kişi ödeme yapamayınca diğerlerinin her biri, ödeyeceğinden 40 TL fazla ödemiştir.\nBuna göre hesabın tamamı kaç TL'dir?",
+      "asks": "Hesabın tamamı isteniyor.",
+      "choices": [
+        "120",
+        "360",
+        "480",
+        "1080",
+        "1440"
+      ],
+      "answer": 4,
+      "solution": "Ödeyen kişi: 12 − 3 = 9\nFazladan toplanan para: 9 · 40 = 360 TL\n\nBu para, ödemeyen 3 kişinin payıdır:\nBir kişinin payı: 360 / 3 = 120 TL\n\nHesap: 12 · 120 = **1440** TL\n\nNot: B şıkkındaki 360 yalnız 3 kişinin payıdır. D şıkkındaki 1080, payı 9 kişiyle çarpmaktır; pay 12 kişiye göre hesaplanmıştı."
+    },
+    {
+      "id": "prob-13",
+      "label": "Kaç yıl sonra",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 1,
+      "stem": "Bir anne 36, kızı 8 yaşındadır.\nBuna göre kaç yıl sonra annenin yaşı kızının yaşının 3 katı olur?",
+      "asks": "Geçecek yıl sayısı isteniyor.",
+      "choices": [
+        "6",
+        "8",
+        "12",
+        "14",
+        "42"
+      ],
+      "answer": 0,
+      "solution": "n yıl sonra ikisinin yaşına da n eklenir:\n36 + n = 3 · (8 + n)\n36 + n = 24 + 3n\n12 = 2n\nn = **6**\n\nKontrol: 42 ve 14, 42 = 3 · 14\n\nNot: C şıkkındaki 12 satırında durma, o 2n'dir. D şıkkındaki 14 ve E şıkkındaki 42 ise o günkü yaşlardır."
+    },
+    {
+      "id": "prob-14",
+      "label": "Yaşlar toplamında geriye gitme",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 1,
+      "stem": "Üç kardeşin bugünkü yaşları toplamı 41'dir ve en küçükleri 8 yaşındadır.\nBuna göre 5 yıl önce bu üç kardeşin yaşları toplamı kaçtı?",
+      "asks": "5 yıl önceki toplam isteniyor.",
+      "choices": [
+        "26",
+        "31",
+        "36",
+        "46",
+        "56"
+      ],
+      "answer": 0,
+      "solution": "5 yıl önce **üçünün de** yaşı 5 azdı:\n3 · 5 = 15\n41 − 15 = **26**\n\nNot: C şıkkındaki 36 yalnız bir kez 5 çıkarmaktır. En küçüğün 8 yaşında olduğu, 5 yıl önce üçünün de hayatta olduğunu gösterir; bu bilgi olmasa kontrol etmek gerekirdi."
+    },
+    {
+      "id": "prob-15",
+      "label": "Yaşların oranı",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 2,
+      "stem": "Murat'ın yaşının Nehir'in yaşına oranı bugün 5/3'tür. 6 yıl sonra bu oran 7/5 olacaktır.\nBuna göre bugünkü yaşları toplamı kaçtır?",
+      "asks": "Bugünkü yaşların toplamı isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "15",
+        "24"
+      ],
+      "answer": 4,
+      "solution": "Yaşlar 5k ve 3k olsun:\n(5k + 6)/(3k + 6) = 7/5\n25k + 30 = 21k + 42\n4k = 12\nk = 3\n\nMurat 15, Nehir 9\nToplam: **24**\n\nNot: A şıkkındaki 3 k'nın değeridir. Orana doğrudan 6 eklenmez; (5 + 6)/(3 + 6) yazmak k'yı unutmaktır."
+    },
+    {
+      "id": "prob-16",
+      "label": "Doğduğunda kaç yaşındaydı",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 2,
+      "stem": "Bir baba, oğlu doğduğunda 30 yaşındaydı. Bugün ikisinin yaşları toplamı 54'tür.\nBuna göre baba bugün kaç yaşındadır?",
+      "asks": "Babanın bugünkü yaşı isteniyor.",
+      "choices": [
+        "12",
+        "24",
+        "30",
+        "36",
+        "42"
+      ],
+      "answer": 4,
+      "solution": "Yaş farkı hiç değişmez: 30\n\noğul = x, baba = x + 30\nx + x + 30 = 54\n2x = 24\nx = 12\n\nBaba: 12 + 30 = **42**\n\nNot: A şıkkındaki 12 oğlun yaşıdır, B şıkkındaki 24 ise 2x'tir. \"Doğduğunda 30 yaşındaydı\" cümlesi, yaş farkı 30 demektir."
+    },
+    {
+      "id": "prob-17",
+      "label": "Birbirinin yaşına gelme",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 3,
+      "stem": "Ayşe, Banu'nun bugünkü yaşındayken Banu 10 yaşındaydı. Banu, Ayşe'nin bugünkü yaşına geldiğinde Ayşe 31 yaşında olacaktır.\nBuna göre Ayşe bugün kaç yaşındadır?",
+      "asks": "Ayşe'nin bugünkü yaşı isteniyor.",
+      "choices": [
+        "7",
+        "17",
+        "21",
+        "24",
+        "31"
+      ],
+      "answer": 3,
+      "solution": "Ayşe büyüktür. Yaş farkı f olsun. Fark her zaman aynıdır, yaşlar eşit aralıkla dizilir:\n\n10, Banu, Ayşe, 31\n\nHer adım f kadardır:\n10 + 3f = 31\nf = 7\n\nBanu: 17, Ayşe: **24**\n\nNot: A şıkkındaki 7 yaş farkıdır, B şıkkındaki 17 Banu'nun yaşıdır. Dört sayıyı sayı doğrusuna dizmek denklem kurmaktan çok daha kısadır."
+    },
+    {
+      "id": "prob-18",
+      "label": "Yaş ortalaması",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 3,
+      "stem": "Dört kişilik bir ailenin yaş ortalaması 26'dır. Ailenin en küçük üyesi 2 yaşındadır.\nBuna göre 3 yıl önce ailedeki üç kişinin yaş ortalaması kaçtı?",
+      "asks": "3 yıl önceki ortalama isteniyor; o gün aile üç kişiydi.",
+      "choices": [
+        "23",
+        "26",
+        "29",
+        "31",
+        "34"
+      ],
+      "answer": 3,
+      "solution": "Bugünkü toplam: 4 · 26 = 104\nEn küçük üye 3 yıl önce henüz doğmamıştı; toplamdan çıkarılır:\n104 − 2 = 102\n\nDiğer üç kişi 3 yıl önce 3'er yaş küçüktü:\n102 − 9 = 93\n\nOrtalama: 93 / 3 = **31**\n\nNot: A şıkkındaki 23, ortalamadan doğrudan 3 çıkarmaktır; kişi sayısı değişmeseydi doğru olurdu. E şıkkındaki 34 ise 3 yıl geriye gitmeyi unutmaktır."
+    },
+    {
+      "id": "prob-19",
+      "label": "Geçmiş ve gelecek birlikte",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 2,
+      "stem": "2 yıl önce Emre'nin yaşı Deniz'in yaşının 4 katıydı. 4 yıl sonra ise Emre'nin yaşı Deniz'in yaşının 2 katı olacaktır.\nBuna göre bugünkü yaşları toplamı kaçtır?",
+      "asks": "Bugünkü yaşların toplamı isteniyor.",
+      "choices": [
+        "5",
+        "14",
+        "15",
+        "19",
+        "31"
+      ],
+      "answer": 3,
+      "solution": "2 yıl önce Deniz x, Emre 4x yaşındaydı. Oradan 4 yıl sonrasına **6 yıl** vardır:\n4x + 6 = 2 · (x + 6)\n4x + 6 = 2x + 12\nx = 3\n\n2 yıl önce: 3 ve 12\nBugün: 5 ve 14 → toplam **19**\n\nNot: C şıkkındaki 15, 2 yıl önceki toplamdır. Geçmişi x seçtiysen sonunda bugüne dönmeyi unutma."
+    },
+    {
+      "id": "prob-20",
+      "label": "Toplamın yetişmesi",
+      "subtopicId": "problem-yas-sayi",
+      "subtopic": "Yaş ve sayı problemleri",
+      "difficulty": 3,
+      "stem": "Cem 40 yaşındadır. İki çocuğunun yaşları toplamı ise 16'dır.\nBuna göre kaç yıl sonra Cem'in yaşı, çocuklarının yaşları toplamına eşit olur?",
+      "asks": "Geçecek yıl sayısı isteniyor.",
+      "choices": [
+        "8",
+        "12",
+        "24",
+        "28",
+        "32"
+      ],
+      "answer": 2,
+      "solution": "n yıl sonra Cem'in yaşı n artar, iki çocuğun **toplamı 2n** artar:\n40 + n = 16 + 2n\nn = **24**\n\nKontrol: Cem 64, çocukların toplamı 16 + 48 = 64\n\nNot: B şıkkındaki 12, farkı (24) her yıl 2 kapanıyor sanmaktır. Cem'in yaşı da arttığı için fark yılda yalnız 1 kapanır."
+    },
+    {
+      "id": "prob-21",
+      "label": "Yüzdelerin toplamı",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 1,
+      "stem": "80'in %15'i ile 60'ın %35'inin toplamı kaçtır?",
+      "asks": "İki sonucun toplamı isteniyor.",
+      "choices": [
+        "21",
+        "30",
+        "33",
+        "50",
+        "70"
+      ],
+      "answer": 2,
+      "solution": "80 · 15/100 = 12\n60 · 35/100 = 21\n\n12 + 21 = **33**\n\nNot: E şıkkındaki 70, sayıları ve yüzdeleri ayrı ayrı toplayıp 140'ın %50'sini almaktır. Tabanlar farklıysa yüzdeler toplanamaz. Kolaylık: 80'in %10'u 8, %5'i 4."
+    },
+    {
+      "id": "prob-22",
+      "label": "Yüzdesinden sayıya",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 1,
+      "stem": "%35'i 84 olan sayının %20'si kaçtır?",
+      "asks": "Sayının %20'si isteniyor, kendisi değil.",
+      "choices": [
+        "42",
+        "48",
+        "60",
+        "84",
+        "240"
+      ],
+      "answer": 1,
+      "solution": "%35'i 84 ise %5'i 84 / 7 = 12'dir.\n%20, dört tane %5'tir:\n4 · 12 = **48**\n\nNot: E şıkkındaki 240 sayının kendisidir. Onu bulmaya gerek kalmadan %5 üzerinden gitmek işi kısaltır."
+    },
+    {
+      "id": "prob-23",
+      "label": "Alanda yüzde değişim",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 2,
+      "stem": "Bir dikdörtgenin bir kenarı %20 uzatılıp diğer kenarı %10 kısaltılıyor.\nBuna göre dikdörtgenin alanı nasıl değişir?",
+      "asks": "Alandaki yüzde değişim isteniyor.",
+      "choices": [
+        "%8 artar",
+        "%10 artar",
+        "%12 artar",
+        "%2 azalır",
+        "%8 azalır"
+      ],
+      "answer": 0,
+      "solution": "Kenarlar 10 ve 10 alınsın, alan 100 olur.\nYeni kenarlar: 12 ve 9\nYeni alan: 12 · 9 = 108\n\nAlan **%8 artar**\n\nNot: B şıkkı 20 − 10 yapmaktır. Ardışık yüzdeler toplanmaz, çarpılır: 1,20 · 0,90 = 1,08. Sayı seçerken 100 çıkacak biçimde seçmek sonucu doğrudan yüzde olarak verir."
+    },
+    {
+      "id": "prob-24",
+      "label": "Grup içinde yüzde",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 2,
+      "stem": "Bir sınıfın %40'ı erkektir. Erkeklerin %25'i, kızların ise %50'si gözlüklüdür.\nBuna göre sınıfın yüzde kaçı gözlüklüdür?",
+      "asks": "Tüm sınıfa göre yüzde isteniyor.",
+      "choices": [
+        "35",
+        "37,5",
+        "40",
+        "45",
+        "75"
+      ],
+      "answer": 2,
+      "solution": "Sınıf 100 kişi olsun:\nErkek 40, kız 60\n\nGözlüklü erkek: 40'ın %25'i = 10\nGözlüklü kız: 60'ın %50'si = 30\n\nToplam 40 kişi → **%40**\n\nNot: B şıkkındaki 37,5, 25 ile 50'nin ortalamasıdır; grupların sayısı eşit olmadığı için olmaz. Yüzdeler başka başka gruplardan alınıyorsa 100 kişi varsaymak en güvenli yoldur."
+    },
+    {
+      "id": "prob-25",
+      "label": "Birbirine göre yüzde",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 2,
+      "stem": "A sayısının %30'u, B sayısının %45'ine eşittir.\nBuna göre A sayısı, B sayısının yüzde kaçıdır?",
+      "asks": "A, B'nin yüzde kaçı, o isteniyor.",
+      "choices": [
+        "15",
+        "50",
+        "75",
+        "135",
+        "150"
+      ],
+      "answer": 4,
+      "solution": "30A = 45B\nA/B = 45/30 = 3/2\n\nA, B'nin 3/2'si, yani **%150**'sidir.\n\nNot: B şıkkındaki 50, A'nın B'den yüzde kaç **fazla** olduğudur; soru yüzde kaçı olduğunu soruyor. A şıkkındaki 15 ise yüzdelerin farkıdır. A'nın daha küçük bir yüzdesi yettiğine göre A daha büyüktür."
+    },
+    {
+      "id": "prob-26",
+      "label": "Maaş ve kira",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 3,
+      "stem": "Bir çalışan maaşının %40'ını kiraya ayırmaktadır. Maaşına %25, kirasına %50 zam gelmiştir.\nBuna göre bu çalışan yeni maaşının yüzde kaçını kiraya ayıracaktır?",
+      "asks": "Yeni kira, **yeni** maaşın yüzde kaçı, o isteniyor.",
+      "choices": [
+        "44",
+        "48",
+        "50",
+        "60",
+        "65"
+      ],
+      "answer": 1,
+      "solution": "Maaş 100 olsun, kira 40'tır.\n\nYeni maaş: 125\nYeni kira: 40 · 1,5 = 60\n\n60 / 125 = 480 / 1000 = **%48**\n\nNot: D şıkkındaki 60, yeni kirayı **eski** maaşa oranlamaktır. Oranın paydasına hangi büyüklüğün geleceğini \"…nin yüzde kaçı\" kelimesi söyler."
+    },
+    {
+      "id": "prob-27",
+      "label": "Yaş ve kuru üzüm",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 3,
+      "stem": "Yaş üzümün kütlece %80'i, kuru üzümün ise %20'si sudur.\nBuna göre 60 kg yaş üzümden kaç kg kuru üzüm elde edilir?",
+      "asks": "Kuru üzümün toplam kütlesi isteniyor.",
+      "choices": [
+        "12",
+        "15",
+        "20",
+        "24",
+        "48"
+      ],
+      "answer": 1,
+      "solution": "Kuruyunca yalnız su azalır, **kuru madde değişmez**.\n\nYaş üzümde kuru madde: 60'ın %20'si = 12 kg\nKuru üzümde kuru madde %80'dir:\n%80'i 12 kg ise tamamı 12 · 100/80 = **15** kg\n\nNot: A şıkkındaki 12 yalnız kuru maddedir; kuru üzümde hâlâ biraz su vardır. E şıkkındaki 48 ise yaş üzümdeki sudur."
+    },
+    {
+      "id": "prob-28",
+      "label": "Artan ve azalan iki sayı",
+      "subtopicId": "problem-yuzde",
+      "subtopic": "Yüzde ve bileşik değişim",
+      "difficulty": 3,
+      "stem": "x sayısı %20 artırıldığında, y sayısı ise %25 azaltıldığında sonuçlar eşit olmaktadır.\nx + y = 117 olduğuna göre y − x kaçtır?",
+      "asks": "y ile x'in farkı isteniyor.",
+      "choices": [
+        "27",
+        "45",
+        "63",
+        "72",
+        "117"
+      ],
+      "answer": 0,
+      "solution": "120x = 75y\n8x = 5y → x = 5k, y = 8k\n\n13k = 117\nk = 9\n\nx = 45, y = 72\ny − x = **27**\n\nNot: B şıkkındaki 45 x'in, D şıkkındaki 72 y'nin kendisidir. k bulununca fark doğrudan 3k olarak da yazılabilir: 3 · 9 = 27."
+    },
+    {
+      "id": "prob-29",
+      "label": "Satış fiyatı",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 1,
+      "stem": "250 TL'ye alınan bir ürün %30 kârla satılmıştır.\nBuna göre ürünün satış fiyatı kaç TL'dir?",
+      "asks": "Satış fiyatı isteniyor, kâr değil.",
+      "choices": [
+        "75",
+        "280",
+        "300",
+        "325",
+        "350"
+      ],
+      "answer": 3,
+      "solution": "Kâr: 250'nin %30'u = 75 TL\nSatış: 250 + 75 = **325** TL\n\nNot: A şıkkındaki 75 yalnız kârdır. B şıkkındaki 280 ise yüzde 30 yerine 30 TL eklemektir."
+    },
+    {
+      "id": "prob-30",
+      "label": "Etiket fiyatına dönüş",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 1,
+      "stem": "Etiket fiyatı üzerinden %20 indirimle satılan bir ürün için 480 TL ödenmiştir.\nBuna göre ürünün etiket fiyatı kaç TL'dir?",
+      "asks": "İndirimden önceki fiyat isteniyor.",
+      "choices": [
+        "96",
+        "384",
+        "576",
+        "600",
+        "720"
+      ],
+      "answer": 3,
+      "solution": "%20 indirimden sonra etiketin %80'i ödenir:\n%80'i 480 ise %10'u 60\nTamamı: **600** TL\n\nNot: C şıkkındaki 576, 480'e %20 eklemektir. İndirim etiket üzerinden yapıldı; 480'in %20'si başka bir sayıdır. Kontrol: 600 − 120 = 480."
+    },
+    {
+      "id": "prob-31",
+      "label": "Kâr üstüne indirim yüzdesi",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 2,
+      "stem": "Bir ürün %40 kârla etiketlenmiş, sonra etiket fiyatı üzerinden %25 indirimle satılmıştır.\nBuna göre satıcının bu satıştaki kârı yüzde kaçtır?",
+      "asks": "Maliyete göre kâr yüzdesi isteniyor.",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "65"
+      ],
+      "answer": 0,
+      "solution": "Maliyet 100 olsun.\nEtiket: 140\nİndirim: 140'ın %25'i = 35\nSatış: 140 − 35 = 105\n\nKâr: **%5**\n\nNot: C şıkkındaki 15, 40'tan 25 çıkarmaktır. Kâr 100 üzerinden, indirim 140 üzerinden alındığı için bu iki yüzde birbirinden çıkarılamaz."
+    },
+    {
+      "id": "prob-32",
+      "label": "Parça parça satış",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 2,
+      "stem": "Bir tüccar malının 2/5'ini %10 zararla, kalanını %30 kârla satmıştır.\nBuna göre tüccarın bu satışın tamamındaki kârı yüzde kaçtır?",
+      "asks": "Malın tamamına göre kâr yüzdesi isteniyor.",
+      "choices": [
+        "10",
+        "14",
+        "18",
+        "20",
+        "22"
+      ],
+      "answer": 1,
+      "solution": "Malın maliyeti 100 TL olsun.\n2/5'i: 40 TL, %10 zarar → −4 TL\n3/5'i: 60 TL, %30 kâr → +18 TL\n\nToplam: 18 − 4 = 14 TL → **%14**\n\nNot: C şıkkındaki 18 zararı unutmaktır, E şıkkındaki 22 ise zararı eklemektir. A şıkkındaki 10 ise (30 − 10)/2 yapmaktır; parçalar eşit olmadığı için ortalama alınmaz."
+    },
+    {
+      "id": "prob-33",
+      "label": "Taneyle alış ve satış",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 2,
+      "stem": "Bir manav limonların 3 tanesini 12 TL'ye alıp 4 tanesini 22 TL'ye satmaktadır.\nBuna göre manavın 90 TL kâr etmesi için kaç limon satması gerekir?",
+      "asks": "Satılacak limon sayısı isteniyor.",
+      "choices": [
+        "30",
+        "45",
+        "60",
+        "72",
+        "90"
+      ],
+      "answer": 2,
+      "solution": "Bir limonun alışı: 12 / 3 = 4 TL\nBir limonun satışı: 22 / 4 = 5,5 TL\nLimon başına kâr: 1,5 TL\n\n90 / 1,5 = **60** limon\n\nNot: Alış 3'lü, satış 4'lü gruplarla verildiğinde önce ikisini de **bir taneye** indir. 12 limon üzerinden de gidilebilir: alış 48, satış 66, kâr 18 TL; 90 / 18 = 5 grup."
+    },
+    {
+      "id": "prob-34",
+      "label": "İndirimsiz satsaydı",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 3,
+      "stem": "Bir satıcı, bir ürünü etiket fiyatı üzerinden %10 indirimle sattığında maliyete göre %26 kâr etmektedir.\nBuna göre ürünü indirim yapmadan satsaydı kârı yüzde kaç olurdu?",
+      "asks": "İndirimsiz satıştaki kâr yüzdesi isteniyor.",
+      "choices": [
+        "16",
+        "26",
+        "28",
+        "36",
+        "40"
+      ],
+      "answer": 4,
+      "solution": "Maliyet 100 olsun. İndirimli satış: 126\n\nBu, etiketin %90'ıdır:\n%90'ı 126 ise %10'u 14, tamamı 140\n\nİndirimsiz satsaydı kârı: **%40**\n\nNot: D şıkkındaki 36, 26 ile 10'u toplamaktır. %10 indirim 100 üzerinden değil etiket üzerinden yapıldığı için 10 TL değil 14 TL'dir."
+    },
+    {
+      "id": "prob-35",
+      "label": "Daha ucuza alsaydı",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 3,
+      "stem": "Bir ürün %20 kârla satılmaktadır. Satıcı bu ürünü 50 TL daha ucuza almış olsaydı, aynı satış fiyatıyla %50 kâr edecekti.\nBuna göre ürünün maliyeti kaç TL'dir?",
+      "asks": "Gerçek maliyet isteniyor.",
+      "choices": [
+        "50",
+        "200",
+        "250",
+        "300",
+        "375"
+      ],
+      "answer": 2,
+      "solution": "Maliyet M olsun. Satış fiyatı iki durumda aynıdır:\n120/100 · M = 150/100 · (M − 50)\n12M = 15M − 750\n3M = 750\nM = **250** TL\n\nNot: B şıkkındaki 200 ucuz alınsaydı olacak maliyettir, D şıkkındaki 300 ise satış fiyatıdır. Değişmeyen büyüklük (satış fiyatı) iki kez yazılır."
+    },
+    {
+      "id": "prob-36",
+      "label": "Kırılan bardaklar",
+      "subtopicId": "problem-kar-zarar",
+      "subtopic": "Kâr, zarar ve indirim",
+      "difficulty": 3,
+      "stem": "Tanesi 20 TL'den 120 bardak alan bir satıcının 20 bardağı kırılmıştır. Satıcı, kalan bardakları aynı fiyattan satarak bu alışverişten %25 kâr etmiştir.\nBuna göre bir bardağın satış fiyatı kaç TL'dir?",
+      "asks": "Kalan bardakların tane fiyatı isteniyor.",
+      "choices": [
+        "24",
+        "25",
+        "28",
+        "30",
+        "36"
+      ],
+      "answer": 3,
+      "solution": "Ödenen para, kırılanlar dahil: 120 · 20 = 2400 TL\n%25 kârla elde edilmesi gereken: 2400 · 1,25 = 3000 TL\n\nSatılan bardak: 120 − 20 = 100\nTane fiyatı: 3000 / 100 = **30** TL\n\nNot: B şıkkındaki 25, kırılanları hesaba katmamaktır (20 TL'nin %25 fazlası). A şıkkındaki 24 ise yalnız maliyeti çıkaran fiyattır, kâr yoktur."
+    },
+    {
+      "id": "prob-37",
+      "label": "Birim çevirme",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 1,
+      "stem": "Saatte 72 kilometre hızla giden bir aracın hızı saniyede kaç metredir?",
+      "asks": "Hız m/sn cinsinden isteniyor.",
+      "choices": [
+        "15",
+        "18",
+        "20",
+        "24",
+        "36"
+      ],
+      "answer": 2,
+      "solution": "72 km = 72 000 m\n1 saat = 3600 sn\n\n72 000 / 3600 = **20** m/sn\n\nNot: Kısa yol: km/sa → m/sn için **3,6'ya böl**. 72 / 3,6 = 20. Ters yönde 3,6 ile çarpılır."
+    },
+    {
+      "id": "prob-38",
+      "label": "Zıt yönde uzaklaşma",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 1,
+      "stem": "Aynı noktadan aynı anda zıt yönlerde hareket eden iki aracın hızları 70 km/sa ve 85 km/sa'tir.\nBuna göre 3 saat sonra araçların arasındaki uzaklık kaç kilometredir?",
+      "asks": "3 saat sonraki uzaklık isteniyor.",
+      "choices": [
+        "45",
+        "210",
+        "255",
+        "435",
+        "465"
+      ],
+      "answer": 4,
+      "solution": "Zıt yönde giden araçların hızları toplanır:\n70 + 85 = 155 km/sa\n\n3 · 155 = **465** km\n\nNot: A şıkkındaki 45, aynı yönde gitselerdi olacak uzaklıktır (15 · 3). B şıkkındaki 210 ve C şıkkındaki 255 araçların tek tek aldığı yollardır."
+    },
+    {
+      "id": "prob-39",
+      "label": "Gidiş ve dönüş",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 2,
+      "stem": "Bir araç A kentinden B kentine 80 km/sa hızla gitmiş, aynı yoldan 120 km/sa hızla dönmüştür. Gidiş ve dönüş toplam 5 saat sürdüğüne göre A ile B arası kaç kilometredir?",
+      "asks": "İki kent arasındaki uzaklık (tek yön) isteniyor.",
+      "choices": [
+        "200",
+        "240",
+        "250",
+        "480",
+        "500"
+      ],
+      "answer": 1,
+      "solution": "Yol, iki hıza da tam bölünecek bir sayı seçilerek denenir: 240 km\nGidiş: 240 / 80 = 3 saat\nDönüş: 240 / 120 = 2 saat\nToplam 5 saat, koşul sağlandı. (Toplam 10 çıksaydı yolu yarıya indirirdin.)\n\nYol: **240** km\n\nNot: C şıkkındaki 250, ortalama hızı 100 almaktır. Gidişte daha uzun süre yavaş gidildiği için ortalama hız 100'den küçüktür (480 / 5 = 96). D şıkkındaki 480 ise gidiş ve dönüşün toplamıdır."
+    },
+    {
+      "id": "prob-40",
+      "label": "Karşılaşmadan önce",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 2,
+      "stem": "Aralarında 360 kilometre bulunan iki kentten iki araç aynı anda birbirine doğru hareket ediyor. Birinin hızı diğerinden 20 km/sa fazladır. 2 saat sonra araçlar henüz karşılaşmamıştır ve aralarında 120 kilometre vardır.\nBuna göre hızlı olan aracın hızı kaç km/sa'tir?",
+      "asks": "Hızlı aracın hızı isteniyor.",
+      "choices": [
+        "50",
+        "60",
+        "70",
+        "90",
+        "120"
+      ],
+      "answer": 2,
+      "solution": "2 saatte kapanan yol: 360 − 120 = 240 km\nHızlar toplamı: 240 / 2 = 120 km/sa\n\nToplamı 120, farkı 20 olan iki sayı:\nhızlı = (120 + 20) / 2 = **70** km/sa\n\nNot: E şıkkındaki 120 hızların toplamıdır, A şıkkındaki 50 ise yavaş aracın hızıdır. B şıkkındaki 60, farkı unutup toplamı ikiye bölmektir."
+    },
+    {
+      "id": "prob-41",
+      "label": "Köprüden geçen tren",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 2,
+      "stem": "Uzunluğu 150 metre olan bir tren, 350 metre uzunluğundaki bir köprüyü sabit hızla 25 saniyede tamamen geçmektedir.\nBuna göre trenin hızı saniyede kaç metredir?",
+      "asks": "Trenin hızı (m/sn) isteniyor.",
+      "choices": [
+        "6",
+        "8",
+        "14",
+        "20",
+        "25"
+      ],
+      "answer": 3,
+      "solution": "\"Tamamen geçmek\", trenin önü köprüye girdiği andan **arkası** çıkana kadar geçen süredir. Trenin önü şu kadar yol alır:\n350 + 150 = 500 m\n\nHız: 500 / 25 = **20** m/sn\n\nNot: C şıkkındaki 14, trenin kendi boyunu eklemeyi unutmaktır (350 / 25). B şıkkındaki 8 ise boyu çıkarmaktır."
+    },
+    {
+      "id": "prob-42",
+      "label": "Arkadan yetişme",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 3,
+      "stem": "Kerem evden çıkıp saatte 4 kilometre hızla yürümeye başlıyor. Yarım saat sonra ağabeyi aynı yoldan bisikletle saatte 12 kilometre hızla peşinden gidiyor.\nBuna göre ağabeyi, yola çıktıktan kaç dakika sonra Kerem'e yetişir?",
+      "asks": "Ağabeyin yolda geçirdiği süre (dakika) isteniyor.",
+      "choices": [
+        "10",
+        "15",
+        "20",
+        "30",
+        "45"
+      ],
+      "answer": 1,
+      "solution": "Ağabey çıktığında Kerem'in aldığı yol: 4 · 1/2 = 2 km\n\nAynı yönde hızlar çıkarılır: 12 − 4 = 8 km/sa\nYetişme süresi: 2 / 8 = 1/4 saat = **15** dakika\n\nNot: A şıkkındaki 10, Kerem'in bu sırada yürümeye devam ettiğini unutmaktır (2 / 12 saat). E şıkkındaki 45 ise Kerem'in yolda geçirdiği toplam süredir."
+    },
+    {
+      "id": "prob-43",
+      "label": "Akıntıda giden tekne",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 3,
+      "stem": "Sabit hızla giden bir tekne, akıntı yönünde 60 kilometreyi 3 saatte, akıntıya karşı aynı yolu 5 saatte almaktadır.\nBuna göre akıntının hızı saatte kaç kilometredir?",
+      "asks": "Akıntının hızı isteniyor, teknenin değil.",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "answer": 0,
+      "solution": "Akıntı yönünde: tekne + akıntı = 60 / 3 = 20\nAkıntıya karşı: tekne − akıntı = 60 / 5 = 12\n\nFark, akıntının iki katıdır:\n2 · akıntı = 20 − 12 = 8\nakıntı = **4** km/sa\n\nNot: B şıkkındaki 8 satırında durma, ikiye bölünecek. D şıkkındaki 16 teknenin durgun sudaki hızıdır."
+    },
+    {
+      "id": "prob-44",
+      "label": "Ortalama hız",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 3,
+      "stem": "Bir sürücü yolun yarısını 60 km/sa, diğer yarısını 90 km/sa hızla gitmiştir.\nBuna göre sürücünün bu yoldaki ortalama hızı kaç km/sa'tir?",
+      "asks": "Bütün yol için ortalama hız isteniyor.",
+      "choices": [
+        "72",
+        "74",
+        "75",
+        "78",
+        "80"
+      ],
+      "answer": 0,
+      "solution": "Ortalama hız = toplam yol / toplam süre\n\nYolun yarısı 180 km seçilsin (60'a ve 90'a bölünür):\n180 / 60 = 3 saat\n180 / 90 = 2 saat\n\nToplam yol 360 km, toplam süre 5 saat\n360 / 5 = **72** km/sa\n\nNot: C şıkkındaki 75 iki hızın ortalamasıdır. Yavaş bölüm daha uzun sürdüğü için ortalama hep küçük hıza yakın çıkar. Süreler eşit olsaydı 75 doğru olurdu."
+    },
+    {
+      "id": "prob-45",
+      "label": "Yolda hız değiştirme",
+      "subtopicId": "problem-hareket",
+      "subtopic": "Hareket",
+      "difficulty": 2,
+      "stem": "Bir araç, gideceği yolun 1/3'ünü 2 saatte almıştır. Kalan yolu, hızını 2 katına çıkararak gitmiştir.\nBuna göre yolculuk toplam kaç saat sürmüştür?",
+      "asks": "Toplam süre isteniyor.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "solution": "Yol 3 parça olsun. 1 parça 2 saatte gidildi.\n\nHız iki katına çıkınca 1 parça 1 saatte gidilir.\nKalan 2 parça: 2 saat\n\nToplam: 2 + 2 = **4** saat\n\nNot: D şıkkındaki 6, hız hiç değişmeseydi geçecek süredir. A şıkkındaki 3 ise kalan yolu 1 parça sanmaktır."
+    },
+    {
+      "id": "prob-46",
+      "label": "İşçi ile gün ters orantılı",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 1,
+      "stem": "Aynı hızla çalışan 6 işçi bir işi 10 günde bitirmektedir.\nBuna göre aynı işi 15 işçi kaç günde bitirir?",
+      "asks": "Gün sayısı isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "15",
+        "25"
+      ],
+      "answer": 0,
+      "solution": "İş miktarı değişmez:\n6 işçi · 10 gün = 60 işçi-gün\n\n60 / 15 = **4** gün\n\nNot: E şıkkındaki 25, doğru orantı kurmaktır (10 · 15 / 6). İşçi artınca süre **kısalır**; sonucun ilk süreden küçük çıkması gerekir."
+    },
+    {
+      "id": "prob-47",
+      "label": "Kalan kısmı doldurma",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 1,
+      "stem": "Bir musluk boş bir havuzun 1/3'ünü 4 saatte doldurmaktadır.\nBuna göre aynı musluk havuzun kalan kısmını kaç saatte doldurur?",
+      "asks": "Kalan kısım için geçecek süre isteniyor.",
+      "choices": [
+        "3",
+        "8",
+        "12",
+        "16",
+        "24"
+      ],
+      "answer": 1,
+      "solution": "1 parça 4 saatte dolar.\nKalan 2 parça: 2 · 4 = **8** saat\n\nNot: C şıkkındaki 12 havuzun tamamının süresidir. Soru yalnız kalan kısmı soruyor."
+    },
+    {
+      "id": "prob-48",
+      "label": "Üç musluk",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 2,
+      "stem": "Boş bir havuzu A musluğu tek başına 12 saatte, B musluğu tek başına 15 saatte doldurmaktadır. Dolu havuzu ise C musluğu tek başına 20 saatte boşaltmaktadır.\nHavuz boşken üç musluk birlikte açıldığında havuz kaç saatte dolar?",
+      "asks": "Havuzun dolma süresi isteniyor.",
+      "choices": [
+        "5",
+        "8",
+        "10",
+        "12",
+        "15"
+      ],
+      "answer": 2,
+      "solution": "Havuz, süreler EKOK'u kadar birim olsun: 60 birim\nA: saatte 5 birim doldurur\nB: saatte 4 birim doldurur\nC: saatte 3 birim boşaltır\n\nBirlikte: 5 + 4 − 3 = 6 birim\n60 / 6 = **10** saat\n\nNot: A şıkkındaki 5, C'yi de dolduran musluk sanmaktır (60 / 12). Boşaltan musluğun önüne eksi konur."
+    },
+    {
+      "id": "prob-49",
+      "label": "İşi devretme",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 2,
+      "stem": "Bir işi tek başına 20 günde bitiren Arda, 5 gün çalıştıktan sonra işi bırakmıştır. Kalan işi Bora tek başına 9 günde bitirmiştir.\nBuna göre Bora bu işin tamamını tek başına kaç günde bitirir?",
+      "asks": "Bora'nın **bütün iş** için süresi isteniyor.",
+      "choices": [
+        "12",
+        "15",
+        "16",
+        "20",
+        "36"
+      ],
+      "answer": 0,
+      "solution": "Arda 5 günde işin 5/20 = 1/4'ünü yaptı. Kalan 3/4'tür.\n\nBora 3 parçayı 9 günde yaptı → 1 parça 3 gün\nTamamı 4 parça: **12** gün\n\nNot: E şıkkındaki 36, Bora'nın 1/4'lük kısmı yaptığını sanmaktır (4 · 9). Onun yaptığı kalan 3/4'tür."
+    },
+    {
+      "id": "prob-50",
+      "label": "Hız oranı verilen işçiler",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 3,
+      "stem": "A işçisi, B işçisinden 2 kat hızlı çalışmaktadır (aynı sürede 2 kat iş yapmaktadır). İkisi birlikte bir işi 6 günde bitirdiğine göre B işçisi aynı işi tek başına kaç günde bitirir?",
+      "asks": "Yavaş olan B'nin süresi isteniyor.",
+      "choices": [
+        "9",
+        "12",
+        "18",
+        "24",
+        "36"
+      ],
+      "answer": 2,
+      "solution": "B günde 1 birim, A günde 2 birim iş yapsın.\nBirlikte günde 3 birim\n\nİşin tamamı: 6 · 3 = 18 birim\nB tek başına: 18 / 1 = **18** gün\n\nNot: A şıkkındaki 9, A'nın süresidir. Hızlı olanın süresi kısadır; hız oranı 2 ise süre oranı 1/2'dir."
+    },
+    {
+      "id": "prob-51",
+      "label": "Ayrılan işçiler",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 3,
+      "stem": "12 işçi bir işi 15 günde bitirecektir. 5 gün çalıştıktan sonra 4 işçi işten ayrılmıştır. Bütün işçiler aynı hızla çalıştığına göre iş, başlangıçtan itibaren toplam kaç günde biter?",
+      "asks": "Toplam gün sayısı isteniyor.",
+      "choices": [
+        "10",
+        "15",
+        "18",
+        "20",
+        "22"
+      ],
+      "answer": 3,
+      "solution": "İş: 12 · 15 = 180 işçi-gün\n5 günde yapılan: 12 · 5 = 60\nKalan: 120 işçi-gün\n\nKalan işçi: 8\n120 / 8 = 15 gün\n\nToplam: 5 + 15 = **20** gün\n\nNot: B şıkkındaki 15 yalnız ayrılıktan sonraki süredir; soru baştan itibaren soruyor. A şıkkındaki 10 ise kimse ayrılmasaydı kalan süredir."
+    },
+    {
+      "id": "prob-52",
+      "label": "İkişerli çalışanlar",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 3,
+      "stem": "Bir işi A ile B birlikte 12 günde, B ile C birlikte 15 günde, A ile C birlikte 20 günde bitirmektedir.\nBuna göre üçü birlikte aynı işi kaç günde bitirir?",
+      "asks": "Üçünün birlikte süresi isteniyor.",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "16",
+        "20"
+      ],
+      "answer": 1,
+      "solution": "İş, 12, 15 ve 20'nin EKOK'u kadar birim olsun: 60 birim\nA + B = 5 birim/gün\nB + C = 4 birim/gün\nA + C = 3 birim/gün\n\nToplanınca herkes **iki kez** sayılır:\n2 · (A + B + C) = 12\nA + B + C = 6 birim/gün\n\n60 / 6 = **10** gün\n\nNot: A şıkkındaki 5, ikiye bölmeyi unutmaktır (60 / 12)."
+    },
+    {
+      "id": "prob-53",
+      "label": "Usta ve çırak",
+      "subtopicId": "problem-isci-havuz",
+      "subtopic": "İşçi ve havuz",
+      "difficulty": 2,
+      "stem": "Bir usta, bir çırağın aynı sürede yaptığı işin 2 katını yapmaktadır. 3 usta ve 2 çırak bir işi 10 günde bitirdiğine göre aynı işi 2 usta ve 1 çırak kaç günde bitirir?",
+      "asks": "İkinci ekibin süresi isteniyor.",
+      "choices": [
+        "10",
+        "12",
+        "14",
+        "16",
+        "20"
+      ],
+      "answer": 3,
+      "solution": "Herkes çırak cinsinden yazılır (1 usta = 2 çırak):\n3 usta + 2 çırak = 8 çırak\n2 usta + 1 çırak = 5 çırak\n\nİş: 8 · 10 = 80 çırak-gün\n80 / 5 = **16** gün\n\nNot: Ustayı da bir kişi sayarsan 5 · 10 / 3 çıkar, tam sayı bile olmaz. Farklı hızda çalışanlar varsa önce hepsini aynı birime çevir."
+    },
+    {
+      "id": "prob-54",
+      "label": "Karışımdaki su",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 1,
+      "stem": "Tuz oranı %25 olan 80 gram tuzlu suda kaç gram **su** vardır?",
+      "asks": "Suyun kütlesi isteniyor, tuzun değil.",
+      "choices": [
+        "20",
+        "25",
+        "45",
+        "55",
+        "60"
+      ],
+      "answer": 4,
+      "solution": "Tuz: 80'in %25'i = 20 gram\nSu: 80 − 20 = **60** gram\n\nNot: A şıkkındaki 20 tuzdur. D şıkkındaki 55 ise 80'den 25 çıkarmaktır; 25 bir yüzdedir, gram değildir."
+    },
+    {
+      "id": "prob-55",
+      "label": "Oranı bulma",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 1,
+      "stem": "12 gram şeker ile 48 gram su karıştırılıyor.\nBuna göre karışımın şeker oranı yüzde kaçtır?",
+      "asks": "Karışımın tamamına göre şeker oranı isteniyor.",
+      "choices": [
+        "12",
+        "20",
+        "25",
+        "36",
+        "80"
+      ],
+      "answer": 1,
+      "solution": "Karışımın tamamı: 12 + 48 = 60 gram\n\nŞeker oranı: 12 / 60 = 1/5 = **%20**\n\nNot: C şıkkındaki 25, şekeri suya oranlamaktır (12 / 48). Oranın paydası **karışımın tamamıdır**. E şıkkındaki 80 ise su oranıdır."
+    },
+    {
+      "id": "prob-56",
+      "label": "Saf madde ekleme",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 2,
+      "stem": "Alkol oranı %15 olan 40 litre karışıma kaç litre saf alkol eklenirse alkol oranı %32 olur?",
+      "asks": "Eklenecek saf alkol miktarı isteniyor.",
+      "choices": [
+        "4",
+        "7",
+        "10",
+        "12",
+        "17"
+      ],
+      "answer": 2,
+      "solution": "Değişmeyen şey **sudur**: 40'ın %85'i = 34 litre\n\nYeni karışımda su oranı %68 olur:\n%68'i 34 ise %2'si 1, tamamı 50 litre\n\nEklenen: 50 − 40 = **10** litre\n\nNot: Alkol üzerinden de gidilir: (6 + x)/(40 + x) = 32/100. E şıkkındaki 17 ise yüzdelerin farkıdır. Hangi madde eklenmiyorsa onun miktarını sabit tutmak hesabı kısaltır."
+    },
+    {
+      "id": "prob-57",
+      "label": "Su buharlaştırma",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 2,
+      "stem": "Tuz oranı %12 olan 50 kilogram tuzlu sudan kaç kilogram su buharlaştırılırsa tuz oranı %20 olur?",
+      "asks": "Buharlaşan su miktarı isteniyor.",
+      "choices": [
+        "8",
+        "20",
+        "25",
+        "30",
+        "44"
+      ],
+      "answer": 1,
+      "solution": "Buharlaşınca tuz gitmez:\nTuz: 50'nin %12'si = 6 kg\n\nYeni karışımda 6 kg, %20'dir:\nTamamı: 6 · 5 = 30 kg\n\nBuharlaşan su: 50 − 30 = **20** kg\n\nNot: D şıkkındaki 30 kalan karışımdır. A şıkkındaki 8 ise yüzdelerin farkıdır. E şıkkındaki 44 baştaki suyun tamamıdır."
+    },
+    {
+      "id": "prob-58",
+      "label": "İstenen oranda karışım",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 3,
+      "stem": "Tuz oranı %20 ve %50 olan iki çözelti karıştırılarak tuz oranı %30 olan 60 litre çözelti elde ediliyor.\nBuna göre %20'lik çözeltiden kaç litre kullanılmıştır?",
+      "asks": "%20'lik çözeltinin miktarı isteniyor.",
+      "choices": [
+        "15",
+        "20",
+        "30",
+        "40",
+        "45"
+      ],
+      "answer": 3,
+      "solution": "Oranların 30'a uzaklığına bakılır:\n20 → 30: 10 birim\n50 → 30: 20 birim\n\nMiktarlar uzaklıklarla **ters** orantılıdır:\n%20'lik : %50'lik = 20 : 10 = 2 : 1\n\n60 litre 3 parçadır, bir parça 20 litre\n%20'lik: 2 parça = **40** litre\n\nKontrol: 8 + 10 = 18 ve 60'ın %30'u 18\n\nNot: B şıkkındaki 20 diğer çözeltinin miktarıdır. Sonuç hangi orana daha yakınsa o çözeltiden daha çok vardır."
+    },
+    {
+      "id": "prob-59",
+      "label": "Döküp yerine su koyma",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 3,
+      "stem": "Alkol oranı %40 olan 50 litre karışımın 10 litresi dökülüp yerine 10 litre su konuluyor.\nBuna göre yeni karışımın alkol oranı yüzde kaçtır?",
+      "asks": "Son karışımın alkol oranı isteniyor.",
+      "choices": [
+        "20",
+        "30",
+        "32",
+        "36",
+        "40"
+      ],
+      "answer": 2,
+      "solution": "Dökülen kısımla alkol de gider. Kalan karışım 40 litredir ve oranı hâlâ %40'tır:\nAlkol: 40'ın %40'ı = 16 litre\n\nSu eklenince toplam yine 50 litre olur:\n16 / 50 = 32 / 100 = **%32**\n\nNot: E şıkkındaki 40, dökmenin oranı değiştirmediğini görüp su eklemeyi unutmaktır. A şıkkındaki 20, 20 litrelik alkolden 10 litre eksiltmektir; dökülen 10 litrenin yalnız 4 litresi alkoldür."
+    },
+    {
+      "id": "prob-60",
+      "label": "Fiyat karışımı",
+      "subtopicId": "problem-karisim",
+      "subtopic": "Karışım",
+      "difficulty": 2,
+      "stem": "Kilogramı 200 TL olan kahveden 3 kilogram ile kilogramı 300 TL olan kahveden 2 kilogram karıştırılıyor.\nBuna göre karışımın kilogramının maliyeti kaç TL'dir?",
+      "asks": "Karışımın 1 kilogramının maliyeti isteniyor.",
+      "choices": [
+        "240",
+        "250",
+        "260",
+        "275",
+        "500"
+      ],
+      "answer": 0,
+      "solution": "Ödenen para: 3 · 200 + 2 · 300 = 1200 TL\nToplam kütle: 5 kg\n\n1200 / 5 = **240** TL\n\nNot: B şıkkındaki 250 iki fiyatın ortalamasıdır; miktarlar eşit olmadığı için olmaz. C şıkkındaki 260, miktarları yer değiştirmekten gelir. Ucuz kahve daha çok olduğundan sonuç 200'e daha yakın çıkar."
+    }
+  ]
+}
