@@ -169,9 +169,9 @@
         { "formula": "|a| = a   (a ≥ 0)\n|a| = −a   (a < 0)", "note": "Mutlak değer hiçbir zaman negatif olmaz: |a| ≥ 0" },
         { "formula": "|a − b| = sayı doğrusunda a ile b arasındaki uzaklık", "note": "|a − b| = |b − a| — uzaklık yön tanımaz", "figure": "<svg viewBox='0 0 320 100' xmlns='http://www.w3.org/2000/svg'><g stroke='currentColor' stroke-width='2' fill='none' stroke-linejoin='round'><line x1='20' y1='60' x2='300' y2='60'/><polyline points='28,54 20,60 28,66'/><polyline points='292,54 300,60 292,66'/><line x1='90' y1='54' x2='90' y2='66'/><line x1='150' y1='54' x2='150' y2='66'/><line x1='240' y1='54' x2='240' y2='66'/></g><g stroke='#0284c7' stroke-width='3' fill='none'><line x1='90' y1='40' x2='240' y2='40'/><line x1='90' y1='34' x2='90' y2='46'/><line x1='240' y1='34' x2='240' y2='46'/></g><g font-family='system-ui, sans-serif' text-anchor='middle'><text x='165' y='26' font-size='14' fill='#0284c7'>|a − b|</text><text x='90' y='82' font-size='14' fill='currentColor'>a</text><text x='150' y='82' font-size='13' fill='currentColor'>0</text><text x='240' y='82' font-size='14' fill='currentColor'>b</text></g></svg>" },
         { "formula": "|a · b| = |a| · |b|,   |a / b| = |a| / |b|   (b ≠ 0)", "note": "Mutlak değer toplamaya dağılmaz: farklı işaretlilerde |a + b| < |a| + |b| olur (|−2 + 5| = 3 iken |−2| + |5| = 7)" },
-        { "formula": "|a + b| ≤ |a| + |b|", "note": "Üçgen eşitsizliği; eşitlik ancak a ile b aynı işaretliyken sağlanır" },
+        { "formula": "|a + b| ≤ |a| + |b|", "note": "Üçgen eşitsizliği; eşitlik a ile b aynı işaretliyken ya da biri 0 iken sağlanır" },
         { "formula": "|x| = c ⇒ x = c veya x = −c   (c ≥ 0)", "note": "c < 0 ise denklemin çözümü yoktur" },
-        { "formula": "|x| < c ⇒ −c < x < c\n|x| > c ⇒ x < −c veya x > c" }
+        { "formula": "|x| < c ⇒ −c < x < c   (c > 0)\n|x| > c ⇒ x < −c veya x > c   (c > 0)" }
       ],
       "tips": [
         "Mutlak değerin içindeki ifadenin işaretini belirlemeden parantezi açma.",

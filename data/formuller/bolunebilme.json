@@ -51,8 +51,8 @@
         { "formula": "A sayısı B ile bölündüğünde kalan K ise, A − K sayısı B ile tam bölünür" }
       ],
       "tips": [
-        "Soru \"3 eksiği tam bölünüyor\" diyorsa kalan 3'tür; \"3 fazlası tam bölünüyor\" diyorsa kalan B − 3'tür.",
-        "Bölen negatif ya da sıfır olamaz."
+        "Soru \"3 eksiği tam bölünüyor\" diyorsa kalan 3'tür; \"3 fazlası tam bölünüyor\" diyorsa kalan B − 3'tür (B > 3 iken).",
+        "Bölen sıfır olamaz; bu kartta bölen pozitif tam sayıdır."
       ],
       "examples": [
         {
@@ -110,7 +110,7 @@
         { "formula": "Asal olan bölen sayısı = farklı asal çarpan sayısı", "note": "N = 2³ · 3² · 5 için 3 tanedir: 2, 3 ve 5" },
         { "formula": "Tam sayı bölen sayısı = 2 · (pozitif bölen sayısı)", "note": "Negatifler de sayılıyorsa iki katı alınır" },
         { "formula": "Çift bölen sayısı = a · (b + 1)(c + 1)   (p = 2 ve üssü a)", "note": "Tek bölen sayısı = 2'nin üssü hiç alınmadan hesaplanır" },
-        { "formula": "Bölenleri çarpımı = N^(bölen sayısı / 2)" },
+        { "formula": "Pozitif bölenlerin çarpımı = N^(bölen sayısı / 2)" },
         { "formula": "Bölen sayısı tek olan sayılar tam karedir", "note": "Çünkü tam karede ortadaki bölen kendisiyle eşleşir" }
       ],
       "tips": [

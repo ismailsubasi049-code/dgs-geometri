@@ -129,7 +129,7 @@
     },
     {
       "id": "ucgen-052",
-      "label": "Muhteşem üçlü: a·b = c·h",
+      "label": "Alan bağıntısı: a·b = c·h",
       "difficulty": 1,
       "stem": "ABC dik üçgeninde m(C) = 90° ve [CH] ⊥ [AB]'dir. |BC| = 15 cm, |AC| = 20 cm ve |AB| = 25 cm olduğuna göre |CH| kaç cm'dir?",
       "asks": "Yükseklik isteniyor ve üç kenarın üçü de verilmiş. Bu durumda en kısa yol a·b = c·h bağıntısı — alanı iki farklı tabandan yazmaktan gelir, Öklid'in diğer bağıntılarına hiç girmeye gerek yok.",
@@ -140,7 +140,7 @@
     },
     {
       "id": "ucgen-053",
-      "label": "Muhteşem üçlü: a·b = c·h",
+      "label": "Alan bağıntısı: a·b = c·h",
       "difficulty": 1,
       "stem": "ABC dik üçgeninde m(C) = 90° ve [CH] ⊥ [AB]'dir. |BC| = 30 cm, |AC| = 40 cm ve |AB| = 50 cm olduğuna göre |CH| kaç cm'dir?",
       "asks": "Yine üç kenar verilmiş, hipotenüse ait yükseklik isteniyor. Dik kenarların çarpımı, hipotenüs ile yüksekliğin çarpımına eşittir. Dikkat: çarpımı bulup bölmeyi unutursan dev bir sayıda kalırsın.",
@@ -151,7 +151,7 @@
     },
     {
       "id": "ucgen-054",
-      "label": "Muhteşem üçlüden dik kenar",
+      "label": "Alan bağıntısından dik kenar",
       "difficulty": 2,
       "stem": "ABC dik üçgeninde m(C) = 90° ve [CH] ⊥ [AB]'dir. |CH| = 12 cm, |AB| = 25 cm ve |BC| = 15 cm olduğuna göre |AC| kaç cm'dir?",
       "asks": "Bu kez yükseklik biliniyor, eksik dik kenar isteniyor. Aynı bağıntıda bilinmeyen yer değiştirdi: dik kenarların çarpımını hipotenüs ile yüksekliğin çarpımına eşitleyip bilineni böl. Dikkat: sağ tarafın çarpımı cevap değil.",
@@ -173,14 +173,14 @@
     },
     {
       "id": "ucgen-056",
-      "label": "Muhteşem üçlü + izdüşüm",
+      "label": "Alan bağıntısı + izdüşüm",
       "difficulty": 3,
       "stem": "ABC dik üçgeninde m(C) = 90° ve [CH] ⊥ [AB]'dir. |BC| = 45 cm, |CH| = 36 cm ve |AB| = 75 cm olduğuna göre |AH| kaç cm'dir?",
       "asks": "[AC] dik kenarının hipotenüs üzerindeki izdüşümü isteniyor ve bu iki adımlık bir yol: önce a·b = c·h ile eksik dik kenarı, sonra dik kenar bağıntısıyla izdüşümü bul. Dikkat: [AH], [AC]'nin izdüşümüdür — [BC]'ninki değil.",
       "figure": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><g stroke='currentColor' stroke-width='2' fill='none' stroke-linejoin='round'><polygon points='40,160 290,160 200,40'/><line x1='200' y1='40' x2='200' y2='160'/></g><g stroke='currentColor' stroke-width='1.5' fill='none'><polyline points='188.8,48.4 197.2,59.6 208.4,51.2'/><polyline points='200,148 212,148 212,160'/></g><g font-family='system-ui, sans-serif' font-size='15'><text x='254' y='100' fill='currentColor' text-anchor='start'>45</text><text x='208' y='105' fill='currentColor' text-anchor='start'>36</text><text x='120' y='180' fill='#0284c7' text-anchor='middle'>x</text><text x='78' y='50' fill='currentColor' text-anchor='middle' font-size='14'>|AB| = 75</text></g><g font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'><text x='30' y='180'>A</text><text x='300' y='180'>B</text><text x='200' y='32'>C</text><text x='200' y='196'>H</text></g></svg>",
       "choices": ["27", "36", "45", "48", "60"],
       "answer": 3,
-      "solution": "Önce eksik dik kenarı bulalım (muhteşem üçlü):\n|BC| · |AC| = |AB| · |CH|\n45 · |AC| = 75 · 36 = 2700  →  |AC| = 60 cm\nŞimdi dik kenar bağıntısı; [AC]'nin izdüşümü [AH]'dir:\n|AC|² = |AH| · |AB|\n3600 = |AH| · 75  →  |AH| = 48 cm\n(Sık yapılan hata 1: ara değer olan |AC| = 60'ı işaretlemek.\nSık yapılan hata 2: yanlış izdüşümü hesaplamak: |HB| = 45² / 75 = 27; o, [BC]'nin izdüşümüdür.\nSık yapılan hata 3: verilen 36 ya da 45'i işaretlemek.)"
+      "solution": "Önce eksik dik kenarı bulalım (alan bağıntısı a·b = c·h):\n|BC| · |AC| = |AB| · |CH|\n45 · |AC| = 75 · 36 = 2700  →  |AC| = 60 cm\nŞimdi dik kenar bağıntısı; [AC]'nin izdüşümü [AH]'dir:\n|AC|² = |AH| · |AB|\n3600 = |AH| · 75  →  |AH| = 48 cm\n(Sık yapılan hata 1: ara değer olan |AC| = 60'ı işaretlemek.\nSık yapılan hata 2: yanlış izdüşümü hesaplamak: |HB| = 45² / 75 = 27; o, [BC]'nin izdüşümüdür.\nSık yapılan hata 3: verilen 36 ya da 45'i işaretlemek.)"
     },
     {
       "id": "ucgen-057",

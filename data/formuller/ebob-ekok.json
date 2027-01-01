@@ -75,7 +75,7 @@
         { "formula": "\"Aynı anda tekrar buluşma / birlikte olma\" → EKOK", "note": "Turnike, otobüs seferi, ışıkların birlikte yanması" },
         { "formula": "Kalansız bölünme, tam doldurma, en çok kişiye paylaştırma → EBOB" },
         { "formula": "En küçük ortak zaman, en az sayıda tekrar → EKOK" },
-        { "formula": "\"a'ya bölününce r kalıyor\" → EBOB(sayı − r, …)", "note": "Kalanı çıkar, tam bölünen hale getir" },
+        { "formula": "\"a ve b'yi böldüğünde r kalanını veren en büyük sayı\" = EBOB(a − r, b − r)", "note": "Önce kalanları çıkar. Kalanlar farklıysa her sayıdan kendi kalanını çıkar; bulduğun sayı kalanlardan büyük olmalı" },
         { "formula": "\"a, b, c'ye bölününce hep r kalan, bölenlerden büyük en küçük sayı\" = EKOK(a, b, c) + r" }
       ],
       "tips": [

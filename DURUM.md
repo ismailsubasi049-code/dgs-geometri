@@ -2728,6 +2728,17 @@ henüz sınanmadı.
   Şık dağılımı A–E 10'ar. Zorluk: 9 kolay, 25 orta, 16 zor.
 - `sw.js` VERSION **v72 → v73**.
 
+### v74: Formül kartları denetimi
+
+- 76 kartın tamamı ve 154 şekil okundu; geometri bağıntıları rastgele sayılarla sınandı (4507 sınama, hata yok).
+- Düzeltilen anlatım hataları: karışık devirli gösterimi (0,2333…), EBOB'da kalan kuralı
+  (EBOB(a − r, b − r)), mutlak değerde eşitlik ve c > 0 koşulu, yükseklik oranı (a / b = hb / ha).
+- "Muhteşem üçlü" artık yalnız hipotenüse ait kenarortay için; a·b = c·h → "alan bağıntısı"
+  (kart + `ucgen-oklid`, `ucgen-pisagor` etiketleri; soru id'leri aynı).
+- Dörtgen kartının adı "Köşegenleri dik dörtgen" oldu (takma ad "Muhteşem dörtlü" duruyor).
+- 8 şekilde çizgiye binen ya da yanlış yerde duran yazılar taşındı.
+- `sw.js` VERSION **v73 → v74**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

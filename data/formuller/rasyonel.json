@@ -103,16 +103,16 @@
       "title": "Ondalık ve devirli ondalık gösterim",
       "aliases": ["Ondalık gösterim", "Devirli ondalık sayılar", "Ondalık sayılar"],
       "items": [
-        { "formula": "Devirsiz ondalık: 0,25 = 25/100 = 1/4", "note": "Virgülden sonra kaç basamak varsa paydaya o kadar sıfır yaz" },
-        { "formula": "Tamamı devirli: 0,abc… = abc / 999", "note": "Devreden basamak sayısı kadar 9 yazılır. 0,7 devirli = 7/9" },
+        { "formula": "Sonlu ondalık: 0,25 = 25/100 = 1/4", "note": "Virgülden sonra kaç basamak varsa paydaya o kadar sıfır yaz" },
+        { "formula": "Tamamı devirli: 0,abcabc… = abc / 999", "note": "Devreden basamak sayısı kadar 9 yazılır. 0,777… = 7/9" },
         { "formula": "Karışık devirli: (tüm sayı − devretmeyen kısım) / (9…9 0…0)", "note": "Devreden basamak kadar 9, devretmeyen basamak kadar 0" },
-        { "formula": "Örnek: 0,2 3 (3 devirli) = (23 − 2) / 90 = 21/90 = 7/30" },
+        { "formula": "Örnek: 0,2333… (yalnız 3 devirli) = (23 − 2) / 90 = 21/90 = 7/30" },
         { "formula": "Bir kesir sonlu ondalık olur ⇔ sade hâlde paydası yalnızca 2 ve 5 çarpanı içerir", "note": "1/8 = 0,125 sonlu; 1/3 = 0,333… devirlidir" },
         { "formula": "Ondalıkta çarpma: virgülden sonraki basamak sayıları toplanır", "note": "0,3 · 0,02 = 0,006 (1 + 2 = 3 basamak)" }
       ],
       "tips": [
         "Devirli ondalıklar rasyoneldir — kesre çevrilebildikleri için.",
-        "Karışık devirlide payı yazarken sayıyı virgülsüz düşün: 0,2̄3̄ için 23 ve 2 kullanılır."
+        "Karışık devirlide payı yazarken sayıyı virgülsüz düşün: 0,2333… için 23 ve 2 kullanılır (yalnız 3 devrediyor)."
       ],
       "examples": [
         {
