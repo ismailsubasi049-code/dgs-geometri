@@ -107,7 +107,9 @@
         { "formula": "2 tek çift asal sayıdır; diğer bütün asallar tektir" },
         { "formula": "N = p₁ᵃ · p₂ᵇ · p₃ᶜ …", "note": "Asal çarpan gösterimi her sayı için tektir" },
         { "formula": "a ile b aralarında asal ⇔ EBOB(a, b) = 1", "note": "Ardışık iki tam sayı daima aralarında asaldır" },
-        { "formula": "N asal mı? √N'den küçük veya √N'ye eşit asallara bölünüyor mu diye bak", "note": "Hiçbirine bölünmüyorsa N asaldır. Sınıra dikkat: 49 için 7'ye de bakılır (7 = √49)" }
+        { "formula": "N asal mı? √N'den küçük veya √N'ye eşit asallara bölünüyor mu diye bak", "note": "Hiçbirine bölünmüyorsa N asaldır. Sınıra dikkat: 49 için 7'ye de bakılır (7 = √49)" },
+        {"formula": "n! = n · (n − 1)!   (0! = 1)", "note": "Toplama ve çıkarmada küçük faktöriyel paranteze alınır: 8! − 7! = 7! · (8 − 1)"},
+        {"formula": "n! içindeki asal çarpan sayısı: art arda böl, bölümleri topla", "note": "30! içinde kaç tane 3 var? 30 → 10 → 3 → 1, toplam 14"}
       ],
       "tips": [
         "1 asal değildir; 0 da asal değildir.",

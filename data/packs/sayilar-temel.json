@@ -1,0 +1,587 @@
+{
+  "id": "sayilar-temel",
+  "topicId": "sayilar",
+  "topic": "Sayılar",
+  "subtopicId": "",
+  "subtopic": "",
+  "version": 1,
+  "blocks": [],
+  "questions": [
+    {
+      "id": "sayi-01",
+      "label": "Tek ve çift sayılar",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 1,
+      "stem": "a tek sayı, b çift sayı olduğuna göre aşağıdakilerden hangisi her zaman tek sayıdır?",
+      "asks": "Her durumda tek çıkan ifade isteniyor.",
+      "choices": [
+        "a · b",
+        "a + b + 1",
+        "a² + b",
+        "a + 3",
+        "3b + 4"
+      ],
+      "answer": 2,
+      "solution": "T: tek, Ç: çift yazılıp şıklar denenir:\na · b = T · Ç = Ç\na + b + 1 = T + Ç + T = Ç\na² + b = T + Ç = **T**\na + 3 = T + T = Ç\n3b + 4 = Ç + Ç = Ç\n\nHer zaman tek olan: **a² + b**\n\nNot: Bu tür soruda sayı denemek de güvenlidir: a = 1, b = 2 al. Yalnız C şıkkı tek çıkar (1 + 2 = 3)."
+    },
+    {
+      "id": "sayi-02",
+      "label": "Öncüllü tek - çift sorusu",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 2,
+      "stem": "a, b ve c birer tam sayıdır. c çift sayı ve\n    a · b + c\nifadesi tek sayı olduğuna göre\n    I. a + b\n    II. a · c + b\n    III. (a + 1) · (b + c)\nifadelerinden hangileri her zaman çift sayıdır?",
+      "asks": "Hangi öncüllerin her durumda çift olduğu isteniyor.",
+      "choices": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 3,
+      "solution": "c çift ve a · b + c tek olduğundan a · b **tek** olmalıdır. Çarpım tek ise iki çarpan da tektir:\na tek, b tek, c çift\n\nI. a + b = T + T = **Ç**\nII. a · c + b = T · Ç + T = Ç + T = T\nIII. a + 1 = T + T = Ç → çarpanlardan biri çift, çarpım **Ç**\n\nHer zaman çift olanlar: **I ve III**\n\nNot: Önce harflerin tek mi çift mi olduğunu bul, öncüllere sonra geç. III'te ikinci çarpana bakmaya gerek yoktur: bir çarpan çiftse sonuç çifttir."
+    },
+    {
+      "id": "sayi-03",
+      "label": "İşaret bulma",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 1,
+      "stem": "x, y ve z gerçel sayıları için\n    x · y < 0\n    y · z > 0\n    x < y\nolduğuna göre x, y ve z sayılarının işaretleri sırasıyla aşağıdakilerden hangisidir?",
+      "asks": "x, y, z sırasıyla üç işaret isteniyor.",
+      "choices": [
+        "+, +, −",
+        "−, +, +",
+        "+, −, −",
+        "−, +, −",
+        "−, −, +"
+      ],
+      "answer": 1,
+      "solution": "x · y < 0 → x ile y **zıt** işaretlidir.\nx < y olduğundan küçük olan x negatif, y pozitiftir: x < 0 < y\n\ny · z > 0 → y ile z **aynı** işaretlidir: z > 0\n\nİşaretler: **−, +, +**\n\nNot: C şıkkındaki +, −, − ilk iki koşulu sağlar ama x < y koşulunu sağlamaz. Zıt işaretli iki sayıdan küçük olan her zaman negatiftir."
+    },
+    {
+      "id": "sayi-04",
+      "label": "Öncüllü işaret sorusu",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 3,
+      "stem": "a, b ve c gerçel sayıları için\n    a² · b < 0\n    b · c > 0\n    a · c < 0\nolduğuna göre\n    I. b + c/a\n    II. a · b · c\n    III. a − b\nifadelerinden hangileri her zaman pozitiftir?",
+      "asks": "Her durumda pozitif olan öncüller isteniyor.",
+      "choices": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "solution": "a² her zaman pozitiftir (a ≠ 0). Öyleyse a² · b < 0 → b **negatif**\nb · c > 0 → c de **negatif**\na · c < 0 → a **pozitif**\n\nI. c/a = (−)/(+) = (−), b + c/a = (−) + (−) → negatif\nII. a · b · c = (+) · (−) · (−) → **pozitif**\nIII. a − b = (+) − (−) = (+) + (+) → **pozitif**\n\nHer zaman pozitif olanlar: **II ve III**\n\nNot: Kilit adım ilk satırdır: a² görünce a'nın işaretini arama, kare işareti siler. Bilgi doğrudan b'ye geçer."
+    },
+    {
+      "id": "sayi-05",
+      "label": "Çarpımı tek olan ifadeler",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 2,
+      "stem": "a, b ve c birer tam sayı olmak üzere\n    (a + b) · (b + c)\nçarpımı tek sayıdır. Buna göre\n    I. a · b\n    II. a + b · c\n    III. a + c\nifadelerinden hangileri her zaman çift sayıdır?",
+      "asks": "Her durumda çift olan öncüller isteniyor.",
+      "choices": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "solution": "Çarpım tek ise iki çarpan da tektir:\na + b tek → a ile b'den biri tek, biri çift\nb + c tek → b ile c'den biri tek, biri çift\n\nDemek ki a ile c **aynı** türden, b ise onlardan farklı türdendir.\n\nI. a · b: biri çift → **Ç**\nII. a = 1, b = 2, c = 1 için 1 + 2 = 3 tektir → her zaman çift değil\nIII. a + c: aynı türden iki sayının toplamı → **Ç**\n\nHer zaman çift olanlar: **I ve III**\n\nNot: II'yi elemek için tek bir karşı örnek yeter. a = 2, b = 1, c = 2 denenirse 4 çıkar; tek denemeyle \"her zaman\" denmez."
+    },
+    {
+      "id": "sayi-06",
+      "label": "(−1) kuvvetleri",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 1,
+      "stem": "n bir tek doğal sayı olduğuna göre\n    (−1)ⁿ + 3 · (−1)ⁿ⁺¹ + 5 · (−1)²ⁿ\nişleminin sonucu kaçtır?",
+      "asks": "İşlemin sonucu",
+      "choices": [
+        "−7",
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "answer": 3,
+      "solution": "(−1)'in çift kuvveti 1, tek kuvveti −1'dir.\n\nn tek → (−1)ⁿ = −1\nn + 1 çift → (−1)ⁿ⁺¹ = 1\n2n her zaman çift → (−1)²ⁿ = 1\n\n−1 + 3 · 1 + 5 · 1 = **7**\n\nNot: E şıkkındaki 9, (−1)ⁿ teriminin −1 yerine +1 alınmasından gelir: 1 + 3 + 5 = 9."
+    },
+    {
+      "id": "sayi-07",
+      "label": "Öncüllü sıralama",
+      "subtopicId": "sayi-cesitleri",
+      "subtopic": "Tek - çift ve işaret kuralları",
+      "difficulty": 3,
+      "stem": "a ve b gerçel sayıları için\n    a · b < 0\n    a < b\n    a + b > 0\nolduğuna göre\n    I. a² < b²\n    II. a³ + b³ > 0\n    III. 1/a > 1/b\nifadelerinden hangileri her zaman doğrudur?",
+      "asks": "Her durumda doğru olan öncüller isteniyor.",
+      "choices": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 2,
+      "solution": "a · b < 0 ve a < b → a < 0 < b\na + b > 0 → b'nin sıfıra uzaklığı daha büyüktür: |a| < b\n\nI. |a| < b olduğundan a² < b² → **doğru**\nII. b³, a³'ün sıfıra uzaklığından büyüktür; toplam pozitif → **doğru**\nIII. 1/a negatif, 1/b pozitiftir; 1/a < 1/b olur → yanlış\n\nDoğru olanlar: **I ve II**\n\nNot: III'te \"küçüğün tersi büyüktür\" kuralı yalnız **aynı işaretli** sayılarda geçerlidir. Burada işaretler zıt olduğundan negatif olan küçük kalır. a = −1, b = 2 ile hepsi denenebilir."
+    },
+    {
+      "id": "sayi-08",
+      "label": "3'ün katlarının toplamı",
+      "subtopicId": "ardisik-sayilar",
+      "subtopic": "Ardışık sayılar ve toplamları",
+      "difficulty": 1,
+      "stem": "3 + 6 + 9 + … + 60 toplamı kaçtır?",
+      "asks": "Toplamın sonucu",
+      "choices": [
+        "210",
+        "570",
+        "600",
+        "630",
+        "660"
+      ],
+      "answer": 3,
+      "solution": "Her terim 3'ün katıdır, 3 paranteze alınır:\n3 · (1 + 2 + 3 + … + 20)\n\n1 + 2 + … + 20 = 20 · 21 / 2 = 210\n\n3 · 210 = **630**\n\nNot: A şıkkındaki 210 parantezin içidir; baştaki 3 ile çarpmak unutulmuştur. B şıkkındaki 570 ise son terim 60'ı atlamaktan gelir."
+    },
+    {
+      "id": "sayi-09",
+      "label": "Ardışık çift sayılar",
+      "subtopicId": "ardisik-sayilar",
+      "subtopic": "Ardışık sayılar ve toplamları",
+      "difficulty": 2,
+      "stem": "Ardışık beş çift sayının toplamı 130'dur.\nBuna göre bu sayıların en büyüğü kaçtır?",
+      "asks": "Beş sayının en büyüğü isteniyor.",
+      "choices": [
+        "22",
+        "24",
+        "26",
+        "28",
+        "30"
+      ],
+      "answer": 4,
+      "solution": "Terim sayısı tek olduğunda toplam, **ortadaki sayının** terim sayısı katıdır:\nortadaki sayı = 130 / 5 = 26\n\nSayılar: 22, 24, 26, 28, 30\n\nEn büyüğü: **30**\n\nNot: C şıkkındaki 26 ortadaki sayıdır, ara sonuçtur. D şıkkındaki 28 ise ardışık çift sayılar arasındaki farkı yalnız bir kez eklemekten gelir; en büyüğe ulaşmak için iki adım (2 + 2) gerekir."
+    },
+    {
+      "id": "sayi-10",
+      "label": "Ardışık tek sayılar",
+      "subtopicId": "ardisik-sayilar",
+      "subtopic": "Ardışık sayılar ve toplamları",
+      "difficulty": 2,
+      "stem": "Ardışık üç tek doğal sayının en küçüğü ile en büyüğünün çarpımı 77'dir.\nBuna göre bu üç sayının toplamı kaçtır?",
+      "asks": "Üç sayının toplamı isteniyor.",
+      "choices": [
+        "9",
+        "18",
+        "21",
+        "27",
+        "33"
+      ],
+      "answer": 3,
+      "solution": "Ardışık tek sayılar ikişer artar. En küçüğü x ise en büyüğü x + 4'tür:\nx · (x + 4) = 77 = 7 · 11\nx = 7\n\nSayılar: 7, 9, 11\nToplam: 7 + 9 + 11 = **27**\n\nNot: B şıkkındaki 18 yalnız 7 ile 11'in toplamıdır, ortadaki 9 unutulmuştur. A şıkkındaki 9 ise ortadaki sayıdır."
+    },
+    {
+      "id": "sayi-11",
+      "label": "Toplamların farkı",
+      "subtopicId": "ardisik-sayilar",
+      "subtopic": "Ardışık sayılar ve toplamları",
+      "difficulty": 3,
+      "stem": "1'den n'ye kadar olan doğal sayıların toplamı, 1'den (n − 4)'e kadar olan doğal sayıların toplamından 54 fazladır.\nBuna göre n kaçtır?",
+      "asks": "n sayısı isteniyor.",
+      "choices": [
+        "11",
+        "12",
+        "15",
+        "16",
+        "18"
+      ],
+      "answer": 2,
+      "solution": "İki toplamın farkında ortak terimler gider, yalnız son dört terim kalır:\n(n − 3) + (n − 2) + (n − 1) + n = 54\n4n − 6 = 54\n4n = 60\nn = **15**\n\nKontrol: 12 + 13 + 14 + 15 = 54\n\nNot: B şıkkındaki 12 kalan dört terimin en küçüğü (n − 3), A şıkkındaki 11 ise (n − 4) değeridir. Toplam formülünü iki kez yazıp çıkarmak da aynı sonucu verir ama çok daha uzundur."
+    },
+    {
+      "id": "sayi-12",
+      "label": "Sayfa numaraları",
+      "subtopicId": "ardisik-sayilar",
+      "subtopic": "Ardışık sayılar ve toplamları",
+      "difficulty": 3,
+      "stem": "Bir kitabın sayfaları 1'den başlanarak numaralandırılmış ve bu iş için toplam 222 rakam kullanılmıştır.\nBuna göre kitap kaç sayfadır?",
+      "asks": "Kitabın toplam sayfa sayısı isteniyor.",
+      "choices": [
+        "11",
+        "74",
+        "99",
+        "109",
+        "110"
+      ],
+      "answer": 4,
+      "solution": "Sayfalar basamak sayısına göre ayrılır:\n1 – 9: 9 sayfa, 9 rakam\n10 – 99: 90 sayfa, 180 rakam\nBuraya kadar 189 rakam.\n\nKalan rakam: 222 − 189 = 33\nÜç basamaklı sayfa sayısı: 33 / 3 = 11\n\nToplam sayfa: 99 + 11 = **110**\n\nNot: A şıkkındaki 11 yalnız üç basamaklı sayfaların sayısıdır. B şıkkındaki 74 ise 222'yi doğrudan 3'e bölmekten gelir; oysa bütün sayfalar üç basamaklı değildir."
+    },
+    {
+      "id": "sayi-13",
+      "label": "Eşit aralıklı toplam",
+      "subtopicId": "ardisik-sayilar",
+      "subtopic": "Ardışık sayılar ve toplamları",
+      "difficulty": 2,
+      "stem": "7 + 11 + 15 + … + 83 toplamı kaçtır?",
+      "asks": "Toplamın sonucu",
+      "choices": [
+        "855",
+        "900",
+        "945",
+        "990",
+        "1800"
+      ],
+      "answer": 1,
+      "solution": "Sayılar dörder artıyor. Önce terim sayısı bulunur:\n(83 − 7) / 4 + 1 = 19 + 1 = 20 terim\n\nToplam = (ilk + son) · terim sayısı / 2\n(7 + 83) · 20 / 2 = 90 · 10 = **900**\n\nNot: A şıkkındaki 855 terim sayısını 19 almaktan gelir. Aralık sayısı 19'dur, terim sayısı bir fazlasıdır. E şıkkındaki 1800 ise 2'ye bölmeyi unutmaktır."
+    },
+    {
+      "id": "sayi-14",
+      "label": "Asal sayıların toplamı",
+      "subtopicId": "asal-sayilar",
+      "subtopic": "Asal sayılar ve çarpanlara ayırma",
+      "difficulty": 3,
+      "stem": "a, b ve c asal sayılar olmak üzere\n    a + b = c\n    a < b\n    c < 20\nolduğuna göre c'nin alabileceği kaç farklı değer vardır?",
+      "asks": "c için kaç farklı değer olduğu isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "solution": "c, 2'den büyük bir asaldır, yani **tektir**. Toplamı tek olan iki sayıdan biri çifttir; çift olan tek asal 2'dir:\na = 2, c = b + 2\n\nAralarında 2 fark olan asal ikilileri aranır:\n(3, 5), (5, 7), (11, 13), (17, 19)\n\nc değerleri: 5, 7, 13, 19 → **4** değer\n\nNot: E şıkkındaki 8, 20'den küçük asalların tamamının sayısıdır. Koşulu sağlamak için c − 2'nin de asal olması gerekir; örneğin c = 11 olmaz, çünkü 9 asal değildir."
+    },
+    {
+      "id": "sayi-15",
+      "label": "Farklı asal çarpanlar",
+      "subtopicId": "asal-sayilar",
+      "subtopic": "Asal sayılar ve çarpanlara ayırma",
+      "difficulty": 1,
+      "stem": "360 sayısının birbirinden farklı asal çarpanlarının toplamı kaçtır?",
+      "asks": "Farklı asal çarpanların toplamı isteniyor.",
+      "choices": [
+        "10",
+        "17",
+        "22",
+        "30",
+        "31"
+      ],
+      "answer": 0,
+      "solution": "Asal çarpanlarına ayrılır:\n360 = 36 · 10 = 2³ · 3² · 5\n\nFarklı asal çarpanlar: 2, 3, 5\nToplam: 2 + 3 + 5 = **10**\n\nNot: B şıkkındaki 17, tekrarları da toplamaktır (2 + 2 + 2 + 3 + 3 + 5). C şıkkındaki 22, kuvvetleri toplamaktır (8 + 9 + 5). D şıkkındaki 30 ise asal çarpanların çarpımıdır."
+    },
+    {
+      "id": "sayi-16",
+      "label": "Faktöriyel işlemi",
+      "subtopicId": "asal-sayilar",
+      "subtopic": "Asal sayılar ve çarpanlara ayırma",
+      "difficulty": 2,
+      "stem": "(8! − 7!) / (6! + 5!) işleminin sonucu kaçtır?",
+      "asks": "İşlemin sonucu",
+      "choices": [
+        "6",
+        "7",
+        "36",
+        "42",
+        "56"
+      ],
+      "answer": 3,
+      "solution": "Pay ve paydada küçük faktöriyel ortak paranteze alınır:\n8! − 7! = 7! · (8 − 1) = 7! · 7\n6! + 5! = 5! · (6 + 1) = 5! · 7\n\n7'ler sadeleşir:\n7! / 5! = 7 · 6 = **42**\n\nNot: B şıkkındaki 7, parantezden çıkan 7'yi cevap sanmaktır. Faktöriyelli toplama ve çıkarmada sayıları hesaplama; küçük olanı ortak paranteze al."
+    },
+    {
+      "id": "sayi-17",
+      "label": "Faktöriyelde asal çarpan",
+      "subtopicId": "asal-sayilar",
+      "subtopic": "Asal sayılar ve çarpanlara ayırma",
+      "difficulty": 3,
+      "stem": "n bir doğal sayı olmak üzere 30! sayısı 3ⁿ ile tam bölünmektedir.\nBuna göre n en çok kaçtır?",
+      "asks": "n için en büyük değer isteniyor.",
+      "choices": [
+        "10",
+        "13",
+        "14",
+        "15",
+        "26"
+      ],
+      "answer": 2,
+      "solution": "30! içinde kaç tane 3 çarpanı olduğu sorulmaktadır. 30, 3'e art arda bölünür:\n30 / 3 = 10\n10 / 3 → bölüm 3\n3 / 3 = 1\n\nBölümler toplanır: 10 + 3 + 1 = **14**\n\nNot: A şıkkındaki 10 yalnız ilk bölmedir; 9, 18, 27 gibi sayılardaki fazladan 3'ler atlanmıştır. B şıkkındaki 13 ise son bölümü (1) unutmaktır. E şıkkındaki 26, aynı işlemin 2 için sonucudur."
+    },
+    {
+      "id": "sayi-18",
+      "label": "Aralarında asal sayılar",
+      "subtopicId": "asal-sayilar",
+      "subtopic": "Asal sayılar ve çarpanlara ayırma",
+      "difficulty": 3,
+      "stem": "a ve b aralarında asal pozitif tam sayılardır.\n    a · b = 180\n    a < b\nolduğuna göre kaç farklı (a, b) ikilisi vardır?",
+      "asks": "Kaç farklı ikili olduğu isteniyor.",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "solution": "180 = 2² · 3² · 5\n\nAralarında asal iki sayıda ortak asal çarpan olamaz. Bu yüzden 4, 9 ve 5 **parçalanmadan** dağıtılır:\n1 · 180\n4 · 45\n5 · 36\n9 · 20\n\n**4** ikili vardır.\n\nNot: E şıkkındaki 9, çarpımı 180 olan bütün ikililerdir; örneğin 10 · 18 aralarında asal değildir. A şıkkındaki 3 ise 1 · 180 ikilisini unutmaktır; 1 her sayıyla aralarında asaldır."
+    },
+    {
+      "id": "sayi-19",
+      "label": "Rakamların yer değiştirmesi",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 1,
+      "stem": "İki basamaklı AB ve BA doğal sayıları için\n    AB − BA = 54\n    A + B = 12\nolduğuna göre AB sayısı kaçtır?",
+      "asks": "AB sayısının kendisi isteniyor.",
+      "choices": [
+        "39",
+        "57",
+        "75",
+        "84",
+        "93"
+      ],
+      "answer": 4,
+      "solution": "Çözümleme yapılır:\n(10A + B) − (10B + A) = 9 · (A − B)\n9 · (A − B) = 54\nA − B = 6\n\nA + B = 12 ile birlikte toplanır:\n2A = 18 → A = 9, B = 3\n\nAB = **93**\n\nNot: A şıkkındaki 39, BA sayısıdır. Fark pozitif verildiğinden büyük rakam AB'nin onlar basamağındadır."
+    },
+    {
+      "id": "sayi-20",
+      "label": "Rakamlar toplamının katı",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 2,
+      "stem": "Rakamları toplamının 7 katına eşit olan iki basamaklı kaç doğal sayı vardır?",
+      "asks": "Koşulu sağlayan sayıların adedi isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "solution": "Sayı AB olsun:\n10A + B = 7 · (A + B)\n10A + B = 7A + 7B\n3A = 6B\nA = 2B\n\nB = 1 → 21\nB = 2 → 42\nB = 3 → 63\nB = 4 → 84\nB = 5 olamaz, A = 10 rakam değildir.\n\n**4** sayı vardır.\n\nNot: B şıkkındaki 5, B = 5 değerini de saymaktan gelir. Denklemi çözdükten sonra A ve B'nin **rakam** olduğunu kontrol et."
+    },
+    {
+      "id": "sayi-21",
+      "label": "Üç basamaklı sayıda ters çevirme",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 2,
+      "stem": "Üç basamaklı ABC ve CBA doğal sayıları için\n    ABC − CBA = 396\n    A + C = 10\nolduğuna göre A · C çarpımı kaçtır?",
+      "asks": "A ile C'nin çarpımı isteniyor.",
+      "choices": [
+        "4",
+        "10",
+        "21",
+        "24",
+        "40"
+      ],
+      "answer": 2,
+      "solution": "Çözümlemede B'ler gider:\nABC − CBA = 99 · (A − C)\n99 · (A − C) = 396\nA − C = 4\n\nA + C = 10 ile birlikte:\n2A = 14 → A = 7, C = 3\n\nA · C = 7 · 3 = **21**\n\nNot: A şıkkındaki 4 farktır, B şıkkındaki 10 toplamdır; ikisi de ara değerdir. E şıkkındaki 40 ise toplam ile farkın çarpımıdır."
+    },
+    {
+      "id": "sayi-22",
+      "label": "İki basamaklı üç sayının toplamı",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 3,
+      "stem": "A, B ve C sıfırdan ve birbirinden farklı rakamlardır. İki basamaklı AB, BC ve CA doğal sayıları için\n    AB + BC + CA = 165\nolduğuna göre üç basamaklı en büyük ABC sayısı kaçtır?",
+      "asks": "ABC'nin alabileceği en büyük değer isteniyor.",
+      "choices": [
+        "924",
+        "942",
+        "951",
+        "960",
+        "987"
+      ],
+      "answer": 2,
+      "solution": "Her harf bir kez onlar, bir kez birler basamağındadır:\nAB + BC + CA = 11 · (A + B + C)\n11 · (A + B + C) = 165\nA + B + C = 15\n\nABC en büyük olsun diye önce A = 9 seçilir:\nB + C = 6\n\nB en büyük seçilir. B = 6 için C = 0 olur, oysa rakamlar sıfırdan farklıdır. B = 5, C = 1 uygundur.\n\nABC = **951**\n\nNot: D şıkkındaki 960 \"sıfırdan farklı\" koşulunu kaçırmaktır. E şıkkındaki 987 ise toplam koşuluna hiç bakmadan yazılan en büyük sayıdır."
+    },
+    {
+      "id": "sayi-23",
+      "label": "Sayının sağına rakam yazma",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 3,
+      "stem": "İki basamaklı AB doğal sayısının sağına 5 rakamı yazıldığında elde edilen üç basamaklı AB5 sayısı, AB sayısından 482 fazladır.\nBuna göre A · B çarpımı kaçtır?",
+      "asks": "A ile B'nin çarpımı isteniyor.",
+      "choices": [
+        "8",
+        "15",
+        "24",
+        "35",
+        "53"
+      ],
+      "answer": 1,
+      "solution": "AB = x denirse sağına 5 yazmak sayıyı 10 katına çıkarıp 5 eklemektir:\nAB5 = 10x + 5\n\n10x + 5 = x + 482\n9x = 477\nx = 53\n\nA = 5, B = 3\nA · B = **15**\n\nNot: E şıkkındaki 53, AB sayısının kendisidir. A şıkkındaki 8 ise A + B toplamıdır. Soru çarpımı istiyor."
+    },
+    {
+      "id": "sayi-24",
+      "label": "Yer değiştirince azalan sayı",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 2,
+      "stem": "Rakamları sıfırdan farklı iki basamaklı bir doğal sayının rakamları yer değiştirdiğinde sayı 36 azalmaktadır.\nBuna göre bu koşulu sağlayan kaç farklı sayı vardır?",
+      "asks": "Koşulu sağlayan sayıların adedi isteniyor.",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "solution": "AB − BA = 9 · (A − B) = 36\nA − B = 4\n\nB = 1'den başlanır:\n51, 62, 73, 84, 95\n\n**5** sayı vardır.\n\nNot: B şıkkındaki 6, B = 0 olan 40 sayısını da saymaktan gelir. Rakamların sıfırdan farklı olduğu baştan verilmiştir."
+    },
+    {
+      "id": "sayi-25",
+      "label": "AAB biçimindeki sayılar",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 3,
+      "stem": "A ve B birbirinden farklı rakamlardır. Üç basamaklı AAB doğal sayısı, iki basamaklı AB doğal sayısının 9 katından 12 fazladır.\nBuna göre A + B toplamı kaçtır?",
+      "asks": "A ile B'nin toplamı isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "18",
+        "36"
+      ],
+      "answer": 2,
+      "solution": "Çözümleme yapılır:\nAAB = 110A + B\nAB = 10A + B\n\n110A + B = 9 · (10A + B) + 12\n110A + B = 90A + 9B + 12\n20A − 8B = 12\n5A − 2B = 3\n\nA = 1 → B = 1 (rakamlar farklı olmalı, olmaz)\nA = 3 → B = 6 (uygun)\nA = 5 → B = 11 (rakam değil)\n\nA + B = 3 + 6 = **9**\n\nKontrol: 336 = 9 · 36 + 12\n\nNot: E şıkkındaki 36, AB sayısıdır. D şıkkındaki 18 ise A · B çarpımıdır. Denklem tek, bilinmeyen iki olduğunda rakam koşulu ikinci bilgi yerine geçer."
+    },
+    {
+      "id": "sayi-26",
+      "label": "Tanımlı sayı",
+      "subtopicId": "basamak-cozumleme",
+      "subtopic": "Basamak kavramı ve çözümleme",
+      "difficulty": 3,
+      "stem": "Rakamları birbirinden ve sıfırdan farklı üç basamaklı bir doğal sayının yüzler basamağındaki rakam, diğer iki rakamın toplamına eşitse bu sayıya **toplam sayı** denir.\nÖrneğin 514 bir toplam sayıdır.\nBuna göre en büyük toplam sayı ile en küçük toplam sayının farkı kaçtır?",
+      "asks": "En büyük ile en küçük arasındaki fark isteniyor.",
+      "choices": [
+        "669",
+        "678",
+        "768",
+        "880",
+        "889"
+      ],
+      "answer": 0,
+      "solution": "En büyük için yüzler basamağı 9 seçilir, onlar basamağı en büyük yapılır:\n9 = 8 + 1 → 981\n\nEn küçük için yüzler basamağı en küçük yapılır:\n1 ve 2 olamaz; 2 = 1 + 1 rakamları tekrar eder.\n3 = 1 + 2 → 312\n\nFark: 981 − 312 = **669**\n\nNot: C şıkkındaki 768, en küçük sayıyı 213 almaktan gelir; 213'te 2 = 1 + 3 değildir. B şıkkındaki 678, sıfır kullanıp en büyüğü 990 almaktır."
+    },
+    {
+      "id": "sayi-27",
+      "label": "Değer yazma",
+      "subtopicId": "mutlak-deger",
+      "subtopic": "Mutlak değer",
+      "difficulty": 1,
+      "stem": "x = −3 için\n    |x − 2| − |2x + 1| + |−x|\nifadesinin değeri kaçtır?",
+      "asks": "İfadenin değeri isteniyor.",
+      "choices": [
+        "−3",
+        "3",
+        "5",
+        "8",
+        "13"
+      ],
+      "answer": 1,
+      "solution": "x yerine −3 yazılır:\n|x − 2| = |−3 − 2| = |−5| = 5\n|2x + 1| = |−6 + 1| = |−5| = 5\n|−x| = |3| = 3\n\n5 − 5 + 3 = **3**\n\nNot: E şıkkındaki 13, aradaki eksiyi artı sanmaktır (5 + 5 + 3). Mutlak değerin sonucu pozitiftir ama önündeki eksi işareti yerinde kalır."
+    },
+    {
+      "id": "sayi-28",
+      "label": "Mutlak değerden çıkarma",
+      "subtopicId": "mutlak-deger",
+      "subtopic": "Mutlak değer",
+      "difficulty": 2,
+      "stem": "a < 0 < b olmak üzere\n    |a − b| + |a| − |b|\nifadesinin eşiti aşağıdakilerden hangisidir?",
+      "asks": "İfadenin en sade hâli isteniyor.",
+      "choices": [
+        "−2a",
+        "2a",
+        "2b",
+        "−2b",
+        "0"
+      ],
+      "answer": 0,
+      "solution": "Her mutlak değerin içinin işaretine bakılır:\na − b: negatif − pozitif → negatif, |a − b| = −(a − b) = b − a\na negatif → |a| = −a\nb pozitif → |b| = b\n\nToplanır:\n(b − a) + (−a) − b = **−2a**\n\nNot: a negatif olduğundan −2a pozitif bir sayıdır. Sayıyla dene: a = −1, b = 3 için 4 + 1 − 3 = 2 çıkar. B şıkkındaki 2a ise aynı değerlerle −2 verir."
+    },
+    {
+      "id": "sayi-29",
+      "label": "Mutlak değerli denklem",
+      "subtopicId": "mutlak-deger",
+      "subtopic": "Mutlak değer",
+      "difficulty": 2,
+      "stem": "|2x − 6| = 10\neşitliğini sağlayan x gerçel sayılarının toplamı kaçtır?",
+      "asks": "x değerlerinin toplamı isteniyor.",
+      "choices": [
+        "−2",
+        "6",
+        "8",
+        "10",
+        "16"
+      ],
+      "answer": 1,
+      "solution": "İki durum vardır:\n2x − 6 = 10 → 2x = 16 → x = 8\n2x − 6 = −10 → 2x = −4 → x = −2\n\nToplam: 8 + (−2) = **6**\n\nNot: C şıkkındaki 8 yalnız birinci durumdur. D şıkkındaki 10 ise −2'nin işaretini atlayıp 8 + 2 yapmaktır."
+    },
+    {
+      "id": "sayi-30",
+      "label": "Mutlak değerli eşitsizlik",
+      "subtopicId": "mutlak-deger",
+      "subtopic": "Mutlak değer",
+      "difficulty": 2,
+      "stem": "|x − 4| < 3\neşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?",
+      "asks": "Tam sayıların toplamı isteniyor.",
+      "choices": [
+        "5",
+        "14",
+        "20",
+        "21",
+        "28"
+      ],
+      "answer": 2,
+      "solution": "Mutlak değer açılır:\n−3 < x − 4 < 3\nHer tarafa 4 eklenir:\n1 < x < 7\n\nTam sayılar: 2, 3, 4, 5, 6\nToplam: **20**\n\nNot: E şıkkındaki 28, sınırları da (1 ve 7) eklemektir; eşitsizlikte eşitlik yoktur. A şıkkındaki 5 ise tam sayıların adedidir."
+    },
+    {
+      "id": "sayi-31",
+      "label": "Toplamı sıfır olan mutlak değerler",
+      "subtopicId": "mutlak-deger",
+      "subtopic": "Mutlak değer",
+      "difficulty": 3,
+      "stem": "x, y ve z gerçel sayıları için\n    |x − 3| + |2x − y| + |y + z| = 0\nolduğuna göre x + y − z kaçtır?",
+      "asks": "x + y − z ifadesinin değeri isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15"
+      ],
+      "answer": 4,
+      "solution": "Mutlak değer negatif olamaz. Toplamın 0 olması için **her biri** 0 olmalıdır:\nx − 3 = 0 → x = 3\n2x − y = 0 → y = 6\ny + z = 0 → z = −6\n\nx + y − z = 3 + 6 − (−6) = 3 + 6 + 6 = **15**\n\nNot: A şıkkındaki 3, eksi ile eksinin artı olduğunu kaçırmaktır (3 + 6 − 6). Negatif bir sayıyı yerine yazarken paranteze al."
+    },
+    {
+      "id": "sayi-32",
+      "label": "En küçük değer",
+      "subtopicId": "mutlak-deger",
+      "subtopic": "Mutlak değer",
+      "difficulty": 3,
+      "stem": "x bir gerçel sayı olmak üzere\n    |x + 1| + |x − 2| + |x − 8|\nifadesinin alabileceği en küçük değer kaçtır?",
+      "asks": "İfadenin en küçük değeri isteniyor, x değil.",
+      "choices": [
+        "0",
+        "3",
+        "6",
+        "9",
+        "11"
+      ],
+      "answer": 3,
+      "solution": "İfade, x'in sayı doğrusunda −1, 2 ve 8 noktalarına uzaklıklarının toplamıdır.\n\nÜç noktada toplam uzaklık, x **ortadaki** noktadayken en küçüktür: x = 2\n|2 + 1| + |2 − 2| + |2 − 8| = 3 + 0 + 6 = **9**\n\nNot: A şıkkındaki 0 olamaz; üç mutlak değer aynı x için birlikte sıfır yapılamaz. E şıkkındaki 11, x = 0 alınınca çıkan değerdir; en küçük sonucu her zaman x = 0 vermez."
+    }
+  ]
+}

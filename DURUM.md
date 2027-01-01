@@ -2744,6 +2744,16 @@ henüz sınanmadı.
 - `cember-teget` kartına |PT|² = |PA| · |PB| (şekilli), iki kesen notu, bir ipucu ve bir örnek eklendi.
 - `sw.js` VERSION **v74 → v75**.
 
+### v76: Sayılar ve Bölünebilme paketleri
+
+- `sayilar-temel` (32 soru, 5 alt konu) ve `bolunebilme-temel` (28 soru, 4 alt konu). İkisi de
+  `subtopics[]` kaydıyla (§6.1); her soru kendi alt konusunu taşır, formül kartı ondan bağlanır.
+- Gerçek sınavların 4–16. soru kalıplarına göre yazıldı (öncüllü tek-çift, çözümleme, harfli
+  bölünebilme, tanımlı sayı, mutlak değer). Denemelerdeki sorular tekrar edilmedi.
+- 60/60 cevap çözümden bağımsız kaba kuvvetle doğrulandı.
+- `asal-sayilar` kartına faktöriyel için iki madde eklendi.
+- `sw.js` VERSION **v75 → v76**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

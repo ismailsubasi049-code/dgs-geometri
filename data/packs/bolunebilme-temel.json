@@ -1,0 +1,515 @@
+{
+  "id": "bolunebilme-temel",
+  "topicId": "bolunebilme",
+  "topic": "Bölünebilme",
+  "subtopicId": "",
+  "subtopic": "",
+  "version": 1,
+  "blocks": [],
+  "questions": [
+    {
+      "id": "bolun-01",
+      "label": "3 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 1,
+      "stem": "Üç basamaklı 5A2 doğal sayısı 3 ile tam bölünmektedir.\nBuna göre A'nın alabileceği değerlerin toplamı kaçtır?",
+      "asks": "A değerlerinin toplamı isteniyor.",
+      "choices": [
+        "3",
+        "10",
+        "13",
+        "15",
+        "17"
+      ],
+      "answer": 3,
+      "solution": "Rakamlar toplamı 3'ün katı olmalıdır:\n5 + A + 2 = 7 + A\n\nA = 2 → 9\nA = 5 → 12\nA = 8 → 15\n\nToplam: 2 + 5 + 8 = **15**\n\nNot: A şıkkındaki 3, A'nın kaç değer aldığıdır. C şıkkındaki 13 ise A = 2'yi atlamaktır; en küçük değerden başlayıp üçer üçer artır."
+    },
+    {
+      "id": "bolun-02",
+      "label": "12 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 1,
+      "stem": "Aşağıdaki sayılardan hangisi 12 ile tam bölünür?",
+      "asks": "12 ile tam bölünen sayı isteniyor.",
+      "choices": [
+        "3414",
+        "5172",
+        "6230",
+        "7326",
+        "9118"
+      ],
+      "answer": 1,
+      "solution": "12 = 3 · 4 ve 3 ile 4 aralarında asaldır. Sayı hem 3 hem 4 ile bölünmelidir.\n\nÖnce 4 kuralı (son iki basamak): 14, 72, 30, 26, 18 → yalnız 72, 4'ün katıdır.\n\n5172 için 3 kuralı: 5 + 1 + 7 + 2 = 15 → 3'ün katı\n\nCevap: **5172**\n\nNot: A şıkkındaki 3414 ve D şıkkındaki 7326, 3 ile bölünür ama 4 ile bölünmez. Bu tür soruda önce son iki basamağa bakmak en hızlı elemedir."
+    },
+    {
+      "id": "bolun-03",
+      "label": "15 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 2,
+      "stem": "Rakamları birbirinden farklı dört basamaklı 2A3B doğal sayısı 15 ile tam bölünmektedir.\nBuna göre bu koşulu sağlayan kaç farklı 2A3B sayısı vardır?",
+      "asks": "Kaç farklı sayı yazılabildiği isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "solution": "15 = 3 · 5. Sayı hem 5 hem 3 ile bölünmelidir.\n\nB = 0: 2 + A + 3 + 0 = 5 + A → A = 1, 4, 7 (hepsi uygun)\n\nB = 5: 2 + A + 3 + 5 = 10 + A → A = 2, 5, 8\nA = 2 ve A = 5 rakamları tekrar ettirir, yalnız A = 8 uygundur.\n\nToplam: 3 + 1 = **4**\n\nNot: C şıkkındaki 6, rakamların farklı olma koşulunu kullanmadan yapılan sayımdır. Koşulu en sonda mutlaka uygula."
+    },
+    {
+      "id": "bolun-04",
+      "label": "11 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 2,
+      "stem": "Dört basamaklı 5A3A doğal sayısı 11 ile tam bölünmektedir.\nBuna göre A kaçtır?",
+      "asks": "A rakamı isteniyor.",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "solution": "Sağdan başlayarak rakamlar +, −, +, − diye toplanır:\n+A − 3 + A − 5 = 2A − 8\n\nSonuç 0 ya da 11'in katı olmalıdır.\n2A − 8 = 0 → A = 4\n2A − 8 = ±11 olamaz, çünkü 2A − 8 çifttir.\n\nA = **4**\n\nKontrol: 5434 = 11 · 494\n\nNot: E şıkkındaki 8, 2A = 8 satırında durmaktır."
+    },
+    {
+      "id": "bolun-05",
+      "label": "72 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 3,
+      "stem": "Beş basamaklı 5A37B doğal sayısı 72 ile tam bölünmektedir.\nBuna göre A + B toplamı kaçtır?",
+      "asks": "A ile B'nin toplamı isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "answer": 4,
+      "solution": "72 = 8 · 9 ve 8 ile 9 aralarında asaldır.\n\n**8 kuralı** (son üç basamak): 37B, 8'in katı olmalı\n370 = 8 · 46 + 2 → en yakın kat 376 → B = 6\n\n**9 kuralı** (rakamlar toplamı):\n5 + A + 3 + 7 + 6 = 21 + A\n27 olması için A = 6\n\nA + B = 6 + 6 = **12**\n\nNot: B şıkkındaki 6 tek bir rakamdır, toplam değil. Böyle sorularda önce son basamağı belirleyen kuralı (burada 8) kullan; 9 kuralı en sona kalır."
+    },
+    {
+      "id": "bolun-06",
+      "label": "6 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 2,
+      "stem": "Üç basamaklı A4B doğal sayısı 6 ile tam bölünmektedir.\nBuna göre kaç farklı A4B sayısı yazılabilir?",
+      "asks": "Kaç farklı sayı yazılabildiği isteniyor.",
+      "choices": [
+        "9",
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "answer": 2,
+      "solution": "Sayı hem 2 hem 3 ile bölünmelidir.\n\n2 kuralı: B = 0, 2, 4, 6, 8 (5 seçenek)\n\n3 kuralı: A + 4 + B, 3'ün katı olmalı. Her B için A, 1'den 9'a kadar üçer aralıkla **3** değer alır. Örneğin B = 0 için A = 2, 5, 8.\n\nToplam: 5 · 3 = **15**\n\nNot: Bütün durumları tek tek yazmaya gerek yoktur. 1'den 9'a kadar her kalan grubundan tam üç rakam bulunduğu için her B değerinde sayı aynıdır. A sıfır olamaz; sayı üç basamaklıdır."
+    },
+    {
+      "id": "bolun-07",
+      "label": "36 ile bölünebilme",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 2,
+      "stem": "Üç basamaklı 7AB doğal sayısı hem 4 hem de 9 ile tam bölünmektedir.\nBuna göre kaç farklı 7AB sayısı vardır?",
+      "asks": "Kaç farklı sayı olduğu isteniyor.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "8",
+        "11"
+      ],
+      "answer": 0,
+      "solution": "4 ile 9 aralarında asaldır, sayı 36'nın katıdır.\n\n700 ile 799 arasındaki 36'nın katları aranır:\n36 · 19 = 684\n36 · 20 = 720\n36 · 21 = 756\n36 · 22 = 792\n\n**3** sayı vardır.\n\nNot: E şıkkındaki 11, yalnız 9 ile bölünenlerin sayısıdır. D şıkkındaki 8 ise 9 yerine 3 kuralını kullanmaktan (12'nin katları) gelir."
+    },
+    {
+      "id": "bolun-08",
+      "label": "Bölünen ama bölünmeyen",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 2,
+      "stem": "1'den 200'e kadar (1 ve 200 dahil) olan doğal sayılardan kaç tanesi 3 ile tam bölünür, fakat 5 ile tam bölünmez?",
+      "asks": "3'e bölünüp 5'e bölünmeyenlerin adedi isteniyor.",
+      "choices": [
+        "13",
+        "40",
+        "52",
+        "53",
+        "66"
+      ],
+      "answer": 3,
+      "solution": "3 ile bölünenler: 200 / 3 → bölüm 66\n\nBunların içinden 5 ile de bölünenler, yani 15'in katları çıkarılır:\n200 / 15 → bölüm 13\n\n66 − 13 = **53**\n\nNot: E şıkkındaki 66, çıkarma adımını unutmaktır. B şıkkındaki 40, 5 ile bölünenlerin sayısıdır. Çıkarılacak olan 5'in katları değil, **15'in** katlarıdır."
+    },
+    {
+      "id": "bolun-09",
+      "label": "Rakamlardan sayı yazma",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 3,
+      "stem": "1, 2, 3, 4, 5 rakamları kullanılarak yazılabilen, rakamları birbirinden farklı üç basamaklı doğal sayılardan kaç tanesi 6 ile tam bölünür?",
+      "asks": "6 ile bölünenlerin adedi isteniyor.",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 4,
+      "solution": "Önce rakamları toplamı 3'ün katı olan üçlüler seçilir:\n{1, 2, 3} → 6\n{1, 3, 5} → 9\n{2, 3, 4} → 9\n{3, 4, 5} → 12\n\nSonra birler basamağı çift olacak şekilde dizilir:\n{1, 2, 3}: son rakam 2 → 2 sayı\n{1, 3, 5}: çift rakam yok → 0\n{2, 3, 4}: son rakam 2 ya da 4 → 2 + 2 = 4 sayı\n{3, 4, 5}: son rakam 4 → 2 sayı\n\nToplam: 2 + 0 + 4 + 2 = **8**\n\nNot: B şıkkındaki 4, yalnız {2, 3, 4} üçlüsünden gelenlerdir. C şıkkındaki 6 ise bu üçlüye bir tek üçlü daha ekleyip durmaktır; dört üçlüyü de kontrol et."
+    },
+    {
+      "id": "bolun-10",
+      "label": "Birine veya diğerine bölünenler",
+      "subtopicId": "bolunebilme-kurallari",
+      "subtopic": "Bölünebilme kuralları",
+      "difficulty": 2,
+      "stem": "1'den 100'e kadar (1 ve 100 dahil) olan doğal sayılardan kaç tanesi 4 **veya** 6 ile tam bölünür?",
+      "asks": "En az birine bölünenlerin adedi isteniyor.",
+      "choices": [
+        "8",
+        "25",
+        "33",
+        "37",
+        "41"
+      ],
+      "answer": 2,
+      "solution": "4 ile bölünenler: 100 / 4 = 25\n6 ile bölünenler: 100 / 6 → bölüm 16\n\nİkisine birden bölünenler iki kez sayıldı. Ortak katlar EKOK(4, 6) = 12'nin katlarıdır:\n100 / 12 → bölüm 8\n\n25 + 16 − 8 = **33**\n\nNot: D şıkkındaki 37, ortak katları 4 · 6 = 24'ün katları sanmaktır (4 tane çıkarılır). 4 ile 6 aralarında asal olmadığı için çarpım değil EKOK alınır. E şıkkındaki 41 ise ortakları hiç çıkarmamaktır."
+    },
+    {
+      "id": "bolun-11",
+      "label": "En büyük kalan",
+      "subtopicId": "bolme-algoritmasi",
+      "subtopic": "Bölme algoritması ve kalan",
+      "difficulty": 1,
+      "stem": "Bir A doğal sayısının 12 ile bölümünden elde edilen bölüm 7'dir.\nBuna göre A en çok kaçtır?",
+      "asks": "A sayısının en büyük değeri isteniyor.",
+      "choices": [
+        "84",
+        "90",
+        "91",
+        "95",
+        "96"
+      ],
+      "answer": 3,
+      "solution": "A = 12 · 7 + K\n\nKalan bölenden küçüktür: K en çok 12 − 1 = 11\n\nA = 84 + 11 = **95**\n\nNot: E şıkkındaki 96, kalanı 12 almaktır; o zaman bölüm 8 olurdu. B şıkkındaki 90, kalanı bölüme (7) göre sınırlamaktan gelir: kalan **bölenden** küçük olmalıdır."
+    },
+    {
+      "id": "bolun-12",
+      "label": "İç içe bölme",
+      "subtopicId": "bolme-algoritmasi",
+      "subtopic": "Bölme algoritması ve kalan",
+      "difficulty": 3,
+      "stem": "Bir A doğal sayısının 15 ile bölümünde bölüm B, kalan 8'dir. B sayısının 4 ile bölümünden kalan ise 3'tür.\nBuna göre A sayısının 60 ile bölümünden kalan kaçtır?",
+      "asks": "A'nın 60 ile bölümünden kalan isteniyor.",
+      "choices": [
+        "8",
+        "11",
+        "23",
+        "45",
+        "53"
+      ],
+      "answer": 4,
+      "solution": "İki bölme yazılır:\nA = 15 · B + 8\nB = 4 · k + 3\n\nB, birinci eşitlikte yerine konur:\nA = 15 · (4k + 3) + 8\nA = 60k + 45 + 8\nA = 60k + 53\n\n53 < 60 olduğundan kalan **53**'tür.\n\nNot: B şıkkındaki 11, iki kalanı toplamaktır (8 + 3). D şıkkındaki 45 ise sondaki 8'i eklemeyi unutmaktır."
+    },
+    {
+      "id": "bolun-13",
+      "label": "Kalan ile bölüm ilişkisi",
+      "subtopicId": "bolme-algoritmasi",
+      "subtopic": "Bölme algoritması ve kalan",
+      "difficulty": 2,
+      "stem": "Bir doğal sayının 40 ile bölümünden kalan, bölümün karesine eşittir.\nBuna göre bu sayı en çok kaçtır?",
+      "asks": "Sayının en büyük değeri isteniyor.",
+      "choices": [
+        "225",
+        "240",
+        "276",
+        "280",
+        "329"
+      ],
+      "answer": 2,
+      "solution": "Bölüm b olsun, kalan b²'dir:\nsayı = 40 · b + b²\n\nKalan bölenden küçük olmalıdır: b² < 40 → b en çok 6\n\nsayı = 40 · 6 + 36 = **276**\n\nNot: E şıkkındaki 329, b = 7 almaktır; kalan 49 olur ve 40'tan büyüktür, böyle bölme olmaz. B şıkkındaki 240 ise kalanı eklemeyi unutmaktır."
+    },
+    {
+      "id": "bolun-14",
+      "label": "Bölenin alabileceği değerler",
+      "subtopicId": "bolme-algoritmasi",
+      "subtopic": "Bölme algoritması ve kalan",
+      "difficulty": 2,
+      "stem": "108 sayısı bir x doğal sayısına bölündüğünde kalan 12'dir.\nBuna göre x'in alabileceği kaç farklı değer vardır?",
+      "asks": "x için kaç farklı değer olduğu isteniyor.",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "11",
+        "12"
+      ],
+      "answer": 0,
+      "solution": "Kalan çıkarılınca sayı tam bölünür:\n108 − 12 = 96 → x, 96'nın bölenidir.\n\nKalan bölenden küçük olmalıdır: x > 12\n\n96'nın bölenleri: 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 96\n12'den büyük olanlar: 16, 24, 32, 48, 96 → **5** değer\n\nNot: E şıkkındaki 12, 96'nın bütün bölenleridir. B şıkkındaki 6 ise x = 12'yi de saymaktır; 12'ye bölünce kalan 12 olamaz."
+    },
+    {
+      "id": "bolun-15",
+      "label": "Bölme ve toplam",
+      "subtopicId": "bolme-algoritmasi",
+      "subtopic": "Bölme algoritması ve kalan",
+      "difficulty": 3,
+      "stem": "A ve B doğal sayılarıdır. A sayısı B ile bölündüğünde bölüm 6, kalan 5'tir.\nA + B = 89 olduğuna göre A − B kaçtır?",
+      "asks": "A ile B'nin farkı isteniyor.",
+      "choices": [
+        "12",
+        "60",
+        "65",
+        "72",
+        "77"
+      ],
+      "answer": 2,
+      "solution": "Bölme eşitliği yazılır:\nA = 6B + 5\n\nToplamda yerine konur:\n6B + 5 + B = 89\n7B = 84\nB = 12\nA = 6 · 12 + 5 = 77\n\nA − B = 77 − 12 = **65**\n\nNot: E şıkkındaki 77, A'nın kendisidir; A şıkkındaki 12, B'dir. İkisini bulduktan sonra bir adım daha var. B şıkkındaki 60 ise kalanı (5) unutarak 72 − 12 yapmaktır."
+    },
+    {
+      "id": "bolun-16",
+      "label": "Hep bir eksik kalan",
+      "subtopicId": "bolme-algoritmasi",
+      "subtopic": "Bölme algoritması ve kalan",
+      "difficulty": 3,
+      "stem": "Üç basamaklı bir doğal sayının 4, 6 ve 9 ile bölümünden kalanlar sırasıyla 3, 5 ve 8'dir.\nBuna göre bu sayı en az kaçtır?",
+      "asks": "Üç basamaklı en küçük sayı isteniyor.",
+      "choices": [
+        "35",
+        "36",
+        "71",
+        "105",
+        "107"
+      ],
+      "answer": 4,
+      "solution": "Her kalan, bölenin 1 eksiğidir: 4 − 3 = 1, 6 − 5 = 1, 9 − 8 = 1\nÖyleyse sayıya 1 eklenirse hepsine tam bölünür.\n\nEKOK(4, 6, 9) = 36\nsayı + 1 = 36, 72, 108, …\n\nÜç basamaklı en küçük: 108 − 1 = **107**\n\nNot: A şıkkındaki 35 koşulu sağlayan en küçük doğal sayıdır, ama üç basamaklı değildir. Kalanlar farklı olduğunda önce \"bölen − kalan\" farkına bak; eşitse bu yol çalışır."
+    },
+    {
+      "id": "bolun-17",
+      "label": "Çarpım ve toplamda kalan",
+      "subtopicId": "kalan-islemleri",
+      "subtopic": "Kalanlarla işlemler",
+      "difficulty": 1,
+      "stem": "A sayısının 7 ile bölümünden kalan 4, B sayısının 7 ile bölümünden kalan 5'tir.\nBuna göre A · B + 3 sayısının 7 ile bölümünden kalan kaçtır?",
+      "asks": "A · B + 3 ifadesinin kalanı isteniyor.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "solution": "A ve B yerine kalanları yazılır:\n4 · 5 + 3 = 23\n\n23 = 7 · 3 + 2\nKalan: **2**\n\nNot: E şıkkındaki 6, yalnız A · B'nin kalanıdır (20 = 7 · 2 + 6); ardından 3 eklenince 9 olur ve bir kez daha 7'ye bölünür: kalan 2."
+    },
+    {
+      "id": "bolun-18",
+      "label": "Birler basamağı",
+      "subtopicId": "kalan-islemleri",
+      "subtopic": "Kalanlarla işlemler",
+      "difficulty": 2,
+      "stem": "3²⁰²⁷ sayısının birler basamağındaki rakam kaçtır?",
+      "asks": "Birler basamağındaki rakam isteniyor.",
+      "choices": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 3,
+      "solution": "3'ün kuvvetlerinin birler basamağı yazılır:\n3¹ → 3\n3² → 9\n3³ → 7\n3⁴ → 1\nSonra aynı dörtlü tekrar eder.\n\n2027'nin 4 ile bölümünden kalan: 27'ye bakılır, 27 = 4 · 6 + 3 → kalan 3\n\n3. sıradaki rakam: **7**\n\nNot: A şıkkındaki 1, kalan 0 iken geçerlidir. 4 ile bölünebilmede son iki basamak yettiği için kalanı 27'den bulmak işi kısaltır."
+    },
+    {
+      "id": "bolun-19",
+      "label": "Üslü sayıda kalan",
+      "subtopicId": "kalan-islemleri",
+      "subtopic": "Kalanlarla işlemler",
+      "difficulty": 2,
+      "stem": "2¹⁰⁰ sayısının 7 ile bölümünden kalan kaçtır?",
+      "asks": "Kalan isteniyor.",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "solution": "Kuvvetlerin 7 ile bölümünden kalanlar yazılır:\n2¹ → 2\n2² → 4\n2³ → 1\nKalanlar üçer üçer tekrar eder.\n\n100 = 3 · 33 + 1\n2¹⁰⁰ = (2³)³³ · 2¹ → 1 · 2 = **2**\n\nNot: A şıkkındaki 1, üssün 3'e tam bölündüğünü sanmaktır. D şıkkındaki 4 ise üssün kalanını 2 almaktan gelir. Kalan 1 olan kuvveti bulunca üssü o sayıya böl."
+    },
+    {
+      "id": "bolun-20",
+      "label": "Faktöriyeller toplamında kalan",
+      "subtopicId": "kalan-islemleri",
+      "subtopic": "Kalanlarla işlemler",
+      "difficulty": 3,
+      "stem": "1! + 2! + 3! + … + 20!\ntoplamının 15 ile bölümünden kalan kaçtır?",
+      "asks": "Toplamın 15 ile bölümünden kalan isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "8",
+        "9",
+        "13"
+      ],
+      "answer": 0,
+      "solution": "15 = 3 · 5 olduğundan 5! ve sonrasındaki bütün faktöriyeller hem 3'ü hem 5'i içerir; kalanları 0'dır.\n\nYalnız ilk dört terim kalır:\n1! + 2! + 3! + 4! = 1 + 2 + 6 + 24 = 33\n\n33 = 15 · 2 + 3\nKalan: **3**\n\nNot: D şıkkındaki 9, 4! terimini unutmaktır (1 + 2 + 6). 4! = 24 içinde 5 çarpanı yoktur, 15'e tam bölünmez."
+    },
+    {
+      "id": "bolun-21",
+      "label": "Gün hesabı",
+      "subtopicId": "kalan-islemleri",
+      "subtopic": "Kalanlarla işlemler",
+      "difficulty": 2,
+      "stem": "Bir teknisyen, bir cihaza bakım yaptıktan 5 gün sonra aynı cihaza yeniden bakım yapmaktadır. İlk bakım salı günü yapılmıştır.\nBuna göre 20. bakım hangi gün yapılır?",
+      "asks": "20. bakımın günü isteniyor.",
+      "choices": [
+        "Çarşamba",
+        "Perşembe",
+        "Cuma",
+        "Cumartesi",
+        "Pazar"
+      ],
+      "answer": 3,
+      "solution": "1. bakımdan 20. bakıma kadar **19** aralık vardır:\n19 · 5 = 95 gün\n\nHaftanın günleri 7'de bir tekrar eder:\n95 = 7 · 13 + 4\n\nSalıdan 4 gün sonrası: çarşamba, perşembe, cuma, **cumartesi**\n\nNot: B şıkkındaki Perşembe, 20 aralık saymaktan gelir (100 gün, kalan 2). İlk bakım sıfırıncı gündür; n. bakım için n − 1 aralık geçer."
+    },
+    {
+      "id": "bolun-22",
+      "label": "İki koşullu kalan",
+      "subtopicId": "kalan-islemleri",
+      "subtopic": "Kalanlarla işlemler",
+      "difficulty": 3,
+      "stem": "Dört basamaklı 5A2B doğal sayısının 5 ile bölümünden kalan 3, 9 ile bölümünden kalan 4'tür.\nBuna göre A'nın alabileceği değerlerin toplamı kaçtır?",
+      "asks": "A değerlerinin toplamı isteniyor.",
+      "choices": [
+        "3",
+        "5",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 4,
+      "solution": "5 ile bölümden kalan 3 → B = 3 ya da B = 8\n\n9 ile bölümden kalan, rakamlar toplamının kalanına eşittir:\n\nB = 3: 5 + A + 2 + 3 = 10 + A. 9'a bölününce 4 kalması için 13 olmalı → A = 3\nB = 8: 5 + A + 2 + 8 = 15 + A. 22 olmalı → A = 7\n\nToplam: 3 + 7 = **10**\n\nNot: A şıkkındaki 3 ve C şıkkındaki 7 tek bir durumdan gelir. 5 ile bölümde B her zaman **iki** değer alır; ikisini de dene."
+    },
+    {
+      "id": "bolun-23",
+      "label": "Bölen sayısı",
+      "subtopicId": "bolen-sayisi",
+      "subtopic": "Pozitif bölen sayısı",
+      "difficulty": 1,
+      "stem": "180 sayısının kaç tane pozitif tam sayı böleni vardır?",
+      "asks": "Pozitif bölenlerin sayısı isteniyor.",
+      "choices": [
+        "3",
+        "12",
+        "18",
+        "24",
+        "36"
+      ],
+      "answer": 2,
+      "solution": "Asal çarpanlarına ayrılır:\n180 = 2² · 3² · 5¹\n\nÜsler 1 artırılıp çarpılır:\n(2 + 1) · (2 + 1) · (1 + 1) = 3 · 3 · 2 = **18**\n\nNot: A şıkkındaki 3, farklı asal çarpanların sayısıdır. E şıkkındaki 36 ise negatif bölenleri de saymaktır; soru pozitif bölenleri istiyor."
+    },
+    {
+      "id": "bolun-24",
+      "label": "Çift bölenler",
+      "subtopicId": "bolen-sayisi",
+      "subtopic": "Pozitif bölen sayısı",
+      "difficulty": 2,
+      "stem": "240 sayısının pozitif bölenlerinden kaç tanesi çift sayıdır?",
+      "asks": "Çift olan pozitif bölenlerin sayısı isteniyor.",
+      "choices": [
+        "4",
+        "12",
+        "16",
+        "20",
+        "40"
+      ],
+      "answer": 2,
+      "solution": "240 = 2⁴ · 3 · 5\n\nBütün pozitif bölenler: (4 + 1)(1 + 1)(1 + 1) = 20\n\nTek bölenlerde 2 hiç bulunmaz, yalnız 3 · 5'in bölenleridir: 2 · 2 = 4\n\nÇift bölenler: 20 − 4 = **16**\n\nNot: A şıkkındaki 4 tek bölenlerin, D şıkkındaki 20 ise bütün bölenlerin sayısıdır. Çiftleri doğrudan saymak yerine tekleri bulup çıkarmak daha kolaydır."
+    },
+    {
+      "id": "bolun-25",
+      "label": "Bölen sayısından üs bulma",
+      "subtopicId": "bolen-sayisi",
+      "subtopic": "Pozitif bölen sayısı",
+      "difficulty": 2,
+      "stem": "x bir doğal sayı olmak üzere\n    N = 2³ · 3ˣ · 5\nsayısının 32 tane pozitif tam sayı böleni vardır.\nBuna göre x kaçtır?",
+      "asks": "x üssü isteniyor.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "solution": "Üsler 1 artırılıp çarpılır:\n(3 + 1) · (x + 1) · (1 + 1) = 32\n8 · (x + 1) = 32\nx + 1 = 4\nx = **3**\n\nNot: C şıkkındaki 4, x + 1 değeridir; 1 çıkarmak unutulmuştur. E şıkkındaki 8 ise diğer iki çarpanın çarpımıdır."
+    },
+    {
+      "id": "bolun-26",
+      "label": "Asal olmayan bölenler",
+      "subtopicId": "bolen-sayisi",
+      "subtopic": "Pozitif bölen sayısı",
+      "difficulty": 3,
+      "stem": "72 sayısının asal olmayan kaç tane tam sayı böleni vardır?",
+      "asks": "Negatifler dahil, asal olmayan bölenlerin sayısı isteniyor.",
+      "choices": [
+        "10",
+        "12",
+        "20",
+        "22",
+        "24"
+      ],
+      "answer": 3,
+      "solution": "72 = 2³ · 3²\nPozitif bölen sayısı: (3 + 1)(2 + 1) = 12\nTam sayı bölen sayısı: 2 · 12 = 24 (negatifler dahil)\n\nAsal bölenler yalnız 2 ve 3'tür: 2 tane\n\n24 − 2 = **22**\n\nNot: C şıkkındaki 20, −2 ve −3'ü de asal sanmaktır; asal sayılar pozitiftir. A şıkkındaki 10 ise yalnız pozitif bölenlerle yapılan hesaptır (12 − 2)."
+    },
+    {
+      "id": "bolun-27",
+      "label": "Tam kare ve tam küp yapma",
+      "subtopicId": "bolen-sayisi",
+      "subtopic": "Pozitif bölen sayısı",
+      "difficulty": 3,
+      "stem": "x ve y pozitif tam sayılar olmak üzere\n    48 · x sayısı bir tam sayının karesine,\n    54 · y sayısı bir tam sayının küpüne\neşittir.\nBuna göre x + y en az kaçtır?",
+      "asks": "x + y toplamının en küçük değeri isteniyor.",
+      "choices": [
+        "5",
+        "7",
+        "9",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "solution": "Tam karede üslerin hepsi çift olmalıdır:\n48 = 2⁴ · 3¹ → bir tane 3 eksik → x = 3\n\nTam küpte üslerin hepsi 3'ün katı olmalıdır:\n54 = 2¹ · 3³ → iki tane 2 eksik → y = 2² = 4\n\nx + y = 3 + 4 = **7**\n\nNot: A şıkkındaki 5, tam küp için tek bir 2 eklemektir (y = 2); 2¹'i 2³ yapmak için 2² gerekir. C şıkkındaki 9 ise 54'ü de tam kareye tamamlamaktan gelir (y = 6)."
+    },
+    {
+      "id": "bolun-28",
+      "label": "10'un kuvveti ve bölen sayısı",
+      "subtopicId": "bolen-sayisi",
+      "subtopic": "Pozitif bölen sayısı",
+      "difficulty": 3,
+      "stem": "n bir doğal sayı olmak üzere 18 · 10ⁿ sayısının 90 tane pozitif tam sayı böleni vardır.\nBuna göre n kaçtır?",
+      "asks": "n sayısı isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "9",
+        "10"
+      ],
+      "answer": 0,
+      "solution": "10ⁿ = 2ⁿ · 5ⁿ ve 18 = 2 · 3² yazılır:\n18 · 10ⁿ = 2ⁿ⁺¹ · 3² · 5ⁿ\n\nBölen sayısı:\n(n + 2) · 3 · (n + 1) = 90\n(n + 1) · (n + 2) = 30 = 5 · 6\n\nn + 1 = 5 → n = **4**\n\nNot: B şıkkındaki 5 ve C şıkkındaki 6, n + 1 ve n + 2 değerleridir. 18'in içindeki 2'yi 10ⁿ'den gelen 2'lerle birleştirmeyi unutma; taban aynıysa üsler toplanır."
+    }
+  ]
+}

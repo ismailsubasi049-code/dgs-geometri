@@ -61,6 +61,68 @@
       "version": 1
     },
     {
+      "id": "sayilar-temel",
+      "topicId": "sayilar",
+      "topic": "Sayılar",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {
+          "subtopicId": "sayi-cesitleri",
+          "subtopic": "Tek - çift ve işaret kuralları"
+        },
+        {
+          "subtopicId": "ardisik-sayilar",
+          "subtopic": "Ardışık sayılar ve toplamları"
+        },
+        {
+          "subtopicId": "asal-sayilar",
+          "subtopic": "Asal sayılar ve çarpanlara ayırma"
+        },
+        {
+          "subtopicId": "basamak-cozumleme",
+          "subtopic": "Basamak kavramı ve çözümleme"
+        },
+        {
+          "subtopicId": "mutlak-deger",
+          "subtopic": "Mutlak değer"
+        }
+      ],
+      "title": "Sayılar",
+      "file": "packs/sayilar-temel.json",
+      "count": 32,
+      "version": 1
+    },
+    {
+      "id": "bolunebilme-temel",
+      "topicId": "bolunebilme",
+      "topic": "Bölünebilme",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {
+          "subtopicId": "bolunebilme-kurallari",
+          "subtopic": "Bölünebilme kuralları"
+        },
+        {
+          "subtopicId": "bolme-algoritmasi",
+          "subtopic": "Bölme algoritması ve kalan"
+        },
+        {
+          "subtopicId": "kalan-islemleri",
+          "subtopic": "Kalanlarla işlemler"
+        },
+        {
+          "subtopicId": "bolen-sayisi",
+          "subtopic": "Pozitif bölen sayısı"
+        }
+      ],
+      "title": "Bölünebilme",
+      "file": "packs/bolunebilme-temel.json",
+      "count": 28,
+      "version": 1
+    },
+    {
       "id": "rasyonel-genel",
       "topicId": "rasyonel",
       "topic": "Rasyonel Sayılar",
