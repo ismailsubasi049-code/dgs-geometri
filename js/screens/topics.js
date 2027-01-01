@@ -7,6 +7,7 @@
 
 import { el, emptyState } from '../ui.js';
 import { listBranches, listTopics, loadAllQuestions } from '../packs.js';
+import { loadLesson } from '../formulas.js';
 import { getStat, MAX_BOX } from '../store.js';
 import { isActive } from '../scheduler.js';
 
@@ -122,7 +123,7 @@ function renderTopicList(ctx, branchId, topics, byTopicId) {
 }
 
 /** Alt duzey: bir konunun alt konulari. */
-function renderSubtopicList(ctx, topic, questions) {
+function renderSubtopicList(ctx, topic, questions, lesson) {
   const bySubtopic = new Map();
   for (const question of questions) {
     if (!question.subtopicId) continue;
@@ -132,6 +133,24 @@ function renderSubtopicList(ctx, topic, questions) {
 
   const whole = progressOf(questions);
   const list = el('div', { class: 'list' });
+
+  // Anlatimi olan konuda once okuma, sonra soru.
+  if (lesson) {
+    list.append(el('button', {
+      class: 'row-item lesson-row',
+      type: 'button',
+      on: {
+        click: () => ctx.navigate(
+          `#/oku/${encodeURIComponent(topic.branchId)}/${encodeURIComponent(topic.topicId)}`),
+      },
+    },
+      el('span', { class: 'grow' },
+        el('div', { class: 'strong' }, 'Önce oku'),
+        el('div', { class: 'small muted' },
+          `${lesson.sections.length} bölüm, her birinde çözümlü örnek`
+          + (lesson.minutes ? ` · ${lesson.minutes} dk` : ''))),
+      el('span', { class: 'muted' }, '›')));
+  }
 
   // Once "tamami" satiri: alt konu ayrimi yapmadan konunun tumunu cozmek icin.
   list.append(progressRow({
@@ -191,7 +210,8 @@ export async function render(ctx) {
 
   if (topic && topic.subtopics.length > 0) {
     ctx.setTitle(topic.topic);
-    return renderSubtopicList(ctx, topic, byTopicId.get(topic.topicId) || []);
+    const lesson = await loadLesson(topic.topicId).catch(() => null);
+    return renderSubtopicList(ctx, topic, byTopicId.get(topic.topicId) || [], lesson);
   }
 
   if (branch) {

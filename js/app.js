@@ -19,6 +19,7 @@ const SCREENS = {
   result: () => import('./screens/result.js'),
   topics: () => import('./screens/topics.js'),
   formulas: () => import('./screens/formulas.js'),
+  lesson: () => import('./screens/lesson.js'),
   stats: () => import('./screens/stats.js'),
   exam: () => import('./screens/exam.js'),
   exams: () => import('./screens/exams.js'),
@@ -48,6 +49,7 @@ function resolve(parts) {
     case 'sonuc':        return { name: 'result', params: rest };
     case 'konular':      return { name: 'topics', params: rest };
     case 'formuller':    return { name: 'formulas', params: rest };
+    case 'oku':          return { name: 'lesson', params: rest };
     case 'istatistik':   return { name: 'stats', params: rest };
     case 'deneme':       return { name: 'exam', params: rest };
     case 'denemeler':    return { name: 'exams', params: rest };
@@ -68,6 +70,7 @@ function backTargetFor(route) {
   if (route.params.length < 2) return '#/';
   const branchId = encodeURIComponent(route.params[0]);
   if (route.name === 'topics') return `#/konular/${branchId}`;
+  if (route.name === 'lesson') return `#/konular/${branchId}/${encodeURIComponent(route.params[1])}`;
   if (route.name === 'formulas') return `#/formuller/${branchId}`;
   return '#/';
 }

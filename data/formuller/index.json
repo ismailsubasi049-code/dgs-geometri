@@ -12,6 +12,7 @@
     { "topicId": "uslu", "branchId": "mat", "title": "Üslü Sayılar", "file": "uslu.json", "cardCount": 4 },
     { "topicId": "koklu", "branchId": "mat", "title": "Köklü Sayılar", "file": "koklu.json", "cardCount": 4 },
     { "topicId": "ozdeslikler", "branchId": "mat", "title": "Çarpanlara Ayırma ve Özdeşlikler", "file": "ozdeslikler.json", "cardCount": 4 },
+    { "topicId": "denklem-esitsizlik", "branchId": "mat", "title": "Denklem ve Eşitsizlik", "file": "denklem-esitsizlik.json", "cardCount": 4, "lesson": true },
     { "topicId": "oran-oranti", "branchId": "mat", "title": "Oran ve Orantı", "file": "oran-oranti.json", "cardCount": 4 },
     { "topicId": "problemler", "branchId": "mat", "title": "Problemler", "file": "problemler.json", "cardCount": 6 },
     { "topicId": "acilar", "branchId": "geo", "title": "Açılar", "file": "acilar.json", "cardCount": 3 },

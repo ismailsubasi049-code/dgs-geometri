@@ -1,0 +1,551 @@
+{
+  "id": "denklem-esitsizlik-temel",
+  "topicId": "denklem-esitsizlik",
+  "topic": "Denklem ve Eşitsizlik",
+  "subtopicId": "",
+  "subtopic": "",
+  "version": 1,
+  "blocks": [],
+  "questions": [
+    {
+      "id": "denk-01",
+      "label": "Parantezli denklem",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 1,
+      "stem": "5x − 3 · (x − 4) = 20\neşitliğini sağlayan x kaçtır?",
+      "asks": "x'in değeri isteniyor.",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "solution": "Parantez açılır. −3 **iki terimle de** çarpılır:\n5x − 3x + 12 = 20\n2x + 12 = 20\n2x = 8\nx = **4**\n\nNot: E şıkkındaki 16, −3 · (−4) çarpımını +12 yerine −12 almaktan gelir. C şıkkındaki 8 ise 2x = 8 satırında durmaktır."
+    },
+    {
+      "id": "denk-02",
+      "label": "Kesirli denklem",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 1,
+      "stem": "(x + 5)/4 = (x − 1)/2\neşitliğini sağlayan x kaçtır?",
+      "asks": "x'in değeri isteniyor.",
+      "choices": [
+        "2",
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 3,
+      "solution": "İki taraf 4 ile çarpılır:\nx + 5 = 2 · (x − 1)\nx + 5 = 2x − 2\n5 + 2 = 2x − x\nx = **7**\n\nKontrol: 12/4 = 3 ve 6/2 = 3\n\nNot: C şıkkındaki 6, 2 · (x − 1) ifadesini 2x − 1 yazmaktan gelir. Payı çarparken paranteze al."
+    },
+    {
+      "id": "denk-03",
+      "label": "Payda eşitleme",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 2,
+      "stem": "(3x − 1)/5 − (x − 3)/2 = 2\neşitliğini sağlayan x kaçtır?",
+      "asks": "x'in değeri isteniyor.",
+      "choices": [
+        "−11",
+        "7",
+        "13",
+        "20",
+        "37"
+      ],
+      "answer": 1,
+      "solution": "Paydaların EKOK'u 10'dur. **Bütün terimler** 10 ile çarpılır:\n2 · (3x − 1) − 5 · (x − 3) = 20\n6x − 2 − 5x + 15 = 20\nx + 13 = 20\nx = **7**\n\nKontrol: 20/5 − 4/2 = 4 − 2 = 2\n\nNot: E şıkkındaki 37, −5 · (−3) çarpımını −15 almaktan gelir. A şıkkındaki −11 ise sağdaki 2'yi 10 ile çarpmayı unutmaktır."
+    },
+    {
+      "id": "denk-04",
+      "label": "İç içe kesirli denklem",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 2,
+      "stem": "2 + 6/(1 + 4/(x − 1)) = 5\neşitliğini sağlayan x kaçtır?",
+      "asks": "x'in değeri isteniyor.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "solution": "Dıştan içe doğru, her adımda bilinmeyen parça tek başına bırakılır:\n\n2 + 6/(…) = 5 → 6/(…) = 3 → (…) = 2\n\n1 + 4/(x − 1) = 2 → 4/(x − 1) = 1 → x − 1 = 4\n\nx = **5**\n\nNot: C şıkkındaki 4, x − 1'in değeridir. Bu tür soruda payda eşitlemeye hiç girme; \"6'yı neye bölersem 3 eder?\" diye sorarak ilerle."
+    },
+    {
+      "id": "denk-05",
+      "label": "Sonsuz çözüm",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 2,
+      "stem": "a ve b gerçel sayılar olmak üzere\n    ax + 6 = 3x + b\neşitliği **bütün** x gerçel sayıları için sağlanmaktadır.\nBuna göre a + b toplamı kaçtır?",
+      "asks": "a ile b'nin toplamı isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "18"
+      ],
+      "answer": 2,
+      "solution": "Eşitlik her x için doğruysa iki taraf birbirinin aynısıdır:\nx'in katsayıları eşit: a = 3\nsabit terimler eşit: b = 6\n\na + b = 3 + 6 = **9**\n\nNot: E şıkkındaki 18 çarpımlarıdır. Denklemde x tamamen kaybolup 0 = 0 kalıyorsa çözüm sonsuzdur."
+    },
+    {
+      "id": "denk-06",
+      "label": "Çözümü olmayan denklem",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 2,
+      "stem": "(2m − 1) · x + 3 = 5x + 8\ndenkleminin çözüm kümesi boş küme olduğuna göre m kaçtır?",
+      "asks": "m sayısı isteniyor.",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "solution": "Çözümün olmaması için x'ler birbirini götürmeli, geriye yanlış bir eşitlik kalmalıdır.\n\nx'in katsayıları eşitlenir:\n2m − 1 = 5\n2m = 6\nm = **3**\n\nBu durumda 5x + 3 = 5x + 8 → 3 = 8 olur, bu yanlıştır; çözüm yoktur.\n\nNot: C şıkkındaki 5 katsayının kendisidir, D şıkkındaki 6 ise 2m'dir. Soru m'yi istiyor."
+    },
+    {
+      "id": "denk-07",
+      "label": "Paydada bilinmeyen",
+      "subtopicId": "denklem-birinci",
+      "subtopic": "Birinci dereceden denklemler",
+      "difficulty": 3,
+      "stem": "(x + 4)/(2x) − (x − 2)/(3x) = 1/2\neşitliğini sağlayan x kaçtır?",
+      "asks": "x'in değeri isteniyor.",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 2,
+      "solution": "Paydaların EKOK'u 6x'tir. Bütün terimler 6x ile çarpılır (x ≠ 0):\n3 · (x + 4) − 2 · (x − 2) = 3x\n3x + 12 − 2x + 4 = 3x\nx + 16 = 3x\n2x = 16\nx = **8**\n\nKontrol: 12/16 − 6/24 = 3/4 − 1/4 = 1/2\n\nNot: B şıkkındaki 4, −2 · (−2) çarpımını −4 almaktan gelir. E şıkkındaki 16 ise 2x = 16 satırında durmaktır."
+    },
+    {
+      "id": "denk-08",
+      "label": "Yok etme yöntemi",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 1,
+      "stem": "3x + 2y = 16\nx − y = 2\nolduğuna göre x · y çarpımı kaçtır?",
+      "asks": "x ile y'nin çarpımı isteniyor.",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 3,
+      "solution": "y'leri yok etmek için ikinci eşitlik 2 ile çarpılır:\n3x + 2y = 16\n2x − 2y = 4\n\nTaraf tarafa toplanır:\n5x = 20 → x = 4\nx − y = 2 → y = 2\n\nx · y = 4 · 2 = **8**\n\nNot: B şıkkındaki 4 ve A şıkkındaki 2, x ile y'nin kendisidir; C şıkkındaki 6 ise toplamlarıdır. İki bilinmeyeni bulduktan sonra soruya geri dön."
+    },
+    {
+      "id": "denk-09",
+      "label": "Üçlü toplama",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 2,
+      "stem": "x + y = 9\ny + z = 12\nx + z = 11\nolduğuna göre z kaçtır?",
+      "asks": "Yalnız z isteniyor.",
+      "choices": [
+        "7",
+        "8",
+        "9",
+        "16",
+        "32"
+      ],
+      "answer": 0,
+      "solution": "Üç eşitlik taraf tarafa toplanır. Her harf iki kez geçer:\n2 · (x + y + z) = 9 + 12 + 11 = 32\nx + y + z = 16\n\nz'yi bulmak için içinde z olmayan eşitlik çıkarılır:\nz = 16 − (x + y) = 16 − 9 = **7**\n\nNot: D şıkkındaki 16 üçünün toplamıdır, E şıkkındaki 32 ise onun iki katıdır. Tek tek çözmek yerine toplamdan çıkarmak en kısa yoldur."
+    },
+    {
+      "id": "denk-10",
+      "label": "Toplamı doğrudan bulma",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 2,
+      "stem": "2a + 3b = 23\n3a + 2b = 22\nolduğuna göre a + b toplamı kaçtır?",
+      "asks": "a ile b'nin toplamı isteniyor.",
+      "choices": [
+        "1",
+        "4",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 4,
+      "solution": "Katsayılar yer değiştirmiş. Taraf tarafa toplanırsa katsayılar eşitlenir:\n5a + 5b = 45\na + b = **9**\n\nNot: a ve b'yi ayrı ayrı bulmaya gerek yoktu (a = 4, b = 5). A şıkkındaki 1, iki eşitliği çıkarınca çıkan b − a farkıdır. Soru toplamı istediğinde önce eşitlikleri topla."
+    },
+    {
+      "id": "denk-11",
+      "label": "Eşit oranlar",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 3,
+      "stem": "x, y ve z gerçel sayıları için\n    (x + 1)/2 = (y − 2)/3 = z/4\n    x + y + z = 37\nolduğuna göre y kaçtır?",
+      "asks": "Yalnız y isteniyor.",
+      "choices": [
+        "4",
+        "7",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 3,
+      "solution": "Eşit olan üç ifadeye k denir ve her harf k ile yazılır:\nx + 1 = 2k → x = 2k − 1\ny − 2 = 3k → y = 3k + 2\nz = 4k\n\nToplamda yerine konur:\n2k − 1 + 3k + 2 + 4k = 37\n9k + 1 = 37\nk = 4\n\ny = 3 · 4 + 2 = **14**\n\nNot: A şıkkındaki 4 k'nın değeridir. C şıkkındaki 12 ise 3k'dır; sondaki + 2 unutulmuştur. k bulununca harfe geri dönmek gerekir."
+    },
+    {
+      "id": "denk-12",
+      "label": "Ters alınarak çözülen sistem",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 3,
+      "stem": "2/x + 3/y = 2\n4/x − 3/y = 1\nolduğuna göre x + y toplamı kaçtır?",
+      "asks": "x ile y'nin toplamı isteniyor.",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "solution": "Payda eşitlemeden, eşitlikler doğrudan toplanır. 3/y'ler gider:\n6/x = 3 → x = 2\n\nBirinci eşitlikte yerine konur:\n2/2 + 3/y = 2\n3/y = 1 → y = 3\n\nx + y = 2 + 3 = **5**\n\nNot: D şıkkındaki 6 çarpımdır. Bilinmeyenler paydadayken 1/x ve 1/y'yi birer harf gibi düşün; sistem sıradan bir sisteme döner."
+    },
+    {
+      "id": "denk-13",
+      "label": "Toplamı sıfır olan ifadeler",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 3,
+      "stem": "x ve y gerçel sayıları için\n    (x + y − 7)² + |2x − y − 2| = 0\nolduğuna göre x · y çarpımı kaçtır?",
+      "asks": "x ile y'nin çarpımı isteniyor.",
+      "choices": [
+        "3",
+        "4",
+        "7",
+        "10",
+        "12"
+      ],
+      "answer": 4,
+      "solution": "Kare de mutlak değer de negatif olamaz. Toplamları 0 ise **ikisi de** 0'dır:\nx + y = 7\n2x − y = 2\n\nTaraf tarafa toplanır:\n3x = 9 → x = 3\ny = 7 − 3 = 4\n\nx · y = 3 · 4 = **12**\n\nNot: C şıkkındaki 7 toplamdır. Tek eşitlik ve iki bilinmeyen gördüğünde \"negatif olamayan ifadeler toplamı sıfır\" durumunu ara."
+    },
+    {
+      "id": "denk-14",
+      "label": "Ortak çarpan parantezi",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 2,
+      "stem": "x · y + x · z = 24\ny + z = 6\nolduğuna göre x + y + z toplamı kaçtır?",
+      "asks": "Üç sayının toplamı isteniyor.",
+      "choices": [
+        "10",
+        "14",
+        "18",
+        "24",
+        "30"
+      ],
+      "answer": 0,
+      "solution": "Birinci eşitlik x parantezine alınır:\nx · (y + z) = 24\nx · 6 = 24\nx = 4\n\nx + y + z = 4 + 6 = **10**\n\nNot: C şıkkındaki 18 (24 − 6) ve E şıkkındaki 30 (24 + 6), verilen sayıları parantez yapmadan işleme sokmaktır. y ile z'yi ayrı ayrı bulmak burada mümkün değildir, gerekli de değildir."
+    },
+    {
+      "id": "denk-15",
+      "label": "Üç bilinmeyen, iki eşitlik",
+      "subtopicId": "denklem-sistemi",
+      "subtopic": "İki bilinmeyenli denklemler",
+      "difficulty": 3,
+      "stem": "x + 2y + 3z = 20\n3x + 2y + z = 16\nolduğuna göre x + y + z toplamı kaçtır?",
+      "asks": "Üç sayının toplamı isteniyor.",
+      "choices": [
+        "4",
+        "9",
+        "12",
+        "18",
+        "36"
+      ],
+      "answer": 1,
+      "solution": "Üç bilinmeyene iki eşitlik var; harfler tek tek bulunamaz. Toplam aranır, eşitlikler toplanır:\n4x + 4y + 4z = 36\nx + y + z = **9**\n\nNot: E şıkkındaki 36, 4'e bölmeyi unutmaktır. A şıkkındaki 4 ise iki eşitliğin farkıdır. Bilinmeyen sayısı eşitlikten fazlaysa istenen ifadeyi toplama ya da çıkarmayla oluşturmaya çalış."
+    },
+    {
+      "id": "denk-16",
+      "label": "En büyük tam sayı",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 1,
+      "stem": "3x − 5 < 10\neşitsizliğini sağlayan en büyük x tam sayısı kaçtır?",
+      "asks": "En büyük tam sayı değeri isteniyor.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "15"
+      ],
+      "answer": 1,
+      "solution": "3x < 15\nx < 5\n\n5 dahil değildir. En büyük tam sayı: **4**\n\nNot: C şıkkındaki 5 sınırdır, eşitsizliği sağlamaz: 3 · 5 − 5 = 10 ve 10 < 10 yanlıştır."
+    },
+    {
+      "id": "denk-17",
+      "label": "İki taraflı eşitsizlik",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 2,
+      "stem": "−7 < 3 − 2x ≤ 5\neşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+      "asks": "Tam sayıların adedi isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "solution": "Her taraftan 3 çıkarılır:\n−10 < −2x ≤ 2\n\n−2'ye bölünür, **yönler ters döner**:\n5 > x ≥ −1\n−1 ≤ x < 5\n\nTam sayılar: −1, 0, 1, 2, 3, 4 → **6** tane\n\nNot: D şıkkındaki 7, 5'i de saymaktır. B şıkkındaki 5 ise −1'i atlamaktır. Eşitlik hangi uçtaysa yalnız o uç dahildir; yön dönerken eşitlik işareti kendi ucuyla birlikte gider."
+    },
+    {
+      "id": "denk-18",
+      "label": "Kesirli eşitsizlik",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 2,
+      "stem": "(x − 1)/2 − (x + 2)/3 < 1\neşitsizliğini sağlayan en büyük x tam sayısı kaçtır?",
+      "asks": "En büyük tam sayı değeri isteniyor.",
+      "choices": [
+        "4",
+        "5",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 2,
+      "solution": "Bütün terimler 6 ile çarpılır (6 pozitif, yön değişmez):\n3 · (x − 1) − 2 · (x + 2) < 6\n3x − 3 − 2x − 4 < 6\nx − 7 < 6\nx < 13\n\nEn büyük tam sayı: **12**\n\nNot: D şıkkındaki 13 sınırdır, dahil değildir. A şıkkındaki 4, −2 · (+2) çarpımını +4 almaktan gelir (x < 5 çıkar)."
+    },
+    {
+      "id": "denk-19",
+      "label": "Birlikte sağlanan eşitsizlikler",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 2,
+      "stem": "x + 1 < (3x + 1)/2 ≤ x + 6\neşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+      "asks": "Tam sayıların adedi isteniyor.",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 0,
+      "solution": "Her iki yanda da x var; eşitsizlik ikiye ayrılır ve 2 ile çarpılır.\n\nSol parça: 2x + 2 < 3x + 1 → x > 1\nSağ parça: 3x + 1 ≤ 2x + 12 → x ≤ 11\n\n1 < x ≤ 11\nTam sayılar: 2, 3, …, 11 → **10** tane\n\nNot: B şıkkındaki 11, 1'i de saymaktır. Adet için kısa yol: 11 − 1 = 10 (bir uç dahil, bir uç dahil değilse fark alınır)."
+    },
+    {
+      "id": "denk-20",
+      "label": "Negatif sayıyla bölme",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 1,
+      "stem": "5 − 3x ≥ 17\neşitsizliğinin çözümü aşağıdakilerden hangisidir?",
+      "asks": "x için çözüm aralığı isteniyor.",
+      "choices": [
+        "x ≤ −4",
+        "x ≥ −4",
+        "x ≤ 4",
+        "x ≥ 4",
+        "x < −4"
+      ],
+      "answer": 0,
+      "solution": "5 karşıya geçer:\n−3x ≥ 12\n\n−3'e bölünür, **yön ters döner**:\n**x ≤ −4**\n\nKontrol: x = −5 için 5 + 15 = 20 ≥ 17 doğru.\n\nNot: B şıkkı yönü çevirmeyi unutmaktır. Emin olamadığında aralıktan bir sayı alıp ilk eşitsizlikte dene."
+    },
+    {
+      "id": "denk-21",
+      "label": "Tam sayıların toplamı",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 3,
+      "stem": "2x − 1 < 3x + 4 ≤ x + 18\neşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?",
+      "asks": "Tam sayıların toplamı isteniyor, adedi değil.",
+      "choices": [
+        "7",
+        "12",
+        "13",
+        "18",
+        "28"
+      ],
+      "answer": 3,
+      "solution": "Eşitsizlik ikiye ayrılır.\n\nSol parça: 2x − 1 < 3x + 4 → −5 < x\nSağ parça: 3x + 4 ≤ x + 18 → 2x ≤ 14 → x ≤ 7\n\n−5 < x ≤ 7\nTam sayılar: −4, −3, …, 6, 7\n\n−4'ten 4'e kadar olanların toplamı 0'dır. Geriye 5, 6, 7 kalır:\n5 + 6 + 7 = **18**\n\nNot: B şıkkındaki 12 tam sayıların adedidir. E şıkkındaki 28, negatifleri unutup 1'den 7'ye toplamaktır. C şıkkındaki 13 ise −5'i de dahil etmektir."
+    },
+    {
+      "id": "denk-22",
+      "label": "Çözümden katsayı bulma",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 3,
+      "stem": "a bir tam sayı olmak üzere\n    (a − 5) · x < 2a − 10\neşitsizliğinin çözümü x > 2'dir.\nBuna göre a en çok kaçtır?",
+      "asks": "a'nın en büyük tam sayı değeri isteniyor.",
+      "choices": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "10"
+      ],
+      "answer": 1,
+      "solution": "Sağ taraf çarpanlarına ayrılır:\n(a − 5) · x < 2 · (a − 5)\n\nÇözüm x > 2 olduğuna göre a − 5'e bölerken yön **ters dönmüştür**. Bu yalnız bölünen sayı negatifse olur:\na − 5 < 0\na < 5\n\nEn büyük tam sayı: **4**\n\nNot: C şıkkındaki 5 olamaz; a = 5 için 0 < 0 çıkar, bu hiçbir x için doğru değildir. D şıkkındaki 6 alınırsa yön dönmez ve x < 2 bulunur."
+    },
+    {
+      "id": "denk-23",
+      "label": "Günlük hayat eşitsizliği",
+      "subtopicId": "esitsizlik-cozme",
+      "subtopic": "Eşitsizlik çözme",
+      "difficulty": 2,
+      "stem": "Bir kargo firması 20 TL sabit ücrete ek olarak kilogram başına 6 TL, başka bir firma ise 44 TL sabit ücrete ek olarak kilogram başına 3 TL almaktadır.\nAğırlığı kilogram cinsinden tam sayı olan bir koli için birinci firmanın daha ucuz olduğu bilindiğine göre koli en çok kaç kilogramdır?",
+      "asks": "Kolinin en büyük tam sayı ağırlığı isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "solution": "Koli x kilogram olsun:\nbirinci firma: 20 + 6x\nikinci firma: 44 + 3x\n\nBirinci daha ucuz:\n20 + 6x < 44 + 3x\n3x < 24\nx < 8\n\nEn büyük tam sayı: **7**\n\nNot: D şıkkındaki 8 için iki firma eşit ücret alır (68 TL), birinci daha ucuz olmaz. A şıkkındaki 3, ikinci firmanın kilogram ücretini unutmaktan gelir (6x < 24)."
+    },
+    {
+      "id": "denk-24",
+      "label": "İki aralıkla işlem",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 2,
+      "stem": "x ve y gerçel sayıları için\n    −3 < x < 4\n    2 < y < 7\nolduğuna göre 2x − 3y ifadesinin alabileceği en büyük tam sayı değeri kaçtır?",
+      "asks": "2x − 3y için en büyük tam sayı isteniyor.",
+      "choices": [
+        "−14",
+        "−13",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "solution": "Aralıklar **çıkarılmaz**. Önce −3y'nin aralığı bulunur, sonra toplanır:\n−6 < 2x < 8\n2 < y < 7 → −21 < −3y < −6 (yön döndü)\n\nToplanır:\n−27 < 2x − 3y < 2\n\nEn büyük tam sayı: **1**\n\nNot: E şıkkındaki 2 sınırdır, dahil değildir. B şıkkındaki −13, büyükten büyüğü çıkarmaktır (8 − 21). İfadeyi büyütmek için x büyük, y **küçük** olmalıdır."
+    },
+    {
+      "id": "denk-25",
+      "label": "0 ile 1 arasındaki sayılar",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 1,
+      "stem": "0 < x < 1 olduğuna göre aşağıdakilerden hangisi en büyüktür?",
+      "asks": "Beş ifadeden en büyüğü isteniyor.",
+      "choices": [
+        "x³",
+        "x²",
+        "1/x",
+        "x",
+        "−1/x"
+      ],
+      "answer": 2,
+      "solution": "Aralıktan kolay bir sayı seçilir: x = 1/2\nx³ = 1/8\nx² = 1/4\n1/x = 2\nx = 1/2\n−1/x = −2\n\nEn büyüğü: **1/x**\n\nNot: 0 ile 1 arasındaki sayıların kuvveti alındıkça sayı **küçülür**, tersi ise 1'den büyük olur. \"Kare alınca sayı büyür\" kuralı yalnız 1'den büyük sayılar içindir."
+    },
+    {
+      "id": "denk-26",
+      "label": "Koşullardan sıralama",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 3,
+      "stem": "a, b ve c gerçel sayıları için\n    a² < a\n    a · b = −1\n    c² < −c\nolduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+      "asks": "a, b, c'nin küçükten büyüğe sırası isteniyor.",
+      "choices": [
+        "a < b < c",
+        "a < c < b",
+        "b < a < c",
+        "b < c < a",
+        "c < a < b"
+      ],
+      "answer": 3,
+      "solution": "Her koşul bir bölge verir:\n\na² < a → karesi kendinden küçük: 0 < a < 1\n\na · b = −1 → b = −1/a. a, 0 ile 1 arasında olduğundan 1/a > 1, yani b < −1\n\nc² < −c → c² pozitif olduğundan −c de pozitif, c negatif. Sayı dene: c = −1/2 için 1/4 < 1/2 doğru, c = −2 için 4 < 2 yanlış. Demek ki −1 < c < 0\n\nSıralama: b < −1 < c < 0 < a → **b < c < a**\n\nNot: Sayı vererek de bulunur: a = 1/2, b = −2, c = −1/2. Koşulları sağladığını mutlaka kontrol et."
+    },
+    {
+      "id": "denk-27",
+      "label": "Üslü sayılarda sıralama",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 2,
+      "stem": "a = 2³⁰\nb = 3²⁰\nc = 5¹⁰\nolduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+      "asks": "a, b, c'nin küçükten büyüğe sırası isteniyor.",
+      "choices": [
+        "a < b < c",
+        "a < c < b",
+        "b < a < c",
+        "b < c < a",
+        "c < a < b"
+      ],
+      "answer": 4,
+      "solution": "Üsler eşitlenir. Ortak üs 10'dur:\na = (2³)¹⁰ = 8¹⁰\nb = (3²)¹⁰ = 9¹⁰\nc = 5¹⁰\n\nÜsler eşit ve tabanlar 1'den büyük olduğundan tabanlara bakılır:\n5 < 8 < 9 → **c < a < b**\n\nNot: A şıkkı yalnız tabanlara (2 < 3 < 5) bakmaktır. Üsler eşitlenmeden ne tabanlar ne üsler tek başına karşılaştırılabilir."
+    },
+    {
+      "id": "denk-28",
+      "label": "Öncüllü eşitsizlik",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 3,
+      "stem": "x, y ve z gerçel sayıları için\n    x < y < 0 < z\n    x + z = 0\nolduğuna göre\n    I. y + z > 0\n    II. 1/y < 1/x\n    III. x · y > z²\nifadelerinden hangileri her zaman doğrudur?",
+      "asks": "Her durumda doğru olan öncüller isteniyor.",
+      "choices": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "solution": "x + z = 0 → z = −x. Yani x ile z'nin sıfıra uzaklıkları eşittir; y ise sıfıra daha yakındır.\nÖrnek: x = −3, y = −2, z = 3\n\nI. y > x olduğundan y + z > x + z = 0 → **doğru**\nII. x ve y aynı işaretli; x < y ise tersleri yön değiştirir: 1/x > 1/y → **doğru**\nIII. Örnekte x · y = 6, z² = 9 → 6 > 9 yanlış\n\nDoğru olanlar: **I ve II**\n\nNot: Tersini alınca yönün dönmesi yalnız **aynı işaretli** sayılarda geçerlidir. Burada ikisi de negatif olduğu için kullanılabilir."
+    },
+    {
+      "id": "denk-29",
+      "label": "Kare alma",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 3,
+      "stem": "x bir gerçel sayı ve −4 < x ≤ 3 olduğuna göre x² ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+      "asks": "x² için kaç farklı tam sayı olduğu isteniyor.",
+      "choices": [
+        "7",
+        "9",
+        "10",
+        "15",
+        "16"
+      ],
+      "answer": 4,
+      "solution": "Aralık sıfırı içeriyor. Bu yüzden x²'nin en küçük değeri 0'dır.\nEn büyük değer için sıfıra **en uzak** uca bakılır: −4'ün karesi 16, ama −4 dahil değildir.\n\n0 ≤ x² < 16\n\nx gerçel sayı olduğundan aradaki bütün değerler alınır:\n0, 1, 2, …, 15 → **16** değer\n\nNot: C şıkkındaki 10, uçların karesini 9 alıp 0'dan 9'a saymaktır; −4'e yakın sayılar unutulmuştur. D şıkkındaki 15 ise 0'ı saymamaktır. A şıkkındaki 7, x'i tam sayı sanıp adedini bulmaktır."
+    },
+    {
+      "id": "denk-30",
+      "label": "Çarpımın uç değerleri",
+      "subtopicId": "esitsizlik-siralama",
+      "subtopic": "Aralık ve sıralama",
+      "difficulty": 2,
+      "stem": "a ve b tam sayıları için\n    −4 ≤ a ≤ 3\n    2 ≤ b ≤ 6\nolduğuna göre a · b çarpımının en büyük değeri ile en küçük değerinin farkı kaçtır?",
+      "asks": "En büyük ile en küçük çarpımın farkı isteniyor.",
+      "choices": [
+        "6",
+        "18",
+        "24",
+        "26",
+        "42"
+      ],
+      "answer": 4,
+      "solution": "Uçlar çaprazlama çarpılır:\n(−4) · 2 = −8\n(−4) · 6 = −24\n3 · 2 = 6\n3 · 6 = 18\n\nEn büyük: 18, en küçük: −24\n18 − (−24) = 18 + 24 = **42**\n\nNot: D şıkkındaki 26, en küçüğü −8 almaktır (18 + 8). Negatif bir sayı, büyük bir sayıyla çarpılınca **daha küçük** olur. A şıkkındaki 6 ise 24 − 18 yapıp eksiyi unutmaktır."
+    }
+  ]
+}

@@ -1240,3 +1240,16 @@ details[open] > .review-summary::after { transform: rotate(180deg); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* ---------- once oku (konu anlatimi) ---------- */
+
+.lesson-section h2 { font-size: 1.08rem; }
+.lesson-text { white-space: pre-line; }
+.lesson-example { border-top: 1px solid var(--border); padding-top: 10px; display: grid; gap: 8px; }
+.lesson-example .label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.lesson-example .figure { margin: 8px 0; }
+.lesson-example .example-solution { font-family: inherit; font-size: 0.95rem; }
+.row-item.lesson-row { border-color: var(--accent); }
+
+/* Kisa gun: ana dugmenin altinda, ondan geride durur. */
+.btn.short-day { background: transparent; border-color: transparent; color: #b6c6dc; min-height: 40px; padding: 4px; }

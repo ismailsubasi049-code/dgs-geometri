@@ -14,6 +14,7 @@
     { "id": "uslu", "title": "Üslü Sayılar", "branchId": "mat" },
     { "id": "koklu", "title": "Köklü Sayılar", "branchId": "mat" },
     { "id": "ozdeslikler", "title": "Çarpanlara Ayırma ve Özdeşlikler", "branchId": "mat" },
+    { "id": "denklem-esitsizlik", "title": "Denklem ve Eşitsizlik", "branchId": "mat" },
     { "id": "oran-oranti", "title": "Oran ve Orantı", "branchId": "mat" },
     { "id": "problemler", "title": "Problemler", "branchId": "mat" },
     { "id": "sayisal-mantik", "title": "Sayısal Mantık", "branchId": "mat" },
@@ -36,6 +37,35 @@
       "title": "Genel özdeşlik soruları",
       "file": "packs/ozdeslik-genel.json",
       "count": 20,
+      "version": 1
+    },
+    {
+      "id": "denklem-esitsizlik-temel",
+      "topicId": "denklem-esitsizlik",
+      "topic": "Denklem ve Eşitsizlik",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {
+          "subtopicId": "denklem-birinci",
+          "subtopic": "Birinci dereceden denklemler"
+        },
+        {
+          "subtopicId": "denklem-sistemi",
+          "subtopic": "İki bilinmeyenli denklemler"
+        },
+        {
+          "subtopicId": "esitsizlik-cozme",
+          "subtopic": "Eşitsizlik çözme"
+        },
+        {
+          "subtopicId": "esitsizlik-siralama",
+          "subtopic": "Aralık ve sıralama"
+        }
+      ],
+      "title": "Denklem ve Eşitsizlik",
+      "file": "packs/denklem-esitsizlik-temel.json",
+      "count": 30,
       "version": 1
     },
     {

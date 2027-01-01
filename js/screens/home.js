@@ -3,7 +3,9 @@
 // Ders (Matematik / Geometri) ayrimi veriden gelir: uc ders eklenirse bu dosya degismez.
 
 import { el, fmtNet, dayKey, daysBetween } from '../ui.js';
-import { overview, dailyPlan, DAILY_MIXES, GROUP_LABELS } from '../scheduler.js';
+import {
+  overview, dailyPlan, setShortDay, DAILY_MIXES, GROUP_LABELS, SHORT_DAY,
+} from '../scheduler.js';
 import { listBranches, listExams, loadAllQuestions } from '../packs.js';
 import { listFormulaBranches, listFormulaSets } from '../formulas.js';
 import {
@@ -41,14 +43,35 @@ function mixPicker(data) {
     Object.keys(DAILY_MIXES).forEach((key, i) => {
       buttons[i].setAttribute('aria-pressed', key === mix ? 'true' : 'false');
     });
-    const plan = dailyPlan(mix, data.settings.dailyCount);
+    const later = data.dailyStarted && mix !== data.dailyMixToday;
+    const plan = dailyPlan(mix, later ? data.settings.dailyCount : data.dailyTarget);
     const text = ['mat', 'mantik', 'geo'].map((group) => `${plan[group]} ${GROUP_LABELS[group]}`).join(' · ');
-    note.textContent = data.dailyStarted && mix !== data.dailyMixToday ? `Yarından itibaren: ${text}` : text;
+    note.textContent = later ? `Yarından itibaren: ${text}` : text;
   }
 
   sync();
   return el('div', { class: 'mix' },
     el('div', { class: 'mix-row', role: 'group', 'aria-label': 'Günlük rutinin ağırlığı' }, buttons), note);
+}
+
+/**
+ * Vakit olmayan gun icin: tek dokunusla 5 soruluk set acilir. Sete baslandiktan sonra
+ * cikmaz - yarim kalan rutin zaten kaldigi yerden devam ediyor.
+ */
+function shortDayButton(ctx, data) {
+  if (data.total === 0 || data.dailyDone > 0 || data.settings.dailyCount <= SHORT_DAY) return null;
+  return el('button', {
+    class: 'btn short-day',
+    type: 'button',
+    on: {
+      click: () => {
+        setShortDay(!data.shortDay);
+        ctx.navigate(data.shortDay ? location.hash : '#/oturum/gunluk');
+      },
+    },
+  }, data.shortDay
+    ? `Normal güne dön: ${data.settings.dailyCount} soru`
+    : `Kısa gün: ${SHORT_DAY} soru`);
 }
 
 export async function render(ctx) {
@@ -96,8 +119,8 @@ export async function render(ctx) {
       el('div', { class: 'hero-main' },
         el('div', { class: 'big' }, `${dailyDone} / ${data.dailyTotal}`),
         el('div', { class: 'small muted' }, dailyFinished
-          ? `Bugünkü rutin tamam, ${data.dailyCorrect} doğru`
-          : 'bugünkü soru')
+          ? `${data.shortDay ? 'Kısa gün' : 'Bugünkü rutin'} tamam, ${data.dailyCorrect} doğru`
+          : data.shortDay ? 'kısa gün' : 'bugünkü soru')
       ),
       el('div', { class: 'progressbar' }, el('i', { style: `width:${dailyPercent}%` })),
       mixPicker(data),
@@ -106,7 +129,8 @@ export async function render(ctx) {
         type: 'button',
         disabled: data.total === 0,
         on: { click: () => ctx.navigate('#/oturum/gunluk') },
-      }, dailyFinished ? 'Günlük rutini tekrar aç' : dailyDone > 0 ? 'Devam et' : 'Günlük rutine başla')
+      }, dailyFinished ? 'Günlük rutini tekrar aç' : dailyDone > 0 ? 'Devam et' : data.shortDay ? 'Kısa güne başla' : 'Günlük rutine başla'),
+      shortDayButton(ctx, data)
     )
   );
 

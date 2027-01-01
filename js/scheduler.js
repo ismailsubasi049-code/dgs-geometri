@@ -176,6 +176,22 @@ export const DAILY_MIXES = {
 export const GROUP_LABELS = { mat: 'matematik', mantik: 'mantık', geo: 'geometri' };
 const REPEAT_SHARE = 0.5;
 
+/** "Kisa gun": vakit yokken cozulen kucuk set. Once tekrarlar gelir ki birikmesinler. */
+export const SHORT_DAY = 5;
+
+/** Bugun kisa gun mu? Secim gunluk kayitta durur, ertesi gun kendiliginden kalkar. */
+function isShortDay(record, settings) {
+  return Boolean(record && record.short) && settings.dailyCount > SHORT_DAY;
+}
+
+/** Kisa gunu acar ya da kapatir. Bugunun setine baslandiysa dokunmaz; false doner. */
+export function setShortDay(on) {
+  const record = store.getDaily(dayKey());
+  if (record && record.done > 0) return false;
+  store.setDaily(dayKey(), { ids: [], short: Boolean(on) });
+  return true;
+}
+
 function mixKey(value) {
   return Object.hasOwn(DAILY_MIXES, value) ? value : 'mat';
 }
@@ -244,9 +260,10 @@ export async function buildDaily() {
   const all = await loadAllQuestions();
   const today = dayKey();
   const settings = store.getSettings();
-  const target = settings.dailyCount;
   const mix = mixKey(settings.dailyMix);
   const record = store.getDaily(today);
+  const short = isShortDay(record, settings);
+  const target = short ? SHORT_DAY : settings.dailyCount;
 
   // Bugunun seti zaten belirlenmisse ona sadik kal.
   if (record && Array.isArray(record.ids) && record.ids.length > 0
@@ -283,7 +300,8 @@ export async function buildDaily() {
     const { due, fresh } = pools[group];
     let left = plan[group];
     // Tek sayili payda yarim soru gunden gune degisen yuvarlamayla dagitilir.
-    const cap = Math.min(left, Math.floor(left * (repeat[group] ?? REPEAT_SHARE) + rand()));
+    const share = short ? 1 : repeat[group] ?? REPEAT_SHARE;
+    const cap = Math.min(left, Math.floor(left * share + rand()));
     left -= take(due, cap, repeats);
     left -= take(fresh, left, news);
     take(due, left, repeats);
@@ -428,9 +446,9 @@ export async function overview() {
   const dueCount = all.filter((q) => store.isDue(q.id, today)).length;
   // Bugunun setine baslandiysa onun boyu ve karisimi; ayar gun ortasinda degisse de tutar.
   const dailyStarted = Boolean(record) && record.done > 0 && record.ids.length > 0;
-  const dailyTotal = dailyStarted
-    ? record.ids.length
-    : Math.min(settings.dailyCount, all.length);
+  const shortDay = isShortDay(record, settings);
+  const dailyTarget = shortDay ? SHORT_DAY : settings.dailyCount;
+  const dailyTotal = dailyStarted ? record.ids.length : Math.min(dailyTarget, all.length);
 
   return {
     total: all.length,
@@ -441,6 +459,8 @@ export async function overview() {
     dailyDone: record ? record.done : 0,
     dailyCorrect: record ? record.correct : 0,
     dailyTotal,
+    dailyTarget,
+    shortDay,
     dailyStarted,
     dailyMix: mixKey(settings.dailyMix),
     dailyMixToday: dailyStarted ? record.mix || null : null,

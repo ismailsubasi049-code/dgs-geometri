@@ -1,0 +1,197 @@
+{
+  "topicId": "denklem-esitsizlik",
+  "title": "Denklem ve Eşitsizlik",
+  "lesson": {
+    "minutes": 12,
+    "intro": "Bu konudan sınavda 2–3 soru gelir; problemlerin çoğu da sonunda bir denkleme dönüşür. Dört bölüm var. Her bölümü oku, örneği **önce kendin** çöz, sonra altındaki sorulara geç.",
+    "sections": [
+      {
+        "subtopicId": "denklem-birinci",
+        "title": "Denklem bir terazidir",
+        "figure": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><line x1='70' y1='44' x2='250' y2='44' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><line x1='160' y1='44' x2='160' y2='146' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><line x1='130' y1='146' x2='190' y2='146' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='160' cy='44' r='5' fill='currentColor'/><line x1='70' y1='44' x2='22' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='70' y1='44' x2='118' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><path d='M 16 112 L 124 112 Q 112 128 70 128 Q 28 128 16 112 Z' stroke='currentColor' stroke-width='2' fill='#0284c7' fill-opacity='0.13'/><text x='70' y='105' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='middle' font-weight='700'>3x + 5</text><line x1='250' y1='44' x2='202' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><line x1='250' y1='44' x2='298' y2='112' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><path d='M 196 112 L 304 112 Q 292 128 250 128 Q 208 128 196 112 Z' stroke='currentColor' stroke-width='2' fill='#0284c7' fill-opacity='0.13'/><text x='250' y='105' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='middle' font-weight='700'>20</text><text x='160' y='28' font-family='system-ui, sans-serif' font-size='20' fill='currentColor' text-anchor='middle'>=</text><text x='70' y='150' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='middle'>− 5</text><text x='250' y='150' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='middle'>− 5</text><text x='160' y='172' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>3x = 15</text><text x='160' y='193' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='middle' font-weight='700'>x = 5</text></svg>",
+        "body": "Eşittir işareti, iki kefenin dengede olduğunu söyler. Denge bozulmasın diye bir kefeye ne yaparsan **öbürüne de** aynısını yaparsın: eklersin, çıkarırsın, çarparsın, sıfırdan farklı bir sayıya bölersin.\n\n\"Karşıya geçince işaret değişir\" kuralı buradan gelir. Aslında bir şey karşıya geçmez; iki taraftan da 5 çıkarılır.\n\n**İş sırası:**\n1. Payda varsa EKOK ile çarp, paydadan kurtul.\n2. Parantezleri aç. Baştaki eksi **bütün** terimlere dağılır.\n3. x'leri bir yana, sayıları öbür yana topla.\n4. x'in önündeki sayıya böl.\n5. Bulduğunu ilk eşitlikte dene.",
+        "example": {
+          "stem": "(2x − 1)/3 − (x − 2)/2 = 2 eşitliğini sağlayan x kaçtır?",
+          "solution": "Paydaların EKOK'u 6. Her terim 6 ile çarpılır:\n2 · (2x − 1) − 3 · (x − 2) = 12\n4x − 2 − 3x + 6 = 12\nx + 4 = 12\nx = **8**\n\nKontrol: 15/3 − 6/2 = 5 − 3 = 2\n\nNot: En sık iki hata: sağdaki 2'yi 6 ile çarpmayı unutmak ve −3 · (−2) çarpımını −6 yazmak."
+        }
+      },
+      {
+        "subtopicId": "denklem-sistemi",
+        "title": "İki bilinmeyen: birini yok et",
+        "figure": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><text x='150' y='28' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='end'>2x + 3y = 16</text><text x='150' y='56' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='end'>9x − 3y = 6</text><text x='172' y='56' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>← 3x − y = 2, üç katı</text><line x1='44' y1='68' x2='156' y2='68' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='150' y='92' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='end' font-weight='700'>11x = 22</text><text x='172' y='92' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>3y ile −3y gitti</text><text x='160' y='126' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>x = 2   →   4 + 3y = 16   →   y = 4</text></svg>",
+        "body": "İki bilinmeyen varsa iki eşitlik gerekir. Amaç, toplayınca ya da çıkarınca harflerden birinin **gitmesidir**.\n\nŞekilde 3y ile −y var. İkinci eşitlik 3 ile çarpılınca −3y olur ve toplamada y'ler birbirini götürür. Geriye tek bilinmeyen kalır.\n\n**Sınav kısa yolu:** Çözmeye başlamadan soruya bak. x + y ya da x + y + z soruluyorsa eşitlikleri doğrudan toplamayı dene. Çoğu zaman tek tek bulmaya gerek kalmaz.",
+        "example": {
+          "stem": "5a + 2b = 31 ve 2a + 5b = 25 olduğuna göre a + b kaçtır?",
+          "solution": "Katsayılar yer değiştirmiş, istenen de toplam. Taraf tarafa toplanır:\n7a + 7b = 56\na + b = **8**\n\nNot: a ve b'yi ayrı ayrı bulmaya çalışsaydın (a = 5, b = 3) sonuç aynı çıkardı ama daha uzun sürerdi."
+        }
+      },
+      {
+        "subtopicId": "esitsizlik-cozme",
+        "title": "Eşitsizlik: eksiyle çarpınca yön döner",
+        "figure": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><line x1='18' y1='84' x2='302' y2='84' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='295,79 302,84 295,89' stroke='currentColor' stroke-width='2' fill='none'/><line x1='35' y1='79' x2='35' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='35' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−5</text><line x1='110' y1='79' x2='110' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='110' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−2</text><line x1='160' y1='79' x2='160' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='160' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>0</text><line x1='210' y1='79' x2='210' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='210' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>2</text><line x1='285' y1='79' x2='285' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='285' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>5</text><circle cx='35' cy='84' r='5' fill='#0284c7'/><circle cx='110' cy='84' r='5' fill='#0284c7'/><circle cx='210' cy='84' r='5' fill='currentColor'/><circle cx='285' cy='84' r='5' fill='currentColor'/><path d='M 210 76 Q 160.0 42 110 76' stroke='#0284c7' stroke-width='2' fill='none'/><path d='M 285 76 Q 160.0 -8 35 76' stroke='#0284c7' stroke-width='2' fill='none'/><text x='160' y='20' font-family='system-ui, sans-serif' font-size='13' fill='#0284c7' text-anchor='middle'>−1 ile çarp: sıfıra göre ayna</text><text x='247.5' y='138' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>2 &lt; 5</text><text x='72.5' y='138' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='middle' font-weight='700'>−5 &lt; −2</text></svg>",
+        "body": "Eşitsizlik, denklem gibi çözülür. Tek farkı şudur: iki tarafı **negatif** bir sayıyla çarparsan ya da bölersen yön ters döner.\n\nNedeni şekilde görünüyor. −1 ile çarpmak, sayıları sıfıra göre aynada görmektir. Sağda daha uzakta duran 5, solda da daha uzağa düşer; yani daha küçük olur: 2 < 5 iken −2 > −5.\n\nToplama ve çıkarmada yön **değişmez**; sayılar yalnız kayar.\n\n**Uçlara dikkat:** ≤ varsa uç dahildir (dolu nokta), < varsa dahil değildir (boş nokta). \"En büyük tam sayı\" sorularında fark buradan doğar.",
+        "example": {
+          "stem": "−3 < 5 − 2x ≤ 9 eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+          "figure": "<svg viewBox='0 0 320 78' xmlns='http://www.w3.org/2000/svg'><line x1='18' y1='46' x2='302' y2='46' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='295,41 302,46 295,51' stroke='currentColor' stroke-width='2' fill='none'/><line x1='32.0' y1='41' x2='32.0' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='32.0' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−4</text><line x1='60.4' y1='41' x2='60.4' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='60.4' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−3</text><line x1='88.9' y1='41' x2='88.9' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='88.9' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−2</text><line x1='117.3' y1='41' x2='117.3' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='117.3' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−1</text><line x1='145.8' y1='41' x2='145.8' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='145.8' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>0</text><line x1='174.2' y1='41' x2='174.2' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='174.2' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1</text><line x1='202.7' y1='41' x2='202.7' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='202.7' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>2</text><line x1='231.1' y1='41' x2='231.1' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='231.1' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>3</text><line x1='259.6' y1='41' x2='259.6' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='259.6' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>4</text><line x1='288.0' y1='41' x2='288.0' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='288.0' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>5</text><line x1='88.9' y1='46' x2='259.6' y2='46' stroke='#0284c7' stroke-width='5' stroke-linecap='round'/><circle cx='88.9' cy='46' r='6' stroke='#0284c7' stroke-width='2.5' fill='#0284c7'/><circle cx='259.6' cy='46' r='6' stroke='#0284c7' stroke-width='2.5' fill='#ffffff'/><text x='160' y='20' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='middle'>−2 ≤ x &lt; 4</text></svg>",
+          "solution": "Her taraftan 5 çıkarılır:\n−8 < −2x ≤ 4\n\n−2'ye bölünür, yönler döner:\n4 > x ≥ −2\n\nTam sayılar: −2, −1, 0, 1, 2, 3 → **6** tane\n\nNot: 4 dahil değildir, çünkü o uçta eşitlik yoktur. Uçları x = 4 ve x = −2 için ilk eşitsizlikte dene: −3 < −3 yanlış, 9 ≤ 9 doğru."
+        }
+      },
+      {
+        "subtopicId": "esitsizlik-siralama",
+        "title": "Aralık ve sıralama: sayı ver, bölgeye bak",
+        "figure": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><line x1='18' y1='52' x2='302' y2='52' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='295,47 302,52 295,57' stroke='currentColor' stroke-width='2' fill='none'/><line x1='90' y1='47' x2='90' y2='57' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='90' y='74' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−1</text><line x1='160' y1='47' x2='160' y2='57' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='160' y='74' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>0</text><line x1='230' y1='47' x2='230' y2='57' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='230' y='74' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1</text><text x='54' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = −2</text><text x='125' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = −1/2</text><text x='195' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = 1/2</text><text x='268' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = 2</text><text x='54' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='54' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='54' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='125' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='125' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='125' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='195' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='195' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='195' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='268' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='268' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='268' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='160' y='145' font-family='system-ui, sans-serif' font-size='11' fill='currentColor' text-anchor='middle'>her sütunda yukarıdan aşağı: küçükten büyüğe</text></svg>",
+        "body": "**Sıralama soruları.** Bir sayının karesiyle ve tersiyle ilişkisi, hangi bölgede olduğuna bağlıdır. Şekildeki dört bölge için birer sayı denemek yeter: −2, −1/2, 1/2, 2.\n\nÖrneğin x² < x yazıyorsa x, 0 ile 1 arasındadır. Bunu ezberlemene gerek yok; dört sayıyı dene, yalnız 1/2 sağlar.\n\n**Aralıkla işlem.** İki aralık taraf tarafa **toplanabilir**, ama çıkarılmaz. x − y gerekiyorsa önce −y'nin aralığını bul (yön döner), sonra topla.\n\n**Kare alma.** Aralık sıfırı içeriyorsa x²'nin en küçük değeri 0'dır.",
+        "example": {
+          "stem": "a ve b gerçel sayıları için −2 < a < 3 ve 1 < b < 5 olduğuna göre 2a − b ifadesinin alabileceği en büyük tam sayı değeri kaçtır?",
+          "solution": "−4 < 2a < 6\n1 < b < 5 → −5 < −b < −1\n\nToplanır:\n−9 < 2a − b < 5\n\nEn büyük tam sayı: **4**\n\nNot: 6 − 5 = 1 yazmak sık yapılan hatadır. İfadeyi büyütmek için a'yı büyük, b'yi küçük almak gerekir."
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "denklem-birinci",
+      "subtopicId": "denklem-birinci",
+      "title": "Birinci dereceden denklemler",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "ax + b = 0 → x = −b/a   (a ≠ 0)"
+        },
+        {
+          "formula": "Payda varsa: bütün terimleri paydaların EKOK'u ile çarp",
+          "note": "Sağ taraftaki tek başına duran sayı da çarpılır"
+        },
+        {
+          "formula": "−k · (x − m) = −kx + km",
+          "note": "Eksi, parantezdeki iki terime de dağılır"
+        },
+        {
+          "formula": "Her x için doğru (sonsuz çözüm): ax + b = cx + d ⇔ a = c ve b = d"
+        },
+        {
+          "formula": "Çözüm yok: a = c ve b ≠ d",
+          "note": "x'ler gider, geriye 3 = 8 gibi yanlış bir eşitlik kalır"
+        },
+        {
+          "formula": "a/b = c/d → a · d = b · c   (b, d ≠ 0)"
+        }
+      ],
+      "tips": [
+        "Bulduğun x'i ilk denklemde dene; 5 saniye sürer, işaret hatasını yakalar.",
+        "İç içe kesirlerde payda eşitleme; dıştan içe \"kaça bölersem?\" diye sorarak ilerle.",
+        "Paydayı sıfır yapan değer çözüm olamaz."
+      ]
+    },
+    {
+      "id": "denklem-sistemi",
+      "subtopicId": "denklem-sistemi",
+      "title": "İki bilinmeyenli denklemler",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "Yok etme: katsayıları zıt yap, taraf tarafa topla"
+        },
+        {
+          "formula": "Yerine koyma: x = … yaz, öbür eşitliğe koy",
+          "note": "Harflerden birinin katsayısı 1 ise en kısa yol"
+        },
+        {
+          "formula": "x + y = a,  y + z = b,  x + z = c → x + y + z = (a + b + c) / 2"
+        },
+        {
+          "formula": "ax + by = m,  bx + ay = n → x + y = (m + n) / (a + b)",
+          "note": "Katsayılar yer değiştirmişse topla   (a + b ≠ 0)"
+        },
+        {
+          "formula": "Eşit oranlar: her birine k de, harfleri k ile yaz"
+        },
+        {
+          "formula": "A² + |B| = 0 → A = 0 ve B = 0",
+          "note": "Negatif olamayan iki ifadenin toplamı 0 ise ikisi de 0'dır"
+        }
+      ],
+      "tips": [
+        "Önce neyin sorulduğuna bak: x + y isteniyorsa x ile y'yi ayrı ayrı bulma.",
+        "Bilinmeyenler paydadaysa 1/x ve 1/y'yi birer harf gibi düşün.",
+        "k, x ya da y bulunca durma; soru çoğu zaman bir adım daha ister."
+      ]
+    },
+    {
+      "id": "esitsizlik-cozme",
+      "subtopicId": "esitsizlik-cozme",
+      "title": "Eşitsizlik çözme",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "a < b → a + c < b + c",
+          "note": "Toplama ve çıkarmada yön değişmez"
+        },
+        {
+          "formula": "c > 0 ise  a < b → a · c < b · c"
+        },
+        {
+          "formula": "c < 0 ise  a < b → a · c > b · c",
+          "note": "Negatifle çarpınca ya da bölünce yön ters döner; sıfıra göre ayna",
+          "figure": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><line x1='18' y1='84' x2='302' y2='84' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='295,79 302,84 295,89' stroke='currentColor' stroke-width='2' fill='none'/><line x1='35' y1='79' x2='35' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='35' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−5</text><line x1='110' y1='79' x2='110' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='110' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−2</text><line x1='160' y1='79' x2='160' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='160' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>0</text><line x1='210' y1='79' x2='210' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='210' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>2</text><line x1='285' y1='79' x2='285' y2='89' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='285' y='106' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>5</text><circle cx='35' cy='84' r='5' fill='#0284c7'/><circle cx='110' cy='84' r='5' fill='#0284c7'/><circle cx='210' cy='84' r='5' fill='currentColor'/><circle cx='285' cy='84' r='5' fill='currentColor'/><path d='M 210 76 Q 160.0 42 110 76' stroke='#0284c7' stroke-width='2' fill='none'/><path d='M 285 76 Q 160.0 -8 35 76' stroke='#0284c7' stroke-width='2' fill='none'/><text x='160' y='20' font-family='system-ui, sans-serif' font-size='13' fill='#0284c7' text-anchor='middle'>−1 ile çarp: sıfıra göre ayna</text><text x='247.5' y='138' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle'>2 &lt; 5</text><text x='72.5' y='138' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='middle' font-weight='700'>−5 &lt; −2</text></svg>"
+        },
+        {
+          "formula": "A < B ≤ C → önce A < B, sonra B ≤ C çöz, ortak aralığı al"
+        },
+        {
+          "formula": "≤ : uç dahil,   < : uç dahil değil",
+          "note": "Dolu nokta dahil, boş nokta dahil değil",
+          "figure": "<svg viewBox='0 0 320 78' xmlns='http://www.w3.org/2000/svg'><line x1='18' y1='46' x2='302' y2='46' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='295,41 302,46 295,51' stroke='currentColor' stroke-width='2' fill='none'/><line x1='32.0' y1='41' x2='32.0' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='32.0' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−3</text><line x1='57.6' y1='41' x2='57.6' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='57.6' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−2</text><line x1='83.2' y1='41' x2='83.2' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='83.2' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−1</text><line x1='108.8' y1='41' x2='108.8' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='108.8' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>0</text><line x1='134.4' y1='41' x2='134.4' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='134.4' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1</text><line x1='160.0' y1='41' x2='160.0' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='160.0' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>2</text><line x1='185.6' y1='41' x2='185.6' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='185.6' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>3</text><line x1='211.2' y1='41' x2='211.2' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='211.2' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>4</text><line x1='236.8' y1='41' x2='236.8' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='236.8' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>5</text><line x1='262.4' y1='41' x2='262.4' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='262.4' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>6</text><line x1='288.0' y1='41' x2='288.0' y2='51' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='288.0' y='68' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>7</text><line x1='83.2' y1='46' x2='236.8' y2='46' stroke='#0284c7' stroke-width='5' stroke-linecap='round'/><circle cx='83.2' cy='46' r='6' stroke='#0284c7' stroke-width='2.5' fill='#0284c7'/><circle cx='236.8' cy='46' r='6' stroke='#0284c7' stroke-width='2.5' fill='#ffffff'/><text x='160' y='20' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='middle'>−1 ≤ x &lt; 5</text></svg>"
+        },
+        {
+          "formula": "m, n tam sayı ise  m ≤ x < n aralığında n − m tam sayı vardır",
+          "note": "İki uç da dahilse n − m + 1, ikisi de dahil değilse n − m − 1"
+        }
+      ],
+      "tips": [
+        "Aralıktan bir sayı seçip ilk eşitsizlikte dene; yön hatası hemen görünür.",
+        "x < 5 için en büyük tam sayı 4, x ≤ 5 için 5'tir.",
+        "x'in işaretini bilmeden eşitsizliği x ile çarpma ya da bölme."
+      ]
+    },
+    {
+      "id": "esitsizlik-siralama",
+      "subtopicId": "esitsizlik-siralama",
+      "title": "Aralık ve sıralama",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "a < x < b  ve  c < y < d → a + c < x + y < b + d",
+          "note": "Taraf tarafa toplanır, çıkarılmaz"
+        },
+        {
+          "formula": "x − y için: −d < −y < −c yaz, sonra topla"
+        },
+        {
+          "formula": "x · y için: dört uç çarpımı hesapla, en küçük ve en büyüğü al"
+        },
+        {
+          "formula": "x² için: aralık 0'ı içeriyorsa en küçük değer 0",
+          "note": "En büyük değer sıfıra en uzak uçtan gelir"
+        },
+        {
+          "formula": "0 < x < 1 → x² < x < 1/x,    x > 1 → 1/x < x < x²",
+          "figure": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><line x1='18' y1='52' x2='302' y2='52' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='295,47 302,52 295,57' stroke='currentColor' stroke-width='2' fill='none'/><line x1='90' y1='47' x2='90' y2='57' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='90' y='74' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>−1</text><line x1='160' y1='47' x2='160' y2='57' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='160' y='74' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>0</text><line x1='230' y1='47' x2='230' y2='57' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><text x='230' y='74' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1</text><text x='54' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = −2</text><text x='125' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = −1/2</text><text x='195' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = 1/2</text><text x='268' y='30' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>x = 2</text><text x='54' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='54' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='54' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='125' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='125' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='125' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='195' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='195' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='195' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='268' y='94' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>1/x</text><text x='268' y='110' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x</text><text x='268' y='126' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>x²</text><text x='160' y='145' font-family='system-ui, sans-serif' font-size='11' fill='currentColor' text-anchor='middle'>her sütunda yukarıdan aşağı: küçükten büyüğe</text></svg>"
+        },
+        {
+          "formula": "Aynı işaretli a < b → 1/a > 1/b",
+          "note": "İşaretler zıtsa yön dönmez; negatif olan küçük kalır"
+        },
+        {
+          "formula": "Üslü sıralama: üsleri ya da tabanları eşitle",
+          "note": "Tabanlar 1'den büyükse: aynı üste büyük taban, aynı tabanda büyük üs büyüktür"
+        }
+      ],
+      "tips": [
+        "Dört deneme sayısı çoğu soruyu bitirir: −2, −1/2, 1/2, 2.",
+        "Denediğin sayının verilen bütün koşulları sağladığını kontrol et.",
+        "\"Her zaman doğru\" sorusunda bir öncülü elemek için tek karşı örnek yeter."
+      ]
+    }
+  ]
+}

@@ -2754,6 +2754,18 @@ henüz sınanmadı.
 - `asal-sayilar` kartına faktöriyel için iki madde eklendi.
 - `sw.js` VERSION **v75 → v76**.
 
+### v77: Denklem ve Eşitsizlik, "Önce oku", kısa gün
+
+- **Yeni konu** `denklem-esitsizlik`: 30 soruluk `denklem-esitsizlik-temel` (4 alt konu), 4 formül kartı.
+  30/30 cevap çözümden bağımsız hesapla doğrulandı.
+- **"Önce oku"** (`js/screens/lesson.js`, rota `#/oku/{ders}/{konu}`): kısa konu anlatımı. İçerik formül
+  dosyasındaki isteğe bağlı `lesson` alanında: `{ minutes, intro, sections[{ subtopicId, title, figure,
+  body, example{ stem, figure, solution } }] }`. Yeni ders için alanı yaz + `formuller/index.json`
+  kaydına `"lesson": true` ekle; konu ekranında satır kendiliğinden çıkar.
+- **Kısa gün** (`scheduler.js` → `SHORT_DAY`, `setShortDay`): günlük kayıtta `short: true`. 5 soru, önce
+  tekrarlar; seriyi sürdürür, ertesi gün kalkar. Sete başlandıktan sonra düğme çıkmaz.
+- `sw.js` VERSION **v76 → v77** (`lesson.js` kabuk listesine eklendi).
+
 ## Çalışma kuralları
 
 - Plan modunda başla.

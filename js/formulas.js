@@ -19,6 +19,8 @@ let indexPromise = null;
 const setPromises = new Map();
 const cardsBySubtopic = new Map();
 const cardsByAlias = new Map();
+/** topicId -> "Once oku" anlatimi; set dosyasinin lesson alani (istege bagli). */
+const lessons = new Map();
 
 async function fetchJson(url) {
   const response = await fetch(url, { cache: 'no-cache' });
@@ -67,6 +69,10 @@ export function loadFormulaSet(entry) {
         topicId: c.topicId || data.topicId || entry.topicId,
         topicTitle: data.title || entry.title,
       }));
+
+      if (data.lesson && Array.isArray(data.lesson.sections) && data.lesson.sections.length > 0) {
+        lessons.set(key, { ...data.lesson, title: data.title || entry.title });
+      }
 
       for (const card of cards) {
         if (card.subtopicId) cardsBySubtopic.set(card.subtopicId, card);
@@ -132,6 +138,15 @@ export async function listFormulaBranches() {
 export async function listFormulaSets(branchId = null) {
   const { sets } = await loadFormulaIndex();
   return branchId ? sets.filter((set) => set.branchId === branchId) : sets;
+}
+
+/** Konunun "Once oku" anlatimi: { title, minutes, intro, sections[] } ya da null. */
+export async function loadLesson(topicId) {
+  const { sets } = await loadFormulaIndex();
+  const entry = sets.find((set) => set.topicId === topicId && set.lesson);
+  if (!entry) return null;
+  await loadFormulaSet(entry);
+  return lessons.get(topicId) || null;
 }
 
 /** Tek bir konunun kartlari - Formuller ekraninin alt sayfasi bunu kullanir. */

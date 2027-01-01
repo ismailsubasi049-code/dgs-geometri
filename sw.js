@@ -1,7 +1,7 @@
 // Service worker: uygulamayi ve soru paketlerini cache'e alir, internetsiz calismayi saglar.
 //
 // Guncelleme: bu sabiti artir. Eski cache silinir, sayfada "Yeni sürüm hazır" bandi cikar.
-const VERSION = 'v76';
+const VERSION = 'v77';
 const CACHE = `dgs-${VERSION}`;
 
 // Uygulama kabugu. Paketler ve formul setleri burada yok - onlar kendi index.json'larindan
@@ -29,6 +29,7 @@ const APP_SHELL = [
   './js/screens/result.js',
   './js/screens/topics.js',
   './js/screens/formulas.js',
+  './js/screens/lesson.js',
   './js/screens/stats.js',
   './js/screens/exam.js',
   './js/screens/exams.js',
