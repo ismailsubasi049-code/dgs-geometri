@@ -18,6 +18,7 @@ function exampleBox(example) {
   if (!example || !example.stem) return null;
   return el('div', { class: 'lesson-example' },
     el('div', { class: 'label' }, 'Örnek'),
+    figureBox(example.stemFigure, 'Örnek sorunun şekli'),
     el('div', { class: 'lesson-text', html: richText(example.stem) }),
     el('details', { class: 'example-item' },
       el('summary', null, 'Çözümü göster'),

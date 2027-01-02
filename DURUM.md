@@ -2789,6 +2789,14 @@ henüz sınanmadı.
 - Yeni paket `ebob-ekok-temel` (16 soru, 4 alt konu); cevaplar bağımsız hesapla doğrulandı.
 - `sw.js` VERSION **v79 → v80**.
 
+### v81: Üçgenler için "Önce oku"
+
+- `ucgenler.json` → `lesson`: 10 bölüm (9 alt konu + karma), her bölümde şekil ve şekilli örnek.
+  Şekiller koordinattan çizildi, örnek sonuçları aynı koordinatlarla doğrulandı.
+- `lesson.js`: örneğe isteğe bağlı `stemFigure` (soru kökünün şekli; çözüm kapalıyken de görünür).
+- Diğer geometri konularında henüz `lesson` yok.
+- `sw.js` VERSION **v80 → v81**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.
