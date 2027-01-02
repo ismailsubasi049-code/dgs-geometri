@@ -1,6 +1,52 @@
 {
   "topicId": "koklu",
   "title": "Köklü Sayılar",
+  "lesson": {
+    "minutes": 12,
+    "intro": "Köklü sayılardan genelde 1 soru gelir, mutlak değer ve özdeşlikle karışık gelir. Ezberden çok iki alışkanlık ister: **dışarı çıkar** ve **bulduğunu kontrol et**.",
+    "sections": [
+      {
+        "subtopicId": "koklu-tanim",
+        "title": "Karekök negatif olmaz",
+        "figure": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg'><rect x='40' y='24' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='40' y='52' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='40' y='80' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='68' y='24' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='68' y='52' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='68' y='80' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='96' y='24' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='96' y='52' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><rect x='96' y='80' width='28' height='28' rx='3' stroke='#0284c7' stroke-width='1.2' fill='#0284c7' fill-opacity='0.14'/><text x='82' y='128' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='700'>kenar = √9 = 3</text><text x='150' y='52' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='start'>Alan 9 ise kenar kaç?</text><text x='150' y='78' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='start'>Kenar uzunluktur:</text><text x='150' y='98' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='start' font-weight='700'>3 olur, −3 olmaz</text></svg>",
+        "body": "√9, alanı 9 olan karenin kenarıdır: 3. Karekökün sonucu hiçbir zaman negatif değildir. Buradan iki kural çıkar:\n\n**√(x²) = |x|**, x değil. x negatifse kök −x olarak çıkar.\n**√ içi negatif olamaz.** √(2x − 8) ve √(8 − 2x) aynı ifadede varsa ikisinin de içi 0'dır, x = 4.\n\n**Denklemde** kökü yalnız bırak, iki tarafın karesini al. Kare almak **sahte kök** üretebilir; bulduğunu ilk denklemde dene.\n\n**√x ile x birlikteyse** √x = t de. t negatif olamaz.\n\nKüpkökte böyle bir sınır yoktur: ∛(−27) = −3.",
+        "example": {
+          "stem": "√(x + 7) = x − 5 denklemini sağlayan x kaçtır?",
+          "solution": "Kareler alınır:\nx + 7 = x² − 10x + 25\nx² − 11x + 18 = 0\n(x − 9)(x − 2) = 0 → x = 9 ya da x = 2\n\nDenenir:\nx = 9: √16 = 4 ve 9 − 5 = 4, doğru\nx = 2: √9 = 3 ama 2 − 5 = −3, yanlış\n\nx = **9**\n\nNot: 2 sahte köktür. Sağ taraf negatif çıkıyorsa o değeri hemen at."
+        }
+      },
+      {
+        "subtopicId": "koklu-kurallar",
+        "title": "Kare olanı dışarı çıkar",
+        "figure": "<svg viewBox='0 0 320 130' xmlns='http://www.w3.org/2000/svg'><text x='160' y='28' font-family='system-ui, sans-serif' font-size='18' fill='currentColor' text-anchor='middle'>√50 = √(25 · 2)</text><line x1='138' y1='36' x2='112' y2='62' stroke='#0284c7' stroke-width='2' stroke-linecap='round'/><polyline points='114.1,52.8 112,62 121.2,59.9' stroke='#0284c7' stroke-width='2' fill='none'/><line x1='176' y1='36' x2='196' y2='62' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='187.2,58.7 196,62 195.1,52.6' stroke='currentColor' stroke-width='2' fill='none'/><text x='104' y='84' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='middle' font-weight='700'>√25 = 5</text><text x='104' y='102' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>dışarı çıkar</text><text x='208' y='84' font-family='system-ui, sans-serif' font-size='15' fill='currentColor' text-anchor='middle' font-weight='700'>√2</text><text x='208' y='102' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>içeride kalır</text><text x='160' y='124' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle' font-weight='700'>√50 = 5√2</text></svg>",
+        "body": "Kök içini, içinde **tam kare** olacak biçimde böl: 50 = 25 · 2. Tam kare dışarı çıkar.\n\n**Çarpma ve bölme** kök içinde yapılabilir: √2 · √8 = √16 = 4\n\n**Toplama yalnız kök içleri aynıysa** yapılır: 3√5 + 4√5 = 7√5. Farklı görünüyorsa önce dışarı çıkar; çoğu zaman aynı olurlar.\n\n**En sık hata:** √(9 + 16) = 3 + 4 değildir. Önce içi topla: √25 = 5.\n\n**Ondalıklar:** √0,16 = √(16/100) = 4/10\n\n**Üsle ilişki:** √a = a üssü 1/2. √(2⁴²) = 2²¹",
+        "example": {
+          "stem": "√75 + √27 − √48 işleminin sonucu kaçtır?",
+          "solution": "√75 = √(25 · 3) = 5√3\n√27 = √(9 · 3) = 3√3\n√48 = √(16 · 3) = 4√3\n\n5√3 + 3√3 − 4√3 = **4√3**\n\nNot: √(75 + 27 − 48) = √54 yazmak, toplamayı kök içine sokmaktır; olmaz."
+        }
+      },
+      {
+        "subtopicId": "koklu-paydayi-rasyonel",
+        "title": "Eşlenik: kökü yok eden çarpan",
+        "figure": "<svg viewBox='0 0 320 118' xmlns='http://www.w3.org/2000/svg'><text x='160' y='28' font-family='system-ui, sans-serif' font-size='18' fill='currentColor' text-anchor='middle'>(√5 − √3) · (√5 + √3)</text><line x1='160' y1='38' x2='160' y2='56' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='155.0,48.0 160,56 165.0,48.0' stroke='currentColor' stroke-width='2' fill='none'/><text x='160' y='76' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle'>(√5)² − (√3)² = 5 − 3</text><text x='160' y='106' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle' font-weight='700'>= 2, kök kalmadı</text></svg>",
+        "body": "(a − b)(a + b) = a² − b² özdeşliğinde kökler karelenir ve kaybolur. Paydada iki terim varsa **işareti ters olanıyla** (eşleniğiyle) çarp.\n\n**Tek terimli payda:** aynı kökle çarp. 20/√5 = 20√5/5 = 4√5\n\n**Kısa görme:** x − 4 = (√x − 2)(√x + 2). Kesirde bu ikili varsa çarpmaya gerek yok, sadeleşir.\n\n**√x + √y ve x − y verildiyse** x − y = (√x − √y)(√x + √y) yaz; farkı bulup topla.\n\n**Zincir toplam:** 1/(√2 + √3) = √3 − √2. Peş peşe yazınca aradakiler gider.",
+        "example": {
+          "stem": "6/(√7 − 1) − √7 işleminin sonucu kaçtır?",
+          "solution": "Pay ve payda eşlenikle çarpılır:\n6 · (√7 + 1) / (7 − 1) = 6 · (√7 + 1)/6 = √7 + 1\n\n√7 + 1 − √7 = **1**\n\nNot: Payda 7 − 1 = 6 olur; (√7 − 1)'i √7 ile çarpmak kökü yok etmez."
+        }
+      },
+      {
+        "subtopicId": "koklu-icice-siralama",
+        "title": "İç içe kök: toplam ve çarpım ara",
+        "figure": "<svg viewBox='0 0 320 132' xmlns='http://www.w3.org/2000/svg'><text x='160' y='28' font-family='system-ui, sans-serif' font-size='19' fill='currentColor' text-anchor='middle'>√(8 + 2√15)</text><line x1='140' y1='38' x2='112' y2='58' stroke='#0284c7' stroke-width='2' stroke-linecap='round'/><polyline points='115.6,49.3 112,58 121.4,57.4' stroke='#0284c7' stroke-width='2' fill='none'/><line x1='190' y1='38' x2='206' y2='58' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='197.1,54.9 206,58 204.9,48.6' stroke='currentColor' stroke-width='2' fill='none'/><text x='100' y='76' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='middle'>toplamı 8</text><text x='214' y='76' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>çarpımı 15</text><text x='160' y='98' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle' font-weight='700'>5 ve 3</text><text x='160' y='124' font-family='system-ui, sans-serif' font-size='18' fill='#0284c7' text-anchor='middle' font-weight='700'>√5 + √3</text></svg>",
+        "body": "**√(A + 2√B)** biçiminde toplamı A, çarpımı B olan iki sayı ara. 8 ve 15 için 5 ile 3. Sonuç √5 + √3.\n\nEksiliyse √(A − 2√B) = büyük kök − küçük kök. Sonuç pozitif olmalı.\n\n**Önünde 2 yoksa** yap: √(7 + 4√3) = √(7 + 2√12), çünkü 4√3 = 2 · √(4 · 3).\n\n**Sayılarla kapanıyorsa** en içten başla: √(5 + √16) = √9 = 3\n\n**Sıralamada** hepsini kök içine al ya da karelerini karşılaştır: 2√3 = √12, 3√2 = √18.",
+        "example": {
+          "stem": "√(11 − 2√30) ifadesinin eşiti nedir?",
+          "solution": "Toplamı 11, çarpımı 30 olan sayılar: 6 ve 5\n\nEksili olduğundan büyükten küçük çıkar:\n**√6 − √5**\n\nNot: √5 − √6 negatiftir, karekök negatif olamaz. Büyük olanı başa yaz."
+        }
+      }
+    ]
+  },
   "cards": [
     {
       "id": "koklu-tanim",

@@ -1,0 +1,299 @@
+{
+  "id": "ebob-ekok-temel",
+  "topicId": "ebob-ekok",
+  "topic": "EBOB - EKOK",
+  "subtopicId": "",
+  "subtopic": "",
+  "version": 1,
+  "blocks": [],
+  "questions": [
+    {
+      "id": "ebob-01",
+      "label": "EBOB bulma",
+      "subtopicId": "ebob-ekok-tanim",
+      "subtopic": "EBOB ve EKOK bulma",
+      "difficulty": 1,
+      "stem": "72 ve 108 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "asks": "İki sayının EBOB'u isteniyor.",
+      "choices": [
+        "4",
+        "9",
+        "12",
+        "18",
+        "36"
+      ],
+      "answer": 4,
+      "solution": "72 = 2³ · 3²\n108 = 2² · 3³\n\nEBOB'da yalnız **ortak** asallar, **küçük** üsleriyle alınır:\n2² · 3² = **36**\n\nNot: C şıkkındaki 12 ve D şıkkındaki 18 ortak bölendir ama en büyüğü değildir. 72/12 = 6 ve 108/12 = 9 hâlâ 3'e bölündüğü için devam etmek gerekir."
+    },
+    {
+      "id": "ebob-02",
+      "label": "Üç sayının EKOK'u",
+      "subtopicId": "ebob-ekok-tanim",
+      "subtopic": "EBOB ve EKOK bulma",
+      "difficulty": 1,
+      "stem": "18, 24 ve 30 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "asks": "Üç sayının EKOK'u isteniyor.",
+      "choices": [
+        "360",
+        "720",
+        "1080",
+        "2160",
+        "12960"
+      ],
+      "answer": 0,
+      "solution": "18 = 2 · 3²\n24 = 2³ · 3\n30 = 2 · 3 · 5\n\nEKOK'ta görülen **bütün** asallar, **büyük** üsleriyle alınır:\n2³ · 3² · 5 = **360**\n\nNot: E şıkkındaki 12960 üç sayının çarpımıdır; ortak çarpanlar tekrar tekrar sayılmıştır. B şıkkındaki 720 ortak kattır ama en küçüğü değildir."
+    },
+    {
+      "id": "ebob-03",
+      "label": "Üslü yazılmış sayılar",
+      "subtopicId": "ebob-ekok-tanim",
+      "subtopic": "EBOB ve EKOK bulma",
+      "difficulty": 2,
+      "stem": "A = 2³ · 3² · 5\nB = 2² · 3³ · 7\nolduğuna göre EKOK(A, B) / EBOB(A, B) oranı kaçtır?",
+      "asks": "EKOK'un EBOB'a oranı isteniyor.",
+      "choices": [
+        "36",
+        "70",
+        "105",
+        "210",
+        "7560"
+      ],
+      "answer": 3,
+      "solution": "EBOB = 2² · 3² = 36\nEKOK = 2³ · 3³ · 5 · 7\n\nOran: 2³⁻² · 3³⁻² · 5 · 7 = 2 · 3 · 35 = **210**\n\nNot: A şıkkındaki 36 EBOB'un, E şıkkındaki 7560 EKOK'un kendisidir. EKOK'u hesaplamadan, üsleri çıkararak bölmek daha hızlıdır."
+    },
+    {
+      "id": "ebob-04",
+      "label": "EKOK'tan sayı arama",
+      "subtopicId": "ebob-ekok-tanim",
+      "subtopic": "EBOB ve EKOK bulma",
+      "difficulty": 2,
+      "stem": "x bir pozitif tam sayı olmak üzere EKOK(12, x) = 60 eşitliğini sağlayan kaç farklı x değeri vardır?",
+      "asks": "x'in kaç farklı değer aldığı isteniyor.",
+      "choices": [
+        "3",
+        "6",
+        "8",
+        "12",
+        "15"
+      ],
+      "answer": 1,
+      "solution": "60 = 2² · 3 · 5 ve 12 = 2² · 3\n\n5 çarpanı 12'de yok; x'te **mutlaka** olmalı.\n2² ve 3 zaten 12'den geliyor; x'te bunlar olsa da olur, olmasa da:\nx = 5 · (12'nin bir böleni)\n\n12'nin 6 böleni var: 1, 2, 3, 4, 6, 12\nx: 5, 10, 15, 20, 30, 60 → **6** değer\n\nNot: D şıkkındaki 12, 60'ın bütün bölenleridir; örneğin x = 4 için EKOK 12 kalır, 60 olmaz."
+    },
+    {
+      "id": "ebob-05",
+      "label": "Çarpım bağıntısı",
+      "subtopicId": "ebob-ekok-baginti",
+      "subtopic": "EBOB - EKOK bağıntıları",
+      "difficulty": 1,
+      "stem": "İki doğal sayının EBOB'u 8, EKOK'u 120'dir. Bu sayılardan biri 24 olduğuna göre diğeri kaçtır?",
+      "asks": "Diğer sayı isteniyor.",
+      "choices": [
+        "40",
+        "64",
+        "96",
+        "120",
+        "360"
+      ],
+      "answer": 0,
+      "solution": "İki sayının çarpımı, EBOB ile EKOK'un çarpımına eşittir:\n24 · b = 8 · 120\n24 · b = 960\nb = **40**\n\nKontrol: EBOB(24, 40) = 8, EKOK(24, 40) = 120\n\nNot: Bu bağıntı yalnız **iki** sayı için geçerlidir. C şıkkındaki 96 ise 120 − 24'tür."
+    },
+    {
+      "id": "ebob-06",
+      "label": "Aralarında asal iki sayı",
+      "subtopicId": "ebob-ekok-baginti",
+      "subtopic": "EBOB - EKOK bağıntıları",
+      "difficulty": 2,
+      "stem": "a ve b aralarında asal iki doğal sayıdır.\n    EKOK(a, b) = 91\n    a + b = 20\nolduğuna göre bu iki sayının farkı (büyük − küçük) kaçtır?",
+      "asks": "Büyük sayı ile küçük sayının farkı isteniyor.",
+      "choices": [
+        "6",
+        "7",
+        "13",
+        "20",
+        "90"
+      ],
+      "answer": 0,
+      "solution": "Aralarında asal iki sayıda EKOK, sayıların **çarpımıdır**:\na · b = 91\n\n91 = 1 · 91 = 7 · 13\nToplamı 20 olan: 7 ve 13\n\nFark: 13 − 7 = **6**\n\nNot: B şıkkındaki 7 ve C şıkkındaki 13 sayıların kendisidir. E şıkkındaki 90 ise 1 ile 91 çiftinin farkıdır; onların toplamı 92'dir."
+    },
+    {
+      "id": "ebob-07",
+      "label": "EBOB ve toplam",
+      "subtopicId": "ebob-ekok-baginti",
+      "subtopic": "EBOB - EKOK bağıntıları",
+      "difficulty": 2,
+      "stem": "EBOB'ları 12, toplamları 84 olan kaç farklı (a, b) doğal sayı ikilisi vardır? (a < b)",
+      "asks": "İkili sayısı isteniyor.",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "solution": "İki sayı da 12'nin katıdır:\na = 12m, b = 12n ve m ile n aralarında asal\n\n12 · (m + n) = 84\nm + n = 7\n\nm < n olacak biçimde: (1, 6), (2, 5), (3, 4). Üçü de aralarında asaldır.\n\n**3** ikili vardır.\n\nNot: D şıkkındaki 6, (a, b) ile (b, a)'yı ayrı saymaktır; a < b verilmiştir. Toplam 8 çıksaydı (2, 6) ikilisi elenirdi; aralarında asal koşulunu kontrol et."
+    },
+    {
+      "id": "ebob-08",
+      "label": "Oran ve EKOK",
+      "subtopicId": "ebob-ekok-baginti",
+      "subtopic": "EBOB - EKOK bağıntıları",
+      "difficulty": 3,
+      "stem": "a ve b pozitif tam sayıları için\n    a / b = 3 / 5\n    EKOK(a, b) = 180\nolduğuna göre a + b toplamı kaçtır?",
+      "asks": "İki sayının toplamı isteniyor.",
+      "choices": [
+        "60",
+        "96",
+        "120",
+        "180",
+        "288"
+      ],
+      "answer": 1,
+      "solution": "3 ile 5 aralarında asal olduğundan a = 3k, b = 5k yazılır; burada k, sayıların EBOB'udur.\n\nEKOK = 3 · 5 · k = 15k\n15k = 180\nk = 12\n\na = 36, b = 60\na + b = **96**\n\nNot: A şıkkındaki 60 yalnız b'dir. k'yı bulunca 8k = 96 diye doğrudan da yazılabilir."
+    },
+    {
+      "id": "ebob-09",
+      "label": "Yeniden buluşma",
+      "subtopicId": "ebob-ekok-problem",
+      "subtopic": "EBOB - EKOK problemleri",
+      "difficulty": 1,
+      "stem": "Bir limana A gemisi 12 günde bir, B gemisi 18 günde bir uğramaktadır. İki gemi bugün limanda birlikte bulunduğuna göre en az kaç gün sonra yine aynı gün limanda olurlar?",
+      "asks": "Geçecek en az gün sayısı isteniyor.",
+      "choices": [
+        "6",
+        "30",
+        "36",
+        "72",
+        "216"
+      ],
+      "answer": 2,
+      "solution": "Geçen gün sayısı hem 12'nin hem 18'in katı olmalıdır; en küçüğü EKOK'tur:\n12 = 2² · 3\n18 = 2 · 3²\nEKOK = 2² · 3² = **36** gün\n\nNot: A şıkkındaki 6 EBOB'dur; 6 gün sonra iki gemi de limanda olmaz. Sonuç, verilen sayılardan **büyük** çıkacaksa EKOK aranıyor demektir."
+    },
+    {
+      "id": "ebob-10",
+      "label": "Çevreye ağaç dikme",
+      "subtopicId": "ebob-ekok-problem",
+      "subtopic": "EBOB - EKOK problemleri",
+      "difficulty": 2,
+      "stem": "Boyutları 120 metre ve 84 metre olan dikdörtgen biçimindeki bir bahçenin çevresine, köşelere de birer ağaç gelecek biçimde eşit aralıklarla ağaç dikilecektir.\nBuna göre en az kaç ağaç gerekir?",
+      "asks": "Gereken en az ağaç sayısı isteniyor.",
+      "choices": [
+        "12",
+        "17",
+        "30",
+        "34",
+        "88"
+      ],
+      "answer": 3,
+      "solution": "Ağaç sayısı en az olsun diye aralık en **büyük** seçilir. Aralık iki kenarı da tam bölmelidir:\nEBOB(120, 84) = 12 metre\n\nÇevre: 2 · (120 + 84) = 408 metre\nAğaç: 408 / 12 = **34**\n\nNot: Kapalı bir çevrede ağaç sayısı aralık sayısına eşittir, 1 eklenmez. B şıkkındaki 17 yalnız yarım çevredir, A şıkkındaki 12 ise aralığın uzunluğudur."
+    },
+    {
+      "id": "ebob-11",
+      "label": "Eşit torbalara ayırma",
+      "subtopicId": "ebob-ekok-problem",
+      "subtopic": "EBOB - EKOK problemleri",
+      "difficulty": 2,
+      "stem": "90 kg, 126 kg ve 144 kg'lık üç ayrı cins un, birbirine karıştırılmadan ve hiç artmadan eşit kütleli torbalara doldurulacaktır.\nBuna göre en az kaç torba gerekir?",
+      "asks": "Toplam torba sayısı isteniyor.",
+      "choices": [
+        "18",
+        "20",
+        "36",
+        "40",
+        "60"
+      ],
+      "answer": 1,
+      "solution": "Torba sayısı en az olsun diye torba en büyük seçilir:\nEBOB(90, 126, 144) = 18 kg\n\nTorbalar: 90/18 + 126/18 + 144/18 = 5 + 7 + 8 = **20**\n\nNot: A şıkkındaki 18 bir torbanın kütlesidir, torba sayısı değil. D şıkkındaki 40 ise torbayı 9 kg seçmektir; 18 kg'lık torba da bütün kütleleri böler."
+    },
+    {
+      "id": "ebob-12",
+      "label": "Küp yapma",
+      "subtopicId": "ebob-ekok-problem",
+      "subtopic": "EBOB - EKOK problemleri",
+      "difficulty": 3,
+      "stem": "Boyutları 4 cm, 6 cm ve 10 cm olan özdeş kutular, aynı yönde yan yana ve üst üste konularak içi dolu bir küp oluşturulacaktır.\nBuna göre en az kaç kutu gerekir?",
+      "asks": "Gereken en az kutu sayısı isteniyor.",
+      "choices": [
+        "31",
+        "60",
+        "240",
+        "900",
+        "3600"
+      ],
+      "answer": 3,
+      "solution": "Küpün kenarı hem 4'ün, hem 6'nın, hem 10'un katı olmalıdır:\nEKOK(4, 6, 10) = 60 cm\n\nHer yönde sığan kutu:\n60/4 = 15, 60/6 = 10, 60/10 = 6\n\nKutu: 15 · 10 · 6 = **900**\n\nNot: B şıkkındaki 60 küpün kenarıdır. A şıkkındaki 31, üç sayıyı çarpmak yerine toplamaktır. C şıkkındaki 240 bir kutunun hacmidir."
+    },
+    {
+      "id": "ebob-13",
+      "label": "Aynı kalanı veren sayı",
+      "subtopicId": "ebob-ekok-problem",
+      "subtopic": "EBOB - EKOK problemleri",
+      "difficulty": 3,
+      "stem": "6, 8 ve 10 ile bölündüğünde her seferinde 5 kalanını veren üç basamaklı **en büyük** doğal sayı kaçtır?",
+      "asks": "Üç basamaklı en büyük sayı isteniyor.",
+      "choices": [
+        "125",
+        "845",
+        "955",
+        "960",
+        "965"
+      ],
+      "answer": 4,
+      "solution": "Sayıdan 5 çıkarılırsa üçüne de tam bölünür:\nEKOK(6, 8, 10) = 120\nsayı = 120k + 5\n\nÜç basamaklı en büyük: k = 8 için 960 + 5 = **965**\n(k = 9 için 1085, dört basamaklı olur.)\n\nNot: D şıkkındaki 960 kalanı geri eklemeyi unutmaktır. A şıkkındaki 125 en **küçük** üç basamaklı sayıdır."
+    },
+    {
+      "id": "ebob-14",
+      "label": "Birlikte çalan ziller",
+      "subtopicId": "ebob-ekok-problem",
+      "subtopic": "EBOB - EKOK problemleri",
+      "difficulty": 2,
+      "stem": "Üç zil sırasıyla 20, 30 ve 45 dakikada bir çalmaktadır. Saat 09.00'da üçü birlikte çaldığına göre bir sonraki birlikte çalışları saat kaçta olur?",
+      "asks": "Saatin kaç olduğu isteniyor.",
+      "choices": [
+        "10.35",
+        "11.00",
+        "11.30",
+        "12.00",
+        "15.00"
+      ],
+      "answer": 3,
+      "solution": "EKOK(20, 30, 45):\n20 = 2² · 5\n30 = 2 · 3 · 5\n45 = 3² · 5\nEKOK = 2² · 3² · 5 = 180 dakika = 3 saat\n\n09.00 + 3 saat = **12.00**\n\nNot: A şıkkındaki 10.35, süreleri toplamaktır (95 dakika). B şıkkındaki 11.00 ise 120. dakikadır; o anda 20'lik ve 30'luk ziller çalar, 45'lik çalmaz."
+    },
+    {
+      "id": "ebob-15",
+      "label": "Kesirli uzunlukları bölme",
+      "subtopicId": "ebob-ekok-kesir",
+      "subtopic": "Kesirlerde EBOB - EKOK",
+      "difficulty": 2,
+      "stem": "Uzunlukları 3/4 metre ve 9/10 metre olan iki ip, hiç artmadan eşit uzunlukta parçalara ayrılacaktır.\nBuna göre bir parça en çok kaç metre olabilir?",
+      "asks": "Bir parçanın en büyük uzunluğu (metre) isteniyor.",
+      "choices": [
+        "1/20",
+        "3/20",
+        "3/10",
+        "3/2",
+        "9/2"
+      ],
+      "answer": 1,
+      "solution": "Kesirlerde EBOB = payların EBOB'u / paydaların EKOK'u\n\nEBOB(3, 9) = 3\nEKOK(4, 10) = 20\nParça: **3/20** metre\n\nKontrol: 75 cm ve 90 cm'nin EBOB'u 15 cm = 3/20 m\n\nNot: D şıkkındaki 3/2, paydaların EBOB'unu almaktır; 1,5 metrelik parça 75 cm'lik ipten çıkmaz. Birimi küçültüp (cm) çözmek de iyi bir yoldur."
+    },
+    {
+      "id": "ebob-16",
+      "label": "Kesirli sürelerde buluşma",
+      "subtopicId": "ebob-ekok-kesir",
+      "subtopic": "Kesirlerde EBOB - EKOK",
+      "difficulty": 3,
+      "stem": "Dairesel bir pistte aynı çizgiden aynı anda koşmaya başlayan iki koşucudan biri bir turu 3/4 dakikada, diğeri 5/6 dakikada tamamlamaktadır.\nBuna göre ikisi başlangıç çizgisinde ilk kez birlikte olduklarında **hızlı** koşucu kaç tur atmış olur?",
+      "asks": "Hızlı koşucunun tur sayısı isteniyor.",
+      "choices": [
+        "5",
+        "9",
+        "10",
+        "12",
+        "15"
+      ],
+      "answer": 2,
+      "solution": "Kesirlerde EKOK = payların EKOK'u / paydaların EBOB'u\n\nEKOK(3, 5) = 15\nEBOB(4, 6) = 2\nBuluşma süresi: 15/2 dakika\n\nHızlı olan, turu kısa sürede bitirendir: 3/4 dakika\n(15/2) / (3/4) = (15/2) · (4/3) = **10** tur\n\nNot: B şıkkındaki 9 yavaş koşucunun tur sayısıdır. Saniyeyle de çözülür: 45 ve 50 saniyenin EKOK'u 450 saniye, 450 / 45 = 10."
+    }
+  ]
+}

@@ -8,6 +8,8 @@
   "questions": [
     {
       "id": "oranti-01",
+      "subtopicId": "oranti-turleri",
+      "subtopic": "Doğru ve ters orantı",
       "label": "Ters orantıda çarpım sabiti",
       "difficulty": 1,
       "stem": "x ile y ters orantılı iki değişkendir. x = 6 iken y = 15'tir. Buna göre, x = 10 iken y kaçtır?",
@@ -18,6 +20,8 @@
     },
     {
       "id": "oranti-02",
+      "subtopicId": "oranti-uygulama",
+      "subtopic": "Orantı uygulamaları",
       "label": "Harita ölçeği",
       "difficulty": 1,
       "stem": "Ölçeği 1/500 000 olan bir haritada iki kent arasındaki uzaklık 4 cm ölçülmüştür. Buna göre, bu iki kent arasındaki gerçek uzaklık kaç km'dir?",
@@ -28,6 +32,8 @@
     },
     {
       "id": "oranti-03",
+      "subtopicId": "oranti-ozellikleri",
+      "subtopic": "Orantı özellikleri ve zincir orantı",
       "label": "Zincir orantıda ortak terim",
       "difficulty": 1,
       "stem": "a/b = 3/5 ve b/c = 5/7 olduğuna göre, a/c oranı kaçtır?",
@@ -38,6 +44,8 @@
     },
     {
       "id": "oranti-04",
+      "subtopicId": "oran-temel",
+      "subtopic": "Oran ve orantının temel özellikleri",
       "label": "Ortak oran katsayısı",
       "difficulty": 2,
       "stem": "a/4 = b/7 = c/9 ve a + b + c = 120 olduğuna göre, c − a farkı kaçtır?",
@@ -48,6 +56,8 @@
     },
     {
       "id": "oranti-05",
+      "subtopicId": "oran-temel",
+      "subtopic": "Oran ve orantının temel özellikleri",
       "label": "Eşit oranlar teoremi",
       "difficulty": 2,
       "stem": "a/b = c/d = 3/8 ve 2b + 5d = 40 olduğuna göre, 2a + 5c toplamı kaçtır?",
@@ -58,6 +68,8 @@
     },
     {
       "id": "oranti-06",
+      "subtopicId": "oranti-turleri",
+      "subtopic": "Doğru ve ters orantı",
       "label": "Ters orantılı paylaştırma",
       "difficulty": 2,
       "stem": "Bir ikramiye iki çalışana 2 ve 3 sayılarıyla ters orantılı olarak paylaştırılmıştır. Küçük payı alan çalışan 1200 TL aldığına göre, ikramiyenin tamamı kaç TL'dir?",
@@ -68,6 +80,8 @@
     },
     {
       "id": "oranti-07",
+      "subtopicId": "oranti-uygulama",
+      "subtopic": "Orantı uygulamaları",
       "label": "Karışıma su ekleme",
       "difficulty": 2,
       "stem": "Şeker oranı %20 olan 40 litre şerbete 10 litre su eklenmiştir. Buna göre, elde edilen karışımın şeker oranı yüzde kaçtır?",
@@ -78,6 +92,8 @@
     },
     {
       "id": "oranti-08",
+      "subtopicId": "oranti-turleri",
+      "subtopic": "Doğru ve ters orantı",
       "label": "İşçi-gün ters orantısı",
       "difficulty": 2,
       "stem": "Bir işi 12 işçi 15 günde bitirmektedir. Aynı işin 9 günde bitirilmesi için mevcut işçilere kaç işçi daha eklenmelidir?",
@@ -88,6 +104,8 @@
     },
     {
       "id": "oranti-09",
+      "subtopicId": "oran-temel",
+      "subtopic": "Oran ve orantının temel özellikleri",
       "label": "Orantıda terim değişimi",
       "difficulty": 2,
       "stem": "Bir sınıfta kız öğrenci sayısının erkek öğrenci sayısına oranı 3/5'tir. Sınıfa 4 kız öğrenci katıldığında bu oran 5/7 olmaktadır. Buna göre, sınıftaki erkek öğrenci sayısı kaçtır?",
@@ -98,6 +116,8 @@
     },
     {
       "id": "oranti-10",
+      "subtopicId": "oranti-ozellikleri",
+      "subtopic": "Orantı özellikleri ve zincir orantı",
       "label": "Zincir orantıda üçlü oran",
       "difficulty": 2,
       "stem": "a/b = 2/3, b/c = 4/5 ve a + b + c = 140 olduğuna göre, c − a farkı kaçtır?",
@@ -108,6 +128,8 @@
     },
     {
       "id": "oranti-11",
+      "subtopicId": "oranti-turleri",
+      "subtopic": "Doğru ve ters orantı",
       "label": "Doğru orantılı paylaştırma",
       "difficulty": 2,
       "stem": "Bir prim üç çalışana, çalıştıkları gün sayıları olan 5, 7 ve 8 ile doğru orantılı olarak paylaştırılmıştır. **En çok** pay alan çalışan ile **en az** pay alan çalışanın aldıkları arasındaki fark 1800 TL olduğuna göre, primin tamamı kaç TL'dir?",
@@ -118,6 +140,8 @@
     },
     {
       "id": "oranti-12",
+      "subtopicId": "oranti-uygulama",
+      "subtopic": "Orantı uygulamaları",
       "label": "Karışıma madde ekleme",
       "difficulty": 2,
       "stem": "Süt oranı %40 olan 25 litrelik bir karışıma bir miktar süt eklendiğinde karışımın süt oranı %50 olmaktadır. Buna göre, eklenen süt kaç litredir?",
@@ -128,6 +152,8 @@
     },
     {
       "id": "oranti-13",
+      "subtopicId": "oranti-turleri",
+      "subtopic": "Doğru ve ters orantı",
       "label": "Ters orantılı paylaştırmada pay kurulumu",
       "difficulty": 3,
       "stem": "Bir ödül üç kişiye 2, 3 ve 6 sayılarıyla ters orantılı olarak paylaştırılmıştır. **En büyük** payı alan kişi 1800 TL aldığına göre, ödülün tamamı kaç TL'dir?",
@@ -138,6 +164,8 @@
     },
     {
       "id": "oranti-14",
+      "subtopicId": "oranti-uygulama",
+      "subtopic": "Orantı uygulamaları",
       "label": "İki karışımı birleştirme",
       "difficulty": 3,
       "stem": "Alkol oranı %30 olan 20 litre karışım ile alkol oranı %60 olan 40 litre karışım birleştirilmiştir. Buna göre, elde edilen yeni karışımın alkol oranı yüzde kaçtır?",
@@ -148,6 +176,8 @@
     },
     {
       "id": "oranti-15",
+      "subtopicId": "oranti-uygulama",
+      "subtopic": "Orantı uygulamaları",
       "label": "İşçi veriminden ücret paylaştırma",
       "difficulty": 3,
       "stem": "Bir işi tek başına A işçisi 12 günde, B işçisi 18 günde bitirmektedir. İkisi birlikte çalışarak işi bitirmiş ve toplam 3000 TL ücret almıştır. Ücret, işçilerin yaptıkları iş miktarıyla doğru orantılı paylaştırıldığına göre, A işçisinin aldığı ücret kaç TL'dir?",
@@ -158,6 +188,8 @@
     },
     {
       "id": "oranti-16",
+      "subtopicId": "oranti-turleri",
+      "subtopic": "Doğru ve ters orantı",
       "label": "Ters orantıda yüzde değişim",
       "difficulty": 3,
       "stem": "x ile y ters orantılı iki pozitif değişkendir. x değeri %25 artırıldığında y değeri yüzde kaç azalır?",
@@ -168,6 +200,8 @@
     },
     {
       "id": "oranti-17",
+      "subtopicId": "oranti-ozellikleri",
+      "subtopic": "Orantı özellikleri ve zincir orantı",
       "label": "Zincir orantıda EKOK",
       "difficulty": 3,
       "stem": "a/b = 2/3 ve b/c = 4/5'tir. a, b ve c pozitif tam sayılar olduğuna göre, a + b + c toplamının alabileceği **en küçük** değer kaçtır?",
@@ -178,6 +212,8 @@
     },
     {
       "id": "oranti-18",
+      "subtopicId": "oran-temel",
+      "subtopic": "Oran ve orantının temel özellikleri",
       "label": "Oranda tam sayı koşulu",
       "difficulty": 3,
       "stem": "a/b = 3/5 olacak biçimde seçilen a ve b pozitif tam sayıları için a + b < 50'dir. Buna göre, b − a farkı aşağıdakilerden hangisi **olamaz**?",
@@ -188,6 +224,8 @@
     },
     {
       "id": "oranti-19",
+      "subtopicId": "oranti-ozellikleri",
+      "subtopic": "Orantı özellikleri ve zincir orantı",
       "label": "Çapraz çarpımdan zincir orantı",
       "difficulty": 3,
       "stem": "3a = 4b, 5b = 6c ve a + b + c = 76 olduğuna göre, a − c farkı kaçtır?",
@@ -198,6 +236,8 @@
     },
     {
       "id": "oranti-20",
+      "subtopicId": "oranti-uygulama",
+      "subtopic": "Orantı uygulamaları",
       "label": "Alaşım karışım oranı",
       "difficulty": 3,
       "stem": "Altın oranı %75 olan 60 gramlık bir alaşım ile altın oranı %40 olan bir miktar alaşım eritilip karıştırılmıştır. Elde edilen yeni alaşımın altın oranı %55 olduğuna göre, yeni alaşım kaç gramdır?",

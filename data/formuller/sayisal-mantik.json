@@ -1,0 +1,204 @@
+{
+  "topicId": "sayisal-mantik",
+  "title": "Sayısal Mantık",
+  "lesson": {
+    "minutes": 18,
+    "intro": "**Sınavın en büyük parçası:** 50 sorunun 17–20'si böyledir ve çoğu, aynı kökten 2–3 soru olarak gelir. Formül gerekmez, dikkat ve düzen gerekir.\n\nGenel yöntem:\n1. Kökü **bir kez, yavaş** oku. Verilen örneği kendin yap; örnek, kuralı doğru anladığını gösterir.\n2. Kuralı kenara kısa yaz.\n3. Aynı kökün bütün sorularını peş peşe çöz. Kökü okumaya harcadığın süre böyle geri döner.",
+    "sections": [
+      {
+        "subtopicId": "mantik-tanim",
+        "title": "Yeni işlem: makine gibi oku",
+        "figure": "<svg viewBox='0 0 320 146' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='40' width='52' height='28' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='46' y='59' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>a = 5</text><rect x='20' y='76' width='52' height='28' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='46' y='95' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>b = 2</text><line x1='74' y1='54' x2='104' y2='64' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='94.8,66.2 104,64 98.0,56.7' stroke='currentColor' stroke-width='2' fill='none'/><line x1='74' y1='90' x2='104' y2='80' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='98.0,87.3 104,80 94.8,77.8' stroke='currentColor' stroke-width='2' fill='none'/><rect x='108' y='46' width='104' height='52' rx='3' stroke='#0284c7' stroke-width='2' fill='#0284c7' fill-opacity='0.16'/><text x='160' y='77' font-family='system-ui, sans-serif' font-size='14' fill='#0284c7' text-anchor='middle' font-weight='700'>2 · a − b + 3</text><line x1='214' y1='72' x2='244' y2='72' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='236.0,77.0 244,72 236.0,67.0' stroke='currentColor' stroke-width='2' fill='none'/><rect x='248' y='56' width='52' height='32' rx='3' stroke='#0284c7' stroke-width='2' fill='#0284c7' fill-opacity='0.16'/><text x='274' y='77' font-family='system-ui, sans-serif' font-size='17' fill='#0284c7' text-anchor='middle' font-weight='700'>11</text><text x='160' y='24' font-family='system-ui, sans-serif' font-size='16' fill='currentColor' text-anchor='middle' font-weight='700'>a ★ b = 2a − b + 3</text><text x='160' y='132' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>Sayıları yerine koy: 10 − 2 + 3 = 11</text></svg>",
+        "body": "★, ⊗, [AB] gibi işaretlerin gizli bir anlamı yoktur. Yanında yazan kural neyse odur. Harflerin yerine sayıları koy, bildiğin işlemi yap.\n\n**Sıra önemlidir.** 5 ★ 2 ile 2 ★ 5 farklı çıkabilir.\n\n**Parantezli ise** önce içtekini hesapla, tek sayıya indir.\n\n**Sonuç verilip x sorulursa** aynı kuralı x ile yaz; sıradan bir denklem çıkar.\n\n**Parçalı tanımlarda** (\"n ≥ 0 ise… n < 0 ise…\") önce sayının hangi koşula girdiğini işaretle. Ters soruda **her parçayı** ayrı çöz, bulduğunun o koşula uyduğunu denetle.\n\n**Yeni kavramlar** (\"köprü sayı\" gibi) için en küçük örneği kendin yaz.",
+        "example": {
+          "stem": "a ★ b = 2a − 3b + 1 olarak tanımlanıyor. (4 ★ 1) ★ x = 7 olduğuna göre x kaçtır?",
+          "solution": "Önce parantez:\n4 ★ 1 = 8 − 3 + 1 = 6\n\nSonra:\n6 ★ x = 12 − 3x + 1 = 13 − 3x\n13 − 3x = 7\nx = **2**\n\nNot: 1 ile x'i önce birleştirmek olmaz; bu işlemde parantezin yeri sonucu değiştirir."
+        }
+      },
+      {
+        "subtopicId": "mantik-kural",
+        "title": "Adım adım kural: yaz ve döngü ara",
+        "figure": "<svg viewBox='0 0 320 138' xmlns='http://www.w3.org/2000/svg'><text x='160' y='18' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='700'>tek → +3 ,  çift → ÷2</text><circle cx='34' cy='56' r='15' fill='none' stroke='currentColor' stroke-width='2'/><text x='34' y='61' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='700'>5</text><line x1='51' y1='56' x2='75' y2='56' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='67.0,61.0 75,56 67.0,51.0' stroke='currentColor' stroke-width='2' fill='none'/><circle cx='92' cy='56' r='15' fill='none' stroke='currentColor' stroke-width='2'/><text x='92' y='61' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle' font-weight='700'>8</text><line x1='109' y1='56' x2='133' y2='56' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='125.0,61.0 133,56 125.0,51.0' stroke='currentColor' stroke-width='2' fill='none'/><circle cx='150' cy='56' r='15' fill='#0284c7' stroke='#0284c7' stroke-width='2'/><text x='150' y='61' font-family='system-ui, sans-serif' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='700'>4</text><line x1='167' y1='56' x2='201' y2='56' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='193.0,61.0 201,56 193.0,51.0' stroke='currentColor' stroke-width='2' fill='none'/><circle cx='218' cy='56' r='15' fill='#0284c7' stroke='#0284c7' stroke-width='2'/><text x='218' y='61' font-family='system-ui, sans-serif' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='700'>2</text><line x1='210' y1='72' x2='196' y2='92' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='196.5,82.6 196,92 204.7,88.3' stroke='currentColor' stroke-width='2' fill='none'/><circle cx='186' cy='106' r='15' fill='#0284c7' stroke='#0284c7' stroke-width='2'/><text x='186' y='111' font-family='system-ui, sans-serif' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='700'>1</text><line x1='174' y1='94' x2='160' y2='73' stroke='currentColor' stroke-width='2' stroke-linecap='round'/><polyline points='168.6,76.9 160,73 160.3,82.4' stroke='currentColor' stroke-width='2' fill='none'/><text x='232' y='110' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>burada döner:</text><text x='232' y='126' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>4, 2, 1, 4, 2, 1…</text></svg>",
+        "body": "Dizi, şifre, oyun ve robot soruları aynı şeyi ister: kuralı **sırayla, atlamadan** uygulamak. Kafadan yapma, her adımı yaz.\n\n**Uzak terim sorulursa** (30. terim, 9. adım) ilk 6–8 adımı yaz; tekrar başlar. Döngünün boyuna böl, kalana bak. Döngü baştan başlamıyorsa önceki terimleri çıkarmayı unutma.\n\n**Birden çok büyüklük varsa** (A, B, C sayaçları gibi) küçük bir tablo çiz, her satır bir adım olsun.\n\n**Geriye gitme:** Son durum verilip başı sorulursa kuralı ters çevir. \"Çiftse 2'ye böl\" adımının tersi 2 ile çarpmaktır. Her adımda **birden çok** ihtimal olabilir; hepsini dene, sonra ileri doğru kontrol et.",
+        "example": {
+          "stem": "Bir dizide terim tek ise 3 eklenerek, çift ise 2'ye bölünerek sonraki terim bulunuyor. İlk terim 5 olduğuna göre 30. terim kaçtır?",
+          "solution": "Yaz: 5, 8, 4, 2, 1, 4, 2, 1, …\n\n3. terimden itibaren 4, 2, 1 döner (3 uzunluklu).\n3. terimden 30. terime 27 adım var:\n27 = 3 · 9 + 0 → döngünün başındaki terim\n\n30. terim: **4**\n\nNot: 30'u doğrudan 3'e bölersen döngünün 3. terimde başladığını atlamış olursun ve 1 ya da 2 bulursun."
+        }
+      },
+      {
+        "subtopicId": "mantik-senaryo",
+        "title": "Senaryo: kuralı formüle çevir",
+        "figure": "<svg viewBox='0 0 320 136' xmlns='http://www.w3.org/2000/svg'><text x='160' y='20' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>İlk saat 50 TL, sonraki her saat 30 TL</text><rect x='36' y='34' width='76' height='34' rx='3' stroke='#0284c7' stroke-width='2' fill='#0284c7' fill-opacity='0.16'/><text x='74' y='56' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle' font-weight='700'>50</text><rect x='112' y='34' width='42' height='34' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='133' y='56' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>30</text><rect x='154' y='34' width='42' height='34' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='175' y='56' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>30</text><rect x='196' y='34' width='42' height='34' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='217' y='56' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>30</text><rect x='238' y='34' width='42' height='34' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='259' y='56' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='middle'>30</text><text x='74' y='86' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='middle'>1. saat</text><text x='196' y='86' font-family='system-ui, sans-serif' font-size='12' fill='currentColor' text-anchor='middle'>2., 3., 4., 5. saat</text><text x='160' y='112' font-family='system-ui, sans-serif' font-size='16' fill='#0284c7' text-anchor='middle' font-weight='700'>n saat: 50 + 30 · (n − 1)</text><text x='160' y='130' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>5 saat: 50 + 120 = 170 TL</text></svg>",
+        "body": "Uzun metni korkutucu yapan, içindeki gereksiz kelimelerdir. Metinden yalnız **sayı içeren kuralları** çek, alt alta yaz.\n\n**Ücret soruları:** sabit kısım + birim · (fazla miktar). Sabit kısmın **neyi kapsadığına** bak: \"ilk 2 kilogram 60 TL\" ise fazla miktar n − 2'dir.\n\n**Yuvarlama kuralı** varsa önce onu uygula.\n\n**Puan soruları:** Hepsi doğru olsaydı kaç puan olurdu? Farkı, bir yanlışın kaybettirdiğine böl.\n\n**\"Gerçekten fazla gösterir\"** gibi koşullu kurallarda iki durumu da dene, koşula uymayanı at.",
+        "example": {
+          "stem": "Bir otoparkta ilk saat 50 TL, sonraki her saat 30 TL'dir. 230 TL ödeyen bir sürücü aracını kaç saat bırakmıştır? (Süreler tam saattir.)",
+          "solution": "230 − 50 = 180 TL, ilk saatten sonrası\n180 / 30 = 6 saat\n\nToplam: 1 + 6 = **7** saat\n\nNot: 6 bulup durma; ilk saati eklemek gerekir. Kontrol: 50 + 6 · 30 = 230."
+        }
+      },
+      {
+        "subtopicId": "mantik-tablo",
+        "title": "Tablo: en dar yerden başla",
+        "figure": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='18' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='90' y='44' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle' font-weight='700'>8</text><rect x='110' y='18' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='130' y='44' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle' font-weight='700'>1</text><rect x='150' y='18' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='170' y='44' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle' font-weight='700'>6</text><rect x='70' y='58' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='#0284c7' fill-opacity='0.15'/><text x='90' y='84' font-family='system-ui, sans-serif' font-size='17' fill='#0284c7' text-anchor='middle' font-weight='700'>3</text><text x='103' y='71' font-family='system-ui, sans-serif' font-size='10' fill='#0284c7' text-anchor='middle'>1</text><rect x='110' y='58' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='130' y='84' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle' font-weight='700'>5</text><rect x='150' y='58' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='#0284c7' fill-opacity='0.15'/><text x='170' y='84' font-family='system-ui, sans-serif' font-size='17' fill='#0284c7' text-anchor='middle' font-weight='700'>7</text><text x='183' y='71' font-family='system-ui, sans-serif' font-size='10' fill='#0284c7' text-anchor='middle'>2</text><rect x='70' y='98' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='90' y='124' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle' font-weight='700'>4</text><rect x='110' y='98' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='none' fill-opacity='1'/><text x='130' y='124' font-family='system-ui, sans-serif' font-size='17' fill='currentColor' text-anchor='middle' font-weight='700'>9</text><rect x='150' y='98' width='40' height='40' rx='3' stroke='currentColor' stroke-width='1.5' fill='#0284c7' fill-opacity='0.15'/><text x='170' y='124' font-family='system-ui, sans-serif' font-size='17' fill='#0284c7' text-anchor='middle' font-weight='700'>2</text><text x='183' y='111' font-family='system-ui, sans-serif' font-size='10' fill='#0284c7' text-anchor='middle'>3</text><text x='210' y='40' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='start'>Her satır ve</text><text x='210' y='57' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='start'>sütun 15</text><text x='210' y='84' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>1: 15−8−4 = 3</text><text x='210' y='102' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>2: 15−3−5 = 7</text><text x='210' y='120' font-family='system-ui, sans-serif' font-size='12' fill='#0284c7' text-anchor='start'>3: 15−6−7 = 2</text></svg>",
+        "body": "Boş kutulara soldan sağa bakma. **En çok bilgisi olan** satırı ya da sütunu bul; tek boşluğu kalan yer hemen dolar. Her doldurduğun kutu yeni bir yer açar. Şekilde küçük rakamlar sırayı gösteriyor.\n\n**Çarpım tablolarında** 5 ve 7 gibi asallara bak; yalnız bir satırda olabilirler.\n\n**Her satırda her rakam bir kez** tablolarında bir rakamı seç, nereye konabileceğini tara.\n\n**İhtimal ikiye düştüyse** birini dene. Çelişki çıkarsa öbürü doğrudur.\n\n**Döndürme sorularında** şekli değil, köşeleri izle: 90° dönüşte sol üst köşe sağ üste gider.\n\n**Yol saymada** her kavşağa, oraya kaç yoldan gelindiğini yaz ve topla.",
+        "example": {
+          "stem": "3 × 3'lük bir tabloda her satırın ve her sütunun toplamı 15'tir. İlk satır 8, 1, 6; ortadaki kutu 5; sol alt kutu 4'tür. Sağ alt kutudaki sayı kaçtır?",
+          "solution": "Sol sütun: 15 − 8 − 4 = 3 (orta sol)\nOrta satır: 15 − 3 − 5 = 7 (orta sağ)\nSağ sütun: 15 − 6 − 7 = **2**\n\nNot: Sağ alt kutuya doğrudan bakınca hem satırda hem sütunda iki bilinmeyen vardır. Önce tek boşluklu yeri doldur."
+        }
+      },
+      {
+        "subtopicId": "mantik-grafik",
+        "title": "Grafik: önce birimi bul",
+        "figure": "<svg viewBox='0 0 320 146' xmlns='http://www.w3.org/2000/svg'><path d='M 86 72 L 86.00 16.00 A 56 56 0 0 1 142.00 72.00 Z' fill='#0284c7' fill-opacity='0.35' stroke='currentColor' stroke-width='1.5'/><path d='M 86 72 L 142.00 72.00 A 56 56 0 0 1 37.50 100.00 Z' fill='currentColor' fill-opacity='0.1' stroke='currentColor' stroke-width='1.5'/><path d='M 86 72 L 37.50 100.00 A 56 56 0 0 1 86.00 16.00 Z' fill='#0284c7' fill-opacity='0.12' stroke='currentColor' stroke-width='1.5'/><text x='108' y='54' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>90°</text><text x='96' y='108' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>150°</text><text x='58' y='58' font-family='system-ui, sans-serif' font-size='13' fill='currentColor' text-anchor='middle'>120°</text><text x='164' y='40' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='start' font-weight='700'>360° = 720 kişi</text><text x='164' y='64' font-family='system-ui, sans-serif' font-size='15' fill='#0284c7' text-anchor='start' font-weight='700'>1° = 2 kişi</text><text x='164' y='90' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='start'>90° → 180</text><text x='164' y='110' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='start'>150° → 300</text><text x='164' y='130' font-family='system-ui, sans-serif' font-size='14' fill='currentColor' text-anchor='start'>120° → 240</text></svg>",
+        "body": "**Daire grafikte** ilk iş, 1 derecenin ya da %1'in kaç ettiğini bulmaktır. Toplam 720 ise 1° = 2. Sonra her dilim tek çarpmadır.\n\n360° ↔ %100 ↔ toplam. %25 = 90°, %10 = 36°.\n\n**İki grafik varsa** ikincinin bütünü, birincinin yalnız **bir dilimidir**. Önce o dilimin sayısını bul, sonra ikinci grafiğe geç.\n\n**Sütun grafikte** ortalama soruluyorsa değerleri yaz, topla. Sütunların boyuna gözle bakıp karar verme, eksendeki sayıyı oku.\n\n**\"Yüzde kaçı\" ile \"kaç fazla\"** farklı sorulardır. Paydaya neyin geleceğine dikkat et.",
+        "example": {
+          "stem": "720 kişinin katıldığı bir anketin daire grafiğinde A seçeneği 90°, B seçeneği 150°, C seçeneği 120°'dir. B'yi seçenler A'yı seçenlerden kaç kişi fazladır?",
+          "solution": "1° = 720 / 360 = 2 kişi\n\nAçı farkı: 150 − 90 = 60°\n60 · 2 = **120** kişi\n\nNot: 60 derecedir, kişi değildir. Farkı önce açıda alıp bir kez çarpmak, iki ayrı çarpmadan hızlıdır."
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "mantik-tanim",
+      "subtopicId": "mantik-tanim",
+      "title": "Yeni tanımlı işlem ve kavram",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "Kuralda harflerin yerine sayıları koy; işaretin başka anlamı yok"
+        },
+        {
+          "formula": "a ★ b ile b ★ a farklı olabilir",
+          "note": "Sırayı değiştirmeden yaz"
+        },
+        {
+          "formula": "(a ★ b) ★ c: önce parantez, tek sayıya indir"
+        },
+        {
+          "formula": "Sonuç verilmişse kuralı x ile yaz, denklem çöz"
+        },
+        {
+          "formula": "Parçalı tanım: önce sayının hangi koşula girdiğini işaretle",
+          "note": "Ters soruda her parçayı ayrı çöz"
+        }
+      ],
+      "tips": [
+        "Kökteki örneği kendin yap; aynı sonucu bulursan kuralı doğru anlamışsındır.",
+        "Bulduğun değeri kurala geri koyup dene."
+      ]
+    },
+    {
+      "id": "mantik-kural",
+      "subtopicId": "mantik-kural",
+      "title": "Adım adım kural: oyun, şifre, dizi",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "Her adımı yaz, kafadan atlama"
+        },
+        {
+          "formula": "Uzak terim: ilk 6–8 terimi yaz, döngüyü bul",
+          "note": "Kalan = (istenen sıra − döngünün başladığı sıra) mod döngü boyu"
+        },
+        {
+          "formula": "Kalan 0 ise döngünün ilk terimi",
+          "note": "Döngünün başladığı sıradan saydığında"
+        },
+        {
+          "formula": "Geriye gitmede işlemler ters döner: ÷2 → ·2, +3 → −3",
+          "note": "Her adımda birden çok ihtimal olabilir"
+        },
+        {
+          "formula": "Birden çok büyüklük varsa adım adım tablo çiz"
+        }
+      ],
+      "tips": [
+        "Geriye giderek bulduğun sayıyı ileri doğru bir kez daha yürüt.",
+        "\"En az\", \"en çok\" soruluyorsa bütün ihtimalleri yazmadan karar verme."
+      ]
+    },
+    {
+      "id": "mantik-senaryo",
+      "subtopicId": "mantik-senaryo",
+      "title": "Senaryo: ücret, puan, tartı",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "Ücret = sabit + birim · (miktar − sabitin kapsadığı)"
+        },
+        {
+          "formula": "Yuvarlama kuralı varsa hesaptan önce uygulanır",
+          "note": "7,4 kg, bir üst kilograma yuvarlanırsa 8 kg"
+        },
+        {
+          "formula": "Puan: hepsi doğru olsaydı − bir yanlışın kaybı · yanlış sayısı",
+          "note": "Doğru 5, yanlış −2 ise bir yanlış 7 puan kaybettirir"
+        },
+        {
+          "formula": "Koşullu kuralda her durumu ayrı dene"
+        }
+      ],
+      "tips": [
+        "Metinden yalnız sayı içeren kuralları çek, alt alta yaz.",
+        "Cevabı senaryoda baştan oynat; 10 saniyede hatayı gösterir."
+      ]
+    },
+    {
+      "id": "mantik-tablo",
+      "subtopicId": "mantik-tablo",
+      "title": "Tablo ve şekil doldurma",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "Tek boşluğu kalan satır ya da sütundan başla"
+        },
+        {
+          "formula": "Çarpım tablosunda önce 5 ve 7 gibi asalları yerleştir"
+        },
+        {
+          "formula": "Kalan hücrelerin toplamı = genel toplam − bilinenler",
+          "note": "1'den 6'ya kadar olan rakamların toplamı 21"
+        },
+        {
+          "formula": "90° saat yönü: sol üst → sağ üst → sağ alt → sol alt"
+        },
+        {
+          "formula": "Yol sayma: her noktaya gelen yolların sayısını topla"
+        }
+      ],
+      "tips": [
+        "İki ihtimal kaldıysa birini dene, çelişki çıkarsa öbürünü al.",
+        "Soru yalnız bir kutuyu soruyorsa bütün tabloyu doldurma."
+      ]
+    },
+    {
+      "id": "mantik-grafik",
+      "subtopicId": "mantik-grafik",
+      "title": "Grafik okuma",
+      "aliases": [],
+      "items": [
+        {
+          "formula": "360° = %100 = toplam"
+        },
+        {
+          "formula": "1° kaç ise dilim = açı · o sayı",
+          "note": "Toplam 720 ise 1° = 2"
+        },
+        {
+          "formula": "%a'lık dilimin açısı = a · 3,6°",
+          "note": "%25 = 90°, %10 = 36°"
+        },
+        {
+          "formula": "İki grafikte ikincinin bütünü, birincinin bir dilimidir"
+        },
+        {
+          "formula": "Ortalama = toplam / adet"
+        }
+      ],
+      "tips": [
+        "Çubuğun boyuna değil, eksendeki sayıya bak.",
+        "Fark soruluyorsa açı farkını al, bir kez çarp."
+      ]
+    }
+  ]
+}

@@ -9,6 +9,8 @@
   "questions": [
     {
       "id": "rasyonel-01",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Kesirlerde dört işlem",
       "difficulty": 1,
       "stem": "2/3 ÷ 4/9 + 1/2 işleminin sonucu kaçtır?",
@@ -19,6 +21,8 @@
     },
     {
       "id": "rasyonel-02",
+      "subtopicId": "ondalik-devirli",
+      "subtopic": "Ondalık ve devirli ondalık gösterim",
       "label": "Devirli ondalık sayılar",
       "difficulty": 1,
       "stem": "0,363636… + 0,272727… işleminin sonucu kaçtır? (Her iki sayıda da virgülden sonraki iki basamak devretmektedir.)",
@@ -29,6 +33,8 @@
     },
     {
       "id": "rasyonel-03",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 1,
       "stem": "1 + 1/(1 + 1/(1 + 1/2)) işleminin sonucu kaçtır?",
@@ -39,6 +45,8 @@
     },
     {
       "id": "rasyonel-04",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 2,
       "stem": "1 + 2/(2 − 2/(2 − 1/2)) işleminin sonucu kaçtır?",
@@ -49,6 +57,8 @@
     },
     {
       "id": "rasyonel-05",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 2,
       "stem": "3 − 4/(1 + 2/(1 + 1/3)) işleminin sonucu kaçtır?",
@@ -59,6 +69,8 @@
     },
     {
       "id": "rasyonel-06",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 2,
       "stem": "(1,2 − 1/5) / (1/(1 − 1/3) − 1/4) işleminin sonucu kaçtır?",
@@ -69,6 +81,8 @@
     },
     {
       "id": "rasyonel-07",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 2,
       "stem": "[2 − (1/2)·(2/3)] / [(3/4) ÷ (9/8) − 1/6] işleminin sonucu kaçtır?",
@@ -79,6 +93,8 @@
     },
     {
       "id": "rasyonel-08",
+      "subtopicId": "rasyonel-siralama",
+      "subtopic": "Kesirlerde sıralama",
       "label": "Kesirlerde sıralama",
       "difficulty": 2,
       "stem": "x = −11/14 , y = −17/20 , z = −23/26 olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
@@ -89,6 +105,8 @@
     },
     {
       "id": "rasyonel-09",
+      "subtopicId": "rasyonel-siralama",
+      "subtopic": "Kesirlerde sıralama",
       "label": "Kesirlerde sıralama",
       "difficulty": 2,
       "stem": "a = 101/98 , b = 201/198 , c = 301/298 olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
@@ -99,6 +117,8 @@
     },
     {
       "id": "rasyonel-10",
+      "subtopicId": "rasyonel-siralama",
+      "subtopic": "Kesirlerde sıralama",
       "label": "Kesirlerde sıralama",
       "difficulty": 2,
       "stem": "a = 7/12 , b = 11/18 , c = 13/24 olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
@@ -109,6 +129,8 @@
     },
     {
       "id": "rasyonel-11",
+      "subtopicId": "rasyonel-siralama",
+      "subtopic": "Kesirlerde sıralama",
       "label": "Kesirleri karşılaştırma",
       "difficulty": 2,
       "stem": "2/5 < x/30 < 3/4 eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
@@ -119,6 +141,8 @@
     },
     {
       "id": "rasyonel-12",
+      "subtopicId": "ondalik-devirli",
+      "subtopic": "Ondalık ve devirli ondalık gösterim",
       "label": "Devirli ondalık sayılar",
       "difficulty": 2,
       "stem": "(0,666… + 0,333…) / (0,454545… − 0,181818…) işleminin sonucu kaçtır? (Paydaki sayılarda bir, paydadaki sayılarda iki basamak devretmektedir.)",
@@ -129,6 +153,8 @@
     },
     {
       "id": "rasyonel-13",
+      "subtopicId": "ondalik-devirli",
+      "subtopic": "Ondalık ve devirli ondalık gösterim",
       "label": "Devirli ondalık sayılar",
       "difficulty": 2,
       "stem": "a = 1,2666… ve b = 0,8333… olduğuna göre, (a + b) / (a − b) ifadesinin değeri kaçtır? (Her iki sayıda da son basamak devretmektedir.)",
@@ -139,6 +165,8 @@
     },
     {
       "id": "rasyonel-14",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "difficulty": 2,
       "stem": "1/(1·2) + 1/(2·3) + 1/(3·4) + … + 1/(19·20) toplamının sonucu kaçtır?",
       "asks": "toplamın sonucu",
@@ -148,6 +176,8 @@
     },
     {
       "id": "rasyonel-15",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 2,
       "stem": "5 − 6/(1 + 4/(x − 1)) = 3 denklemini sağlayan x gerçel sayısı kaçtır?",
@@ -158,6 +188,8 @@
     },
     {
       "id": "rasyonel-16",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Kesirlerde dört işlem",
       "difficulty": 2,
       "stem": "(3x − 1)/4 − (x + 1)/3 = (x − 2)/6 + 3/2 denklemini sağlayan x gerçel sayısı kaçtır?",
@@ -168,6 +200,8 @@
     },
     {
       "id": "rasyonel-17",
+      "subtopicId": "ondalik-devirli",
+      "subtopic": "Ondalık ve devirli ondalık gösterim",
       "label": "Devirli ondalık sayılar",
       "difficulty": 3,
       "stem": "x ve y sıfırdan farklı birer rakam olmak üzere, 0,xxx… + 0,yyy… + 0,xyxyxy… = 16/11 olduğuna göre, x + y toplamı kaçtır?",
@@ -178,6 +212,8 @@
     },
     {
       "id": "rasyonel-18",
+      "subtopicId": "ondalik-devirli",
+      "subtopic": "Ondalık ve devirli ondalık gösterim",
       "label": "Devirli ondalık sayılar",
       "difficulty": 3,
       "stem": "1/7 = 0,142857142857… olduğuna göre, virgülden sonraki 100. basamakta hangi rakam vardır?",
@@ -188,6 +224,8 @@
     },
     {
       "id": "rasyonel-19",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "difficulty": 3,
       "stem": "1/(3·5) + 1/(5·7) + 1/(7·9) + … + 1/(21·23) toplamının sonucu kaçtır?",
       "asks": "toplamın sonucu",
@@ -197,6 +235,8 @@
     },
     {
       "id": "rasyonel-20",
+      "subtopicId": "rasyonel-tanim",
+      "subtopic": "Rasyonel sayı ve kesir türleri",
       "label": "Rasyonel sayılar",
       "difficulty": 3,
       "stem": "(x + 1)/(x − 3) − (x − 2)/x = 6/(x² − 3x) denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
@@ -207,6 +247,8 @@
     },
     {
       "id": "rasyonel-21",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 3,
       "stem": "[(1 − 1/2)⁻² + (1 − 2/3)⁻¹] / (2 − 1/2)⁻¹ işleminin sonucu kaçtır?",
@@ -217,6 +259,8 @@
     },
     {
       "id": "rasyonel-22",
+      "subtopicId": "rasyonel-islemler",
+      "subtopic": "Kesirlerde dört işlem",
       "label": "Karmaşık kesirler",
       "difficulty": 3,
       "stem": "a ve b sıfırdan ve birbirinden farklı gerçel sayılardır. [(a⁻¹ + b⁻¹) / (a⁻² − b⁻²)] ÷ [ab / (b − a)] ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
@@ -227,6 +271,8 @@
     },
     {
       "id": "rasyonel-23",
+      "subtopicId": "rasyonel-tanim",
+      "subtopic": "Rasyonel sayı ve kesir türleri",
       "label": "Rasyonel sayılar",
       "difficulty": 3,
       "stem": "Bir kesrin payının paydasına oranı 3/5'tir. Payına ve paydasına 4'er eklendiğinde kesrin değeri 5/7 oluyor. Buna göre, kesrin payı ile paydasının toplamı kaçtır?",
@@ -237,6 +283,8 @@
     },
     {
       "id": "rasyonel-24",
+      "subtopicId": "rasyonel-tanim",
+      "subtopic": "Rasyonel sayı ve kesir türleri",
       "difficulty": 3,
       "stem": "x ve y pozitif tam sayılar olmak üzere, 1/x + 1/y = 1/2 olduğuna göre, x + y toplamının alabileceği **en büyük** değer kaçtır?",
       "asks": "x + y toplamının alabileceği en büyük değer",

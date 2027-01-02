@@ -32,8 +32,14 @@
       "id": "ozdeslik-genel",
       "topicId": "ozdeslikler",
       "topic": "Çarpanlara Ayırma ve Özdeşlikler",
-      "subtopicId": "ozdeslik-genel",
-      "subtopic": "Genel özdeşlik soruları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "ozdeslik-temel", "subtopic": "Temel özdeşlikler"},
+        {"subtopicId": "carpanlara-ayirma", "subtopic": "Çarpanlara ayırma yöntemleri"},
+        {"subtopicId": "ozdeslik-kup", "subtopic": "Küp özdeşlikleri"},
+        {"subtopicId": "ozdeslik-uygulama", "subtopic": "Özdeşlik uygulamaları"}
+      ],
       "title": "Genel özdeşlik soruları",
       "file": "packs/ozdeslik-genel.json",
       "count": 20,
@@ -72,8 +78,14 @@
       "id": "oran-oranti-genel",
       "topicId": "oran-oranti",
       "topic": "Oran ve Orantı",
-      "subtopicId": "oran-oranti-genel",
-      "subtopic": "Genel oran-orantı soruları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "oran-temel", "subtopic": "Oran ve orantının temel özellikleri"},
+        {"subtopicId": "oranti-turleri", "subtopic": "Doğru ve ters orantı"},
+        {"subtopicId": "oranti-ozellikleri", "subtopic": "Orantı özellikleri ve zincir orantı"},
+        {"subtopicId": "oranti-uygulama", "subtopic": "Orantı uygulamaları"}
+      ],
       "title": "Genel oran-orantı soruları",
       "file": "packs/oran-oranti-genel.json",
       "count": 20,
@@ -194,11 +206,46 @@
       "version": 1
     },
     {
+      "id": "ebob-ekok-temel",
+      "topicId": "ebob-ekok",
+      "topic": "EBOB - EKOK",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {
+          "subtopicId": "ebob-ekok-tanim",
+          "subtopic": "EBOB ve EKOK bulma"
+        },
+        {
+          "subtopicId": "ebob-ekok-baginti",
+          "subtopic": "EBOB - EKOK bağıntıları"
+        },
+        {
+          "subtopicId": "ebob-ekok-problem",
+          "subtopic": "EBOB - EKOK problemleri"
+        },
+        {
+          "subtopicId": "ebob-ekok-kesir",
+          "subtopic": "Kesirlerde EBOB - EKOK"
+        }
+      ],
+      "title": "EBOB - EKOK",
+      "file": "packs/ebob-ekok-temel.json",
+      "count": 16,
+      "version": 1
+    },
+    {
       "id": "rasyonel-genel",
       "topicId": "rasyonel",
       "topic": "Rasyonel Sayılar",
-      "subtopicId": "rasyonel-genel",
-      "subtopic": "Genel rasyonel sayı soruları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "rasyonel-tanim", "subtopic": "Rasyonel sayı ve kesir türleri"},
+        {"subtopicId": "rasyonel-siralama", "subtopic": "Kesirlerde sıralama"},
+        {"subtopicId": "rasyonel-islemler", "subtopic": "Kesirlerde dört işlem"},
+        {"subtopicId": "ondalik-devirli", "subtopic": "Ondalık ve devirli ondalık gösterim"}
+      ],
       "title": "Genel rasyonel sayı soruları",
       "file": "packs/rasyonel-genel.json",
       "count": 24,
@@ -208,8 +255,13 @@
       "id": "uslu-genel",
       "topicId": "uslu",
       "topic": "Üslü Sayılar",
-      "subtopicId": "uslu-genel",
-      "subtopic": "Genel üslü sayı soruları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "uslu-kurallar", "subtopic": "Üs kuralları"},
+        {"subtopicId": "uslu-ozel", "subtopic": "Sıfır, negatif üs ve işaret"},
+        {"subtopicId": "uslu-denklem", "subtopic": "Üslü denklemler ve sıralama"}
+      ],
       "title": "Genel üslü sayı soruları",
       "file": "packs/uslu-genel.json",
       "count": 24,
@@ -219,8 +271,14 @@
       "id": "koklu-genel",
       "topicId": "koklu",
       "topic": "Köklü Sayılar",
-      "subtopicId": "koklu-genel",
-      "subtopic": "Genel köklü sayı soruları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "koklu-tanim", "subtopic": "Kök kavramı ve tanım"},
+        {"subtopicId": "koklu-kurallar", "subtopic": "Kök kuralları ve dönüşümler"},
+        {"subtopicId": "koklu-paydayi-rasyonel", "subtopic": "Paydayı rasyonel yapma"},
+        {"subtopicId": "koklu-icice-siralama", "subtopic": "İç içe kökler ve sıralama"}
+      ],
       "title": "Genel köklü sayı soruları",
       "file": "packs/koklu-genel.json",
       "count": 24,
@@ -230,8 +288,13 @@
       "id": "mantik-blok-1",
       "topicId": "sayisal-mantik",
       "topic": "Sayısal Mantık",
-      "subtopicId": "mantik-blok-1",
-      "subtopic": "Tanımlı sembol, kavram, senaryo ve oyun blokları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "mantik-tanim", "subtopic": "Yeni tanımlı işlem ve kavram"},
+        {"subtopicId": "mantik-senaryo", "subtopic": "Senaryo: ücret, puan, tartı"},
+        {"subtopicId": "mantik-kural", "subtopic": "Adım adım kural: oyun, şifre, dizi"}
+      ],
       "title": "Tanımlı sembol, kavram, senaryo ve oyun blokları",
       "file": "packs/mantik-blok-1.json",
       "count": 24,
@@ -241,8 +304,12 @@
       "id": "mantik-blok-2",
       "topicId": "sayisal-mantik",
       "topic": "Sayısal Mantık",
-      "subtopicId": "mantik-blok-2",
-      "subtopic": "Tablo, grafik ve şekil blokları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "mantik-tablo", "subtopic": "Tablo ve şekil doldurma"},
+        {"subtopicId": "mantik-grafik", "subtopic": "Grafik okuma"}
+      ],
       "title": "Tablo, grafik ve şekil blokları",
       "file": "packs/mantik-blok-2.json",
       "count": 20,
@@ -252,8 +319,13 @@
       "id": "mantik-blok-3",
       "topicId": "sayisal-mantik",
       "topic": "Sayısal Mantık",
-      "subtopicId": "mantik-blok-3",
-      "subtopic": "İşlem, şifre, dizi ve düzenek blokları",
+      "subtopicId": "",
+      "subtopic": "",
+      "subtopics": [
+        {"subtopicId": "mantik-tanim", "subtopic": "Yeni tanımlı işlem ve kavram"},
+        {"subtopicId": "mantik-kural", "subtopic": "Adım adım kural: oyun, şifre, dizi"},
+        {"subtopicId": "mantik-senaryo", "subtopic": "Senaryo: ücret, puan, tartı"}
+      ],
       "title": "İşlem, şifre, dizi ve düzenek blokları",
       "file": "packs/mantik-blok-3.json",
       "count": 24,

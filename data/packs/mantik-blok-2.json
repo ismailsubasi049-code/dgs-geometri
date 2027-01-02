@@ -55,6 +55,8 @@
   "questions": [
     {
       "id": "gorsel-01",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-tablo-carpim",
       "difficulty": 2,
       "stem": "Yukarıdaki tabloda **x** ile gösterilen hücreye yazılan rakam kaçtır?",
@@ -66,6 +68,8 @@
     },
     {
       "id": "gorsel-02",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-tablo-carpim",
       "difficulty": 3,
       "stem": "Yukarıdaki tabloya göre, birinci satırdaki rakamların **en büyüğü** ile ikinci satırdaki rakamların **en küçüğünün** toplamı kaçtır?",
@@ -77,6 +81,8 @@
     },
     {
       "id": "gorsel-03",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-tablo-carpim",
       "difficulty": 3,
       "stem": "Yukarıdaki tabloya göre, **üçüncü sütundaki** rakamların çarpımı kaçtır?",
@@ -88,6 +94,8 @@
     },
     {
       "id": "gorsel-04",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-piramit",
       "difficulty": 2,
       "stem": "Yukarıdaki düzeneğe göre **x** kaçtır?",
@@ -99,6 +107,8 @@
     },
     {
       "id": "gorsel-05",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-piramit",
       "difficulty": 3,
       "stem": "Yukarıdaki düzeneğe göre, **en alt satırdaki** sayıların toplamı kaçtır?",
@@ -110,6 +120,8 @@
     },
     {
       "id": "gorsel-06",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-piramit",
       "difficulty": 3,
       "stem": "Yukarıdaki düzeneğin **en alt satırındaki** dört daireye 1, 2, 3 ve 4 sayıları birer kez yazılacaktır.\n\nBuna göre, en üstteki daireye yazılacak sayının alabileceği **en büyük** değer kaçtır?",
@@ -121,6 +133,8 @@
     },
     {
       "id": "gorsel-07",
+      "subtopicId": "mantik-grafik",
+      "subtopic": "Grafik okuma",
       "blockId": "gorsel-pasta",
       "difficulty": 2,
       "stem": "Yukarıdaki grafiklere göre, satılan **kareli** defter sayısı kaçtır?",
@@ -131,6 +145,8 @@
     },
     {
       "id": "gorsel-08",
+      "subtopicId": "mantik-grafik",
+      "subtopic": "Grafik okuma",
       "blockId": "gorsel-pasta",
       "difficulty": 3,
       "stem": "Yukarıdaki grafiklere göre, satılan **kalem** sayısı **çizgili defter** sayısından kaç fazladır?",
@@ -141,6 +157,8 @@
     },
     {
       "id": "gorsel-09",
+      "subtopicId": "mantik-grafik",
+      "subtopic": "Grafik okuma",
       "blockId": "gorsel-sutun",
       "difficulty": 2,
       "stem": "Yukarıdaki grafiğe göre, bu öğrencinin beş haftadaki netlerinin aritmetik ortalaması kaçtır?",
@@ -151,6 +169,8 @@
     },
     {
       "id": "gorsel-10",
+      "subtopicId": "mantik-grafik",
+      "subtopic": "Grafik okuma",
       "blockId": "gorsel-sutun",
       "difficulty": 3,
       "stem": "Yukarıdaki grafiğe göre, netleri **ortalamanın üstünde** olan haftalarda toplam kaç net yapılmıştır?",
@@ -161,6 +181,8 @@
     },
     {
       "id": "gorsel-11",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-duzenek",
       "difficulty": 2,
       "stem": "Üzerinde 5 sayısı yazılı bir top girişten bırakılıyor ve sırasıyla **P** ile **R** kutularından geçiyor.\n\nBuna göre topun çıkıştaki sayısı kaçtır?",
@@ -171,6 +193,8 @@
     },
     {
       "id": "gorsel-12",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-duzenek",
       "difficulty": 3,
       "stem": "Üzerinde 5 sayısı yazılı bir top girişten bırakılıyor.\n\nBuna göre topun çıkıştaki sayısının alabileceği **en büyük** değer kaçtır?",
@@ -181,6 +205,8 @@
     },
     {
       "id": "gorsel-13",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-duzenek",
       "difficulty": 3,
       "stem": "Girişten bırakılan bir topun çıkıştaki sayısı 30 olmuştur.\n\nBuna göre topun girişteki sayısı **kaç farklı** değer olabilir?",
@@ -191,6 +217,8 @@
     },
     {
       "id": "gorsel-14",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-dondurme",
       "difficulty": 3,
       "stem": "Tablo saat yönünde **90°** döndürüldüğünde, boyalı hücrelerden kaç tanesi ilk konumdaki bir boyalı hücreyle çakışır?",
@@ -201,6 +229,8 @@
     },
     {
       "id": "gorsel-15",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-dondurme",
       "difficulty": 3,
       "stem": "Aynı tablo saat yönünde **180°** döndürüldüğünde, boyalı hücrelerden kaç tanesi ilk konumdaki bir boyalı hücreyle çakışır?",
@@ -211,6 +241,8 @@
     },
     {
       "id": "gorsel-16",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-latin",
       "difficulty": 3,
       "stem": "Yukarıdaki tabloya göre **x + y** toplamı kaçtır?",
@@ -222,6 +254,8 @@
     },
     {
       "id": "gorsel-17",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-latin",
       "difficulty": 3,
       "stem": "Yukarıdaki tablo doldurulduğunda, **boyalı** hücrelerdeki rakamların toplamı kaçtır?",
@@ -233,6 +267,8 @@
     },
     {
       "id": "gorsel-18",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-latin",
       "difficulty": 3,
       "stem": "Yukarıdaki tablonun ilk iki satırı doldurulmuştur.\n\nBuna göre bu tablo **kaç farklı şekilde** tamamlanabilir?",
@@ -244,6 +280,8 @@
     },
     {
       "id": "gorsel-19",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-oda",
       "difficulty": 2,
       "stem": "Şekle göre, A odasından F odasına gitmek isteyen bir kişi **en az** kaç kapıdan geçmelidir?",
@@ -254,6 +292,8 @@
     },
     {
       "id": "gorsel-20",
+      "subtopicId": "mantik-tablo",
+      "subtopic": "Tablo ve şekil doldurma",
       "blockId": "gorsel-oda",
       "difficulty": 3,
       "stem": "Şekle göre, A odasından F odasına **kaç farklı yolla** gidilebilir?",

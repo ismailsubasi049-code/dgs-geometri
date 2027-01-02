@@ -55,6 +55,8 @@
   "questions": [
     {
       "id": "mantik-01",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-sembol-A",
       "difficulty": 2,
       "stem": "Yukarıdaki tanıma göre, ⟪6⟫ + ⟪−5⟫ işleminin sonucu kaçtır?",
@@ -65,6 +67,8 @@
     },
     {
       "id": "mantik-02",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-sembol-A",
       "difficulty": 3,
       "stem": "Yukarıdaki tanıma göre, ⟪a⟫ = 2 eşitliğini sağlayan a tam sayılarının toplamı kaçtır?",
@@ -75,6 +79,8 @@
     },
     {
       "id": "mantik-03",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-sembol-A",
       "difficulty": 2,
       "stem": "Yukarıdaki tanıma göre, ⟪⟪−3⟫⟫ ifadesinin değeri kaçtır?",
@@ -85,6 +91,8 @@
     },
     {
       "id": "mantik-04",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-sembol-B",
       "difficulty": 2,
       "stem": "Yukarıdaki tanımlara göre, [36] + ⟨36⟩ işleminin sonucu kaçtır?",
@@ -95,6 +103,8 @@
     },
     {
       "id": "mantik-05",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-sembol-B",
       "difficulty": 3,
       "stem": "Yukarıdaki tanımlara göre, [AB] = 3 eşitliğini sağlayan iki basamaklı AB doğal sayılarının toplamı kaçtır?",
@@ -105,6 +115,8 @@
     },
     {
       "id": "mantik-06",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-sembol-B",
       "difficulty": 3,
       "stem": "Yukarıdaki tanımlara göre, ⟨AB⟩ = 64 ve [AB] = 4 koşullarının **ikisini birden** sağlayan iki basamaklı AB doğal sayılarının toplamı kaçtır?",
@@ -115,6 +127,8 @@
     },
     {
       "id": "mantik-07",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-denge",
       "difficulty": 2,
       "stem": "Rakamları birbirinden farklı olan üç basamaklı **en büyük** denge sayısı kaçtır?",
@@ -125,6 +139,8 @@
     },
     {
       "id": "mantik-08",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-denge",
       "difficulty": 2,
       "stem": "Yüzler basamağındaki rakamı 4 olan kaç tane üç basamaklı denge sayısı vardır?",
@@ -135,6 +151,8 @@
     },
     {
       "id": "mantik-09",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-denge",
       "difficulty": 3,
       "stem": "İki basamaklı **AB** sayısı için, üç basamaklı **3AB** ve **AB6** sayılarının **ikisi de** birer denge sayısıdır.\n\nBuna göre A · B çarpımı kaçtır?",
@@ -145,6 +163,8 @@
     },
     {
       "id": "mantik-10",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-oz",
       "difficulty": 2,
       "stem": "987654 sayısının özü kaçtır?",
@@ -155,6 +175,8 @@
     },
     {
       "id": "mantik-11",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-oz",
       "difficulty": 2,
       "stem": "Özü 5 olan iki basamaklı doğal sayıların **en büyüğü** ile **en küçüğünün** toplamı kaçtır?",
@@ -165,6 +187,8 @@
     },
     {
       "id": "mantik-12",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-oz",
       "difficulty": 3,
       "stem": "Üç basamaklı bir **A5B** sayısının özü 7'dir.\n\nBuna göre A + B toplamının alabileceği **kaç farklı** değer vardır?",
@@ -175,6 +199,8 @@
     },
     {
       "id": "mantik-13",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-ayrim",
       "difficulty": 3,
       "stem": "Ayrım değeri 45 olan kaç tane iki basamaklı doğal sayı vardır?",
@@ -185,6 +211,8 @@
     },
     {
       "id": "mantik-14",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik-kavram-ayrim",
       "difficulty": 2,
       "stem": "İki basamaklı bir doğal sayının ayrım değeri aşağıdakilerden hangisi **olamaz**?",
@@ -195,6 +223,8 @@
     },
     {
       "id": "mantik-15",
+      "subtopicId": "mantik-senaryo",
+      "subtopic": "Senaryo: ücret, puan, tartı",
       "blockId": "mantik-senaryo-kargo",
       "difficulty": 2,
       "stem": "Ağırlığı 7,4 kilogram olan bir gönderinin ücreti kaç TL'dir?",
@@ -205,6 +235,8 @@
     },
     {
       "id": "mantik-16",
+      "subtopicId": "mantik-senaryo",
+      "subtopic": "Senaryo: ücret, puan, tartı",
       "blockId": "mantik-senaryo-kargo",
       "difficulty": 3,
       "stem": "Ağırlığı tam sayı kilogram olan bir gönderinin ücreti 230 TL'dir.\n\nBuna göre bu gönderi kaç kilogramdır?",
@@ -215,6 +247,8 @@
     },
     {
       "id": "mantik-17",
+      "subtopicId": "mantik-senaryo",
+      "subtopic": "Senaryo: ücret, puan, tartı",
       "blockId": "mantik-senaryo-kargo",
       "difficulty": 2,
       "stem": "Ağırlıkları 5 kilogram ve 12 kilogram olan iki gönderinin ücretleri arasındaki fark kaç TL'dir?",
@@ -225,6 +259,8 @@
     },
     {
       "id": "mantik-18",
+      "subtopicId": "mantik-senaryo",
+      "subtopic": "Senaryo: ücret, puan, tartı",
       "blockId": "mantik-senaryo-yarisma",
       "difficulty": 2,
       "stem": "Bir yarışmacı 20 sorunun tamamını cevaplamış, hiç boş bırakmamış ve toplam 58 puan almıştır.\n\nBuna göre bu yarışmacı kaç soruyu yanlış cevaplamıştır?",
@@ -235,6 +271,8 @@
     },
     {
       "id": "mantik-19",
+      "subtopicId": "mantik-senaryo",
+      "subtopic": "Senaryo: ücret, puan, tartı",
       "blockId": "mantik-senaryo-yarisma",
       "difficulty": 3,
       "stem": "Bir yarışmacı 4 soruyu boş bırakmış ve toplam 42 puan almıştır.\n\nBuna göre bu yarışmacı kaç soruyu doğru cevaplamıştır?",
@@ -245,6 +283,8 @@
     },
     {
       "id": "mantik-20",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik-oyun-bolme",
       "difficulty": 2,
       "stem": "Tahtada başlangıçta 20 sayısı yazılıdır.\n\nBuna göre oyun kaç hamlede biter?",
@@ -255,6 +295,8 @@
     },
     {
       "id": "mantik-21",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik-oyun-bolme",
       "difficulty": 3,
       "stem": "Oyunun tam **4 hamlede** bittiği **en büyük** başlangıç sayısı kaçtır?",
@@ -265,6 +307,8 @@
     },
     {
       "id": "mantik-22",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik-oyun-bolme",
       "difficulty": 3,
       "stem": "Başlangıç sayısı 2'den büyük olmak üzere, oyunun tam **3 hamlede** bittiği kaç farklı başlangıç sayısı vardır?",
@@ -275,6 +319,8 @@
     },
     {
       "id": "mantik-23",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik-oyun-rakam",
       "difficulty": 2,
       "stem": "Tahtada başlangıçta 6 sayısı yazılıdır. Sırasıyla **Ali** ve **Berk** birer hamle yaptığında tahtada oluşabilecek **en küçük** sayı kaçtır?",
@@ -285,6 +331,8 @@
     },
     {
       "id": "mantik-24",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik-oyun-rakam",
       "difficulty": 3,
       "stem": "Tahtada başlangıçta 4 sayısı yazılıdır. Sırasıyla **Can**, **Ali** ve **Berk** birer hamle yapıyor.\n\nBuna göre tahtada oluşan son sayı aşağıdakilerden hangisi **olamaz**?",

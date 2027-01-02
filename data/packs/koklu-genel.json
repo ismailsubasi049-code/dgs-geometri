@@ -9,6 +9,8 @@
   "questions": [
     {
       "id": "koklu-01",
+      "subtopicId": "koklu-kurallar",
+      "subtopic": "Kök kuralları ve dönüşümler",
       "label": "Kök kuralları",
       "difficulty": 1,
       "stem": "√12 · √27 : √4 işleminin sonucu kaçtır?",
@@ -19,6 +21,8 @@
     },
     {
       "id": "koklu-02",
+      "subtopicId": "koklu-kurallar",
+      "subtopic": "Kök kuralları ve dönüşümler",
       "label": "Kök kavramı",
       "difficulty": 1,
       "stem": "√2 · √8 + ∛(−27) işleminin sonucu kaçtır?",
@@ -29,6 +33,8 @@
     },
     {
       "id": "koklu-03",
+      "subtopicId": "koklu-kurallar",
+      "subtopic": "Kök kuralları ve dönüşümler",
       "label": "Kök kuralları",
       "difficulty": 1,
       "stem": "3√5 + √80 − √45 işleminin sonucu kaçtır?",
@@ -39,6 +45,8 @@
     },
     {
       "id": "koklu-04",
+      "subtopicId": "koklu-icice-siralama",
+      "subtopic": "İç içe kökler ve sıralama",
       "label": "İç içe kökler",
       "difficulty": 2,
       "stem": "√(12 + √(12 + √16)) ifadesinin değeri kaçtır?",
@@ -49,6 +57,8 @@
     },
     {
       "id": "koklu-05",
+      "subtopicId": "koklu-paydayi-rasyonel",
+      "subtopic": "Paydayı rasyonel yapma",
       "label": "Eşlenik",
       "difficulty": 2,
       "stem": "1/(√1+√2) + 1/(√2+√3) + 1/(√3+√4) + … + 1/(√8+√9) işleminin sonucu kaçtır?",
@@ -59,6 +69,8 @@
     },
     {
       "id": "koklu-06",
+      "subtopicId": "koklu-icice-siralama",
+      "subtopic": "İç içe kökler ve sıralama",
       "label": "Köklü sayılarda sıralama",
       "difficulty": 2,
       "stem": "a = 2√3 , b = 3√2 , c = √17 olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
@@ -69,6 +81,8 @@
     },
     {
       "id": "koklu-07",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 2,
       "stem": "1 < x < 3 olmak üzere, √(x² − 6x + 9) + √(x² − 2x + 1) ifadesinin değeri kaçtır?",
@@ -79,6 +93,8 @@
     },
     {
       "id": "koklu-08",
+      "subtopicId": "koklu-icice-siralama",
+      "subtopic": "İç içe kökler ve sıralama",
       "difficulty": 2,
       "stem": "a > 0, b > 0 olmak üzere, a + b = 10 ve a · b = 9 olduğuna göre, √a + √b toplamı kaçtır?",
       "asks": "√a + √b toplamı",
@@ -88,6 +104,8 @@
     },
     {
       "id": "koklu-09",
+      "subtopicId": "koklu-icice-siralama",
+      "subtopic": "İç içe kökler ve sıralama",
       "label": "İç içe kökler",
       "difficulty": 2,
       "stem": "√(7 + 4√3) + √(7 − 4√3) ifadesinin değeri kaçtır?",
@@ -98,6 +116,8 @@
     },
     {
       "id": "koklu-10",
+      "subtopicId": "koklu-kurallar",
+      "subtopic": "Kök kuralları ve dönüşümler",
       "label": "Kök kuralları",
       "difficulty": 2,
       "stem": "√(2⁴⁰ + 2⁴⁰ + 2⁴⁰ + 2⁴⁰) ifadesinin eşiti aşağıdakilerden hangisidir?",
@@ -108,6 +128,8 @@
     },
     {
       "id": "koklu-11",
+      "subtopicId": "koklu-paydayi-rasyonel",
+      "subtopic": "Paydayı rasyonel yapma",
       "label": "Eşlenik",
       "difficulty": 2,
       "stem": "(x − 4) / (√x + 2) = 3 olduğuna göre, x kaçtır?",
@@ -118,6 +140,8 @@
     },
     {
       "id": "koklu-12",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 2,
       "stem": "√(2x − 1) = x − 2 denklemini sağlayan x gerçel sayısı kaçtır?",
@@ -128,6 +152,8 @@
     },
     {
       "id": "koklu-13",
+      "subtopicId": "koklu-kurallar",
+      "subtopic": "Kök kuralları ve dönüşümler",
       "label": "Kök kuralları",
       "difficulty": 2,
       "stem": "√0,16 + √2,25 işleminin sonucu kaçtır?",
@@ -138,6 +164,8 @@
     },
     {
       "id": "koklu-14",
+      "subtopicId": "koklu-paydayi-rasyonel",
+      "subtopic": "Paydayı rasyonel yapma",
       "label": "Paydayı rasyonel yapma",
       "difficulty": 2,
       "stem": "20/√5 + √45 − √20 işleminin sonucu kaçtır?",
@@ -148,6 +176,8 @@
     },
     {
       "id": "koklu-15",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "difficulty": 2,
       "stem": "√(x+1) + 6/√(x+1) = 5 denklemini sağlayan x değerlerinin toplamı kaçtır?",
       "asks": "x değerlerinin toplamı",
@@ -157,6 +187,8 @@
     },
     {
       "id": "koklu-16",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 2,
       "stem": "x ve y birer gerçel sayı olmak üzere, √(2x − 8) + √(8 − 2x) + 3x = y olduğuna göre, x + y toplamı kaçtır?",
@@ -167,6 +199,8 @@
     },
     {
       "id": "koklu-17",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 3,
       "stem": "√(x − √(x − 2)) = 2 denklemini sağlayan x gerçel sayısı kaçtır?",
@@ -177,6 +211,8 @@
     },
     {
       "id": "koklu-18",
+      "subtopicId": "koklu-icice-siralama",
+      "subtopic": "İç içe kökler ve sıralama",
       "label": "İç içe kökler",
       "difficulty": 3,
       "stem": "x > 2 olmak üzere, √(x + 2√(x−1)) + √(x − 2√(x−1)) = 4 denklemini sağlayan x kaçtır?",
@@ -187,6 +223,8 @@
     },
     {
       "id": "koklu-19",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 3,
       "stem": "√(x² − 4x + 4) + √(x² + 6x + 9) = 5 denklemini sağlayan kaç tane x tam sayısı vardır?",
@@ -197,6 +235,8 @@
     },
     {
       "id": "koklu-20",
+      "subtopicId": "koklu-paydayi-rasyonel",
+      "subtopic": "Paydayı rasyonel yapma",
       "label": "Eşlenik",
       "difficulty": 3,
       "stem": "x > y > 0 olmak üzere, √x + √y = 7 ve x − y = 21 olduğuna göre, x kaçtır?",
@@ -207,6 +247,8 @@
     },
     {
       "id": "koklu-21",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 3,
       "stem": "√(x − 1) · √(3 − x) ifadesinin gerçel sayılarda tanımlı olduğu x değerleri için, x² − 4x ifadesinin alabileceği **en küçük** değer kaçtır?",
@@ -217,6 +259,8 @@
     },
     {
       "id": "koklu-22",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "label": "Kök kavramı",
       "difficulty": 3,
       "stem": "√(x + 3) = x − 3 denklemini sağlayan x değerlerinin toplamı kaçtır?",
@@ -227,6 +271,8 @@
     },
     {
       "id": "koklu-23",
+      "subtopicId": "koklu-paydayi-rasyonel",
+      "subtopic": "Paydayı rasyonel yapma",
       "label": "Eşlenik",
       "difficulty": 3,
       "stem": "a = √5 + √3 ve b = √5 − √3 olduğuna göre, a² + b² toplamı kaçtır?",
@@ -237,6 +283,8 @@
     },
     {
       "id": "koklu-24",
+      "subtopicId": "koklu-tanim",
+      "subtopic": "Kök kavramı ve tanım",
       "difficulty": 3,
       "stem": "√x − 2/√x = 1 olduğuna göre, x + √x toplamı kaçtır?",
       "asks": "x + √x toplamı",

@@ -8,6 +8,8 @@
   "questions": [
     {
       "id": "ozdeslik-01",
+      "subtopicId": "ozdeslik-temel",
+      "subtopic": "Temel özdeşlikler",
       "label": "Tam kare açılımı",
       "difficulty": 1,
       "stem": "(3x − 4y)² ifadesinin açılımı aşağıdakilerden hangisidir?",
@@ -18,6 +20,8 @@
     },
     {
       "id": "ozdeslik-02",
+      "subtopicId": "carpanlara-ayirma",
+      "subtopic": "Çarpanlara ayırma yöntemleri",
       "label": "İki kare farkıyla ayırma",
       "difficulty": 1,
       "stem": "49x² − 36y² ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
@@ -28,6 +32,8 @@
     },
     {
       "id": "ozdeslik-03",
+      "subtopicId": "carpanlara-ayirma",
+      "subtopic": "Çarpanlara ayırma yöntemleri",
       "label": "x² + bx + c ayırma",
       "difficulty": 1,
       "stem": "x² − 2x − 35 ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
@@ -38,6 +44,8 @@
     },
     {
       "id": "ozdeslik-04",
+      "subtopicId": "ozdeslik-uygulama",
+      "subtopic": "Özdeşlik uygulamaları",
       "label": "Toplam ve çarpımdan kareler toplamı",
       "difficulty": 2,
       "stem": "x ve y gerçek sayıları için x² + 2xy + y² = 64 ve x · y = 15 olduğuna göre x² + y² kaçtır?",
@@ -48,6 +56,8 @@
     },
     {
       "id": "ozdeslik-05",
+      "subtopicId": "ozdeslik-uygulama",
+      "subtopic": "Özdeşlik uygulamaları",
       "label": "Toplam ve çarpımdan fark",
       "difficulty": 2,
       "stem": "a + b = 9 ve a · b = 14 olduğuna göre (a − b)² kaçtır?",
@@ -58,6 +68,8 @@
     },
     {
       "id": "ozdeslik-06",
+      "subtopicId": "ozdeslik-kup",
+      "subtopic": "Küp özdeşlikleri",
       "label": "Küpler toplamı ve farkı",
       "difficulty": 2,
       "stem": "x − y = 4 ve x · y = 6 olduğuna göre x³ − y³ kaçtır?",
@@ -68,6 +80,8 @@
     },
     {
       "id": "ozdeslik-07",
+      "subtopicId": "ozdeslik-kup",
+      "subtopic": "Küp özdeşlikleri",
       "label": "Küp açılımı",
       "difficulty": 2,
       "stem": "(3x + 2)³ ifadesinin açılımında x²'li terimin katsayısı kaçtır?",
@@ -78,6 +92,8 @@
     },
     {
       "id": "ozdeslik-08",
+      "subtopicId": "ozdeslik-temel",
+      "subtopic": "Temel özdeşlikler",
       "label": "a + 1/a kalıbında kareler",
       "difficulty": 2,
       "stem": "a ≠ 0 olmak üzere a − 1/a = 5 olduğuna göre a² + 1/a² kaçtır?",
@@ -88,6 +104,8 @@
     },
     {
       "id": "ozdeslik-09",
+      "subtopicId": "ozdeslik-uygulama",
+      "subtopic": "Özdeşlik uygulamaları",
       "label": "Sayısal işlemde özdeşlik",
       "difficulty": 2,
       "stem": "97 · 103 + 9 işleminin sonucu kaçtır?",
@@ -98,6 +116,8 @@
     },
     {
       "id": "ozdeslik-10",
+      "subtopicId": "carpanlara-ayirma",
+      "subtopic": "Çarpanlara ayırma yöntemleri",
       "label": "Ortak çarpan ve gruplandırma",
       "difficulty": 2,
       "stem": "2x³ + 3x² − 8x − 12 ifadesinin tam olarak çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
@@ -108,6 +128,8 @@
     },
     {
       "id": "ozdeslik-11",
+      "subtopicId": "carpanlara-ayirma",
+      "subtopic": "Çarpanlara ayırma yöntemleri",
       "label": "ax² + bx + c ayırma",
       "difficulty": 2,
       "stem": "6x² − 5x − 6 ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
@@ -118,6 +140,8 @@
     },
     {
       "id": "ozdeslik-12",
+      "subtopicId": "ozdeslik-temel",
+      "subtopic": "Temel özdeşlikler",
       "label": "Üç terimli tam kare",
       "difficulty": 2,
       "stem": "a + b + c = 9 ve ab + ac + bc = 11 olduğuna göre a² + b² + c² kaçtır?",
@@ -128,6 +152,8 @@
     },
     {
       "id": "ozdeslik-13",
+      "subtopicId": "ozdeslik-uygulama",
+      "subtopic": "Özdeşlik uygulamaları",
       "label": "Toplam ve çarpımdan fark",
       "difficulty": 3,
       "stem": "x ve y gerçek sayıları için x + y = 7 ve x² + y² = 29 olduğuna göre x − y ifadesinin alabileceği değerler aşağıdakilerden hangisidir?",
@@ -138,6 +164,8 @@
     },
     {
       "id": "ozdeslik-14",
+      "subtopicId": "ozdeslik-temel",
+      "subtopic": "Temel özdeşlikler",
       "label": "Tam kare açılımı",
       "difficulty": 3,
       "stem": "a = √10 + 3 olduğuna göre a² + 1/a ifadesinin değeri kaçtır?",
@@ -148,6 +176,8 @@
     },
     {
       "id": "ozdeslik-15",
+      "subtopicId": "ozdeslik-kup",
+      "subtopic": "Küp özdeşlikleri",
       "label": "a + 1/a kalıbında küpler",
       "difficulty": 3,
       "stem": "a = 2 + √3 olduğuna göre a³ + 1/a³ kaçtır?",
@@ -158,6 +188,8 @@
     },
     {
       "id": "ozdeslik-16",
+      "subtopicId": "ozdeslik-kup",
+      "subtopic": "Küp özdeşlikleri",
       "label": "Küpler toplamı ve farkı",
       "difficulty": 3,
       "stem": "(4¹⁵ − 8) / (4⁵ − 2) işleminin sonucu aşağıdakilerden hangisine eşittir?",
@@ -168,6 +200,8 @@
     },
     {
       "id": "ozdeslik-17",
+      "subtopicId": "carpanlara-ayirma",
+      "subtopic": "Çarpanlara ayırma yöntemleri",
       "label": "Ortak çarpan ve gruplandırma",
       "difficulty": 3,
       "stem": "n bir tam sayı olmak üzere n³ − n ifadesi her n değeri için aşağıdaki sayılardan hangisine tam bölünür? (Bu koşulu sağlayan en büyük sayı isteniyor.)",
@@ -178,6 +212,8 @@
     },
     {
       "id": "ozdeslik-18",
+      "subtopicId": "carpanlara-ayirma",
+      "subtopic": "Çarpanlara ayırma yöntemleri",
       "label": "İki kare farkıyla ayırma",
       "difficulty": 3,
       "stem": "3⁴⁰ − 2⁴⁰ ve 3²⁰ − 2²⁰ sayılarının EBOB'u aşağıdakilerden hangisidir?",
@@ -188,6 +224,8 @@
     },
     {
       "id": "ozdeslik-19",
+      "subtopicId": "ozdeslik-temel",
+      "subtopic": "Temel özdeşlikler",
       "label": "Tam kare açılımı",
       "difficulty": 3,
       "stem": "x < 2 olmak üzere √(x² − 4x + 4) + |x − 5| ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
@@ -198,6 +236,8 @@
     },
     {
       "id": "ozdeslik-20",
+      "subtopicId": "ozdeslik-uygulama",
+      "subtopic": "Özdeşlik uygulamaları",
       "label": "Toplam ve çarpımdan kareler toplamı",
       "difficulty": 3,
       "stem": "x ve y sıfırdan farklı gerçek sayılar olmak üzere x + y = 5 ve 1/x + 1/y = 5/6 olduğuna göre x/y + y/x kaçtır?",

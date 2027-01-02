@@ -45,6 +45,8 @@
   "questions": [
     {
       "id": "mantik3-01",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik3-sembol",
       "difficulty": 2,
       "stem": "6 ⊗ x = 60\n\nolduğuna göre, x kaçtır?",
@@ -55,6 +57,8 @@
     },
     {
       "id": "mantik3-02",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "blockId": "mantik3-sembol",
       "difficulty": 2,
       "stem": "y bir asal sayı olmak üzere,\n\ny ⊗ 4 = 41\n\nolduğuna göre, y kaçtır?",
@@ -65,6 +69,8 @@
     },
     {
       "id": "mantik3-03",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-sifre",
       "difficulty": 2,
       "stem": "Rakamları birbirinden farklı bir ABCD sayısı için\n\nK(ABCD) = 2310\n\nolduğuna göre, ABCD sayısının alabileceği **en büyük** değerin rakamları toplamı kaçtır?",
@@ -75,6 +81,8 @@
     },
     {
       "id": "mantik3-04",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-sifre",
       "difficulty": 2,
       "stem": "ABCD sayısının bütün rakamları sıfırdan farklı olduğuna göre, K(ABCD) şifresinin rakamları toplamının alabileceği **en büyük** değer kaçtır?",
@@ -85,6 +93,8 @@
     },
     {
       "id": "mantik3-05",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-dizi",
       "difficulty": 2,
       "stem": "a₁ = 7\n\nolduğuna göre, a₁₄ kaçtır?",
@@ -95,6 +105,8 @@
     },
     {
       "id": "mantik3-06",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-dizi",
       "difficulty": 2,
       "stem": "a₄ = 2\n\nolduğuna göre, a₁ teriminin alabileceği **en büyük** değer kaçtır?",
@@ -105,6 +117,8 @@
     },
     {
       "id": "mantik3-07",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-sayac",
       "difficulty": 2,
       "stem": "Bu düzeneğe X = 27 girildiğinde, düzeneğin verdiği çıktı kaçtır?",
@@ -115,6 +129,8 @@
     },
     {
       "id": "mantik3-08",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-sayac",
       "difficulty": 3,
       "stem": "Bu düzenekte 3. Adım **tam 4 kez** uygulandıktan sonra işlem durduğuna göre, düzeneğe girilen X sayısının alabileceği **en büyük** değer kaçtır?",
@@ -125,6 +141,8 @@
     },
     {
       "id": "mantik3-09",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-harf",
       "difficulty": 2,
       "stem": "Bu kurala göre \"KARTAL\" kelimesi şifrelendiğinde, elde edilen kelimenin son harfinin alfabedeki sıra numarası kaçtır?",
@@ -135,6 +153,8 @@
     },
     {
       "id": "mantik3-10",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-harf",
       "difficulty": 2,
       "stem": "Dört harfli bir kelimenin bu kurala göre şifrelenmesiyle elde edilen kelime \"DĞİT\" olduğuna göre, şifrelenmemiş kelimenin harflerinin alfabedeki sıra numaraları toplamı kaçtır?",
@@ -145,6 +165,8 @@
     },
     {
       "id": "mantik3-11",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-harf",
       "difficulty": 3,
       "stem": "Bir kelimede, bu kural uygulandığında şifrelendikten sonra **yine kendisine** dönüşen bir harf bulunmaktadır.\n\nBuna göre, bu kelime **en az** kaç harfli olmalıdır?",
@@ -155,6 +177,8 @@
     },
     {
       "id": "mantik3-12",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-eritme",
       "difficulty": 1,
       "stem": "N = 19 sayısının adım sayısı kaçtır?",
@@ -165,6 +189,8 @@
     },
     {
       "id": "mantik3-13",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-eritme",
       "difficulty": 3,
       "stem": "Adım sayısı 3 olan iki basamaklı **en küçük** N sayısının rakamları toplamı kaçtır?",
@@ -175,6 +201,8 @@
     },
     {
       "id": "mantik3-14",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-eritme",
       "difficulty": 3,
       "stem": "Bu oyunla ilgili olarak,\n\nI. Adım sayısı 1 olan yalnızca iki farklı N pozitif tam sayısı vardır.\nII. N çift sayı ise adım sayısı **her zaman** çifttir.\nIII. Ardışık iki pozitif tam sayının adım sayıları **her zaman** birbirinden farklıdır.\n\nifadelerinden hangileri kesinlikle doğrudur?",
@@ -185,6 +213,8 @@
     },
     {
       "id": "mantik3-15",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-bilye",
       "difficulty": 1,
       "stem": "Robot **1 hamle** yaptıktan sonra 1. hücredeki bilye sayısı kaç olur?",
@@ -195,6 +225,8 @@
     },
     {
       "id": "mantik3-16",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-bilye",
       "difficulty": 2,
       "stem": "Robot **2 hamle** yaptıktan sonra tüm hücrelerdeki toplam bilye sayısı kaç olur?",
@@ -205,6 +237,8 @@
     },
     {
       "id": "mantik3-17",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "blockId": "mantik3-bilye",
       "difficulty": 3,
       "stem": "Bu düzenekle ilgili olarak,\n\nI. Her hamlenin sonunda 4. hücredeki bilye sayısı **her zaman** 1 olur.\nII. 2. hücredeki bilye sayısı her hamlede 2 katına çıkar.\nIII. Herhangi bir hamlenin sonunda tüm hücrelerdeki bilye sayıları toplamı **her zaman** çift sayıdır.\n\nifadelerinden hangileri kesinlikle doğrudur?",
@@ -215,6 +249,8 @@
     },
     {
       "id": "mantik3-18",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "difficulty": 1,
       "stem": "Pozitif tam sayılar kümesi üzerinde bir Δ işlemi,\n\nx Δ y = (x · y) / (x + y + 2)\n\nbiçiminde tanımlanıyor.\n\n6 Δ 4 ifadesinin değeri kaçtır?",
       "asks": "6 Δ 4 ifadesinin değeri isteniyor.",
@@ -224,6 +260,8 @@
     },
     {
       "id": "mantik3-19",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "difficulty": 2,
       "stem": "Dört basamaklı bir sayının her basamağına şu şifreleme kuralı uygulanıyor:\n- Binler ve birler basamağındaki rakamlar 3 artırılıyor. Sonuç 9'u geçerse 10 ile bölümünden kalan yazılıyor.\n- Yüzler ve onlar basamağındaki rakamlar 2 azaltılıyor. Sonuç 0'ın altına düşerse 10 ekleniyor.\n\nŞifrelenmiş hâli 5168 olan sayının rakamları toplamı kaçtır?",
       "asks": "şifrelenmemiş sayının rakamları toplamı isteniyor.",
@@ -233,6 +271,8 @@
     },
     {
       "id": "mantik3-20",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "difficulty": 2,
       "stem": "Bir sayı dizisinin terimleri arasında,\n\nT₁ = 2\nTₙ₊₁ = Tₙ + 3n + 1 (n ≥ 1)\n\nbağıntısı vardır.\n\nBuna göre, T₆ kaçtır?",
       "asks": "T₆ teriminin değeri isteniyor.",
@@ -242,6 +282,8 @@
     },
     {
       "id": "mantik3-21",
+      "subtopicId": "mantik-senaryo",
+      "subtopic": "Senaryo: ücret, puan, tartı",
       "difficulty": 3,
       "stem": "Bir tartı mekanizmasında ağırlıkları tam sayı olan cisimler tartılmaktadır. Mekanizma şu kurala göre çalışır:\n- Tartıya konulan cisimlerin toplam ağırlığı çift sayı ise tartı gerçek ağırlığı gösterir.\n- Toplam ağırlık tek sayı ise tartı gerçek ağırlıktan 1 kg **fazla** gösterir.\n\nBu tartıya önce tek başına bir K cismi konulduğunda tartı 16 kg göstermiştir. Ardından K cismi kaldırılmadan yanına bir L cismi eklendiğinde tartı 30 kg göstermiştir.\n\nBuna göre, L cisminin gerçek ağırlığının alabileceği değerlerin toplamı kaç kg'dır?",
       "asks": "L cisminin gerçek ağırlığının alabileceği değerlerin toplamı isteniyor.",
@@ -251,6 +293,8 @@
     },
     {
       "id": "mantik3-22",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "difficulty": 3,
       "stem": "Rakamları sıfırdan ve birbirinden farklı üç basamaklı bir XYZ sayısı için f fonksiyonu\n\nf(XYZ) = X·Y + Y·Z + Z·X\n\nbiçiminde tanımlanıyor. Örneğin f(123) = 1·2 + 2·3 + 3·1 = 11'dir.\n\nf(XYZ) = 29\n\nolduğuna göre, bu koşulu sağlayan **en büyük** XYZ sayısının onlar basamağındaki rakam kaçtır?",
       "asks": "koşulu sağlayan en büyük XYZ sayısının onlar basamağındaki rakam isteniyor.",
@@ -260,6 +304,8 @@
     },
     {
       "id": "mantik3-23",
+      "subtopicId": "mantik-tanim",
+      "subtopic": "Yeni tanımlı işlem ve kavram",
       "difficulty": 3,
       "stem": "A ve B birer pozitif tam sayı olmak üzere, bu sayılar arasında\n\nA ⊕ B = A^B + B^A\n\nişlemi tanımlanıyor.\n\nA ⊕ B ifadesinin tek sayı olduğu bilindiğine göre,\n\nI. A · B çarpımı çift sayıdır.\nII. A + B toplamı tek sayıdır.\nIII. A^B ifadesi **her zaman** çift sayıdır.\n\nifadelerinden hangileri kesinlikle doğrudur?",
       "asks": "kesinlikle doğru olan ifadeler isteniyor.",
@@ -269,6 +315,8 @@
     },
     {
       "id": "mantik3-24",
+      "subtopicId": "mantik-kural",
+      "subtopic": "Adım adım kural: oyun, şifre, dizi",
       "difficulty": 2,
       "stem": "Dairesel bir düzende 1'den 8'e kadar numaralandırılmış 8 lamba bulunmaktadır. Bir kontrol kutusu lambaların durumunu şu kurala göre değiştirir:\n- 1. adımda 1 numaralı lambanın durumu değiştirilir.\n- k. adımda (k ≥ 2), bir önceki adımda durumu değiştirilen lambadan saat yönünde k lamba sonraki lambanın durumu değiştirilir.\n\nBuna göre, 9. adım tamamlandığında durumu değiştirilen lambanın numarası kaçtır?",
       "asks": "9. adımda durumu değiştirilen lambanın numarası isteniyor.",

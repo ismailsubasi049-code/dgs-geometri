@@ -2779,6 +2779,16 @@ henüz sınanmadı.
 - Yeni kart `problem-kurma`; eksik olan ipuçları altı eski karta da eklendi. 7 bölümlük `lesson`.
 - `sw.js` VERSION **v78 → v79**.
 
+### v80: Bütün matematik konularına "Önce oku" + EBOB-EKOK soruları
+
+- `lesson` eklenen setler: rasyonel, uslu, koklu, ozdeslikler, oran-oranti, ebob-ekok, sayisal-mantik
+  (yeni set: 5 kart + 5 bölüm). Matematikte anlatımsız konu kalmadı; geometri sırada.
+- "Genel …" paketlerindeki 180 soru (rasyonel, üslü, köklü, özdeşlik, oran, mantık 1–3) soru düzeyinde
+  `subtopicId`/`subtopic` aldı; index kayıtları `subtopics[]` kullanıyor. **Soru id'leri değişmedi**,
+  ilerleme id ile tutulduğu için korunur. Mantıkta alt konular üç pakete yayılır.
+- Yeni paket `ebob-ekok-temel` (16 soru, 4 alt konu); cevaplar bağımsız hesapla doğrulandı.
+- `sw.js` VERSION **v79 → v80**.
+
 ## Çalışma kuralları
 
 - Plan modunda başla.
